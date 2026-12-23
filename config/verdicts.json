@@ -1,0 +1,134 @@
+{
+ "ByteDance-Seed/Seed-OSS-36B-Instruct": [
+  "own",
+  "fix",
+  "All five numbers in the ARC-AGI v2 row changed, from between 14 and 50 to between 0 and 2.",
+  0
+ ],
+ "Cloudflare/clef-2": [
+  "own",
+  "mixed",
+  "New weights and a full re-run: 20 scores up, 14 down.",
+  1
+ ],
+ "LGAI-EXAONE/K-EXAONE-236B-A23B": [
+  "own",
+  "mixed",
+  "Six scores fell slightly and three rose; the largest change was 1.6 points.",
+  1
+ ],
+ "Open-Orca/Mistral-7B-OpenOrca": [
+  "own",
+  "up",
+  "Own runs replaced by the public leaderboard's scores; the average went from 65.33 to 65.84.",
+  1
+ ],
+ "Qwen/Qwen-14B-Chat": [
+  "own",
+  "down",
+  "GSM8K for the full model went from 61.0 to 60.1, two digits swapped.",
+  0
+ ],
+ "Qwen/Qwen-7B-Chat": [
+  "own",
+  "down",
+  "HumanEval for the 4-bit version went from 35.4 to 29.9.",
+  0
+ ],
+ "Qwen/Qwen2.5-VL-3B-Instruct": [
+  "other",
+  "up",
+  "The maker's older model went from 21.2 to 30.5 on MMMU-Pro.",
+  0
+ ],
+ "WizardLMTeam/WizardCoder-15B-V1.0": [
+  "other",
+  "up",
+  "A sister model's MBPP score went from 61.2 to 73.2, the same number as its HumanEval score.",
+  0
+ ],
+ "WizardLMTeam/WizardCoder-Python-34B-V1.0": [
+  "own",
+  "up",
+  "MBPP went from 61.2 to 73.2, the same number as its HumanEval score, so possibly a copying slip.",
+  0
+ ],
+ "bigscience/bloom": [
+  "own",
+  "up",
+  "Two HumanEval scores corrected upwards by about 0.01.",
+  1
+ ],
+ "datalab-to/chandra-ocr-2": [
+  "own",
+  "mixed",
+  "Eight parts of one test were re-scored, four up and four down; the overall score went from 85.9 to 85.8.",
+  1
+ ],
+ "harness-hub/Qwen3.8-27B-pi-adapted": [
+  "own",
+  "up",
+  "Own score up 2 points without a word; a day later a labelled correction raised the base model's from 64.7 to 74.5.",
+  0.5
+ ],
+ "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": [
+  "own",
+  "down",
+  "Own SWE-bench Verified score cut from 71.9 to 70.7, while twelve rival scores were raised.",
+  1
+ ],
+ "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4": [
+  "own",
+  "mixed",
+  "SWE-bench Verified down, Multilingual up from 65.8 to 69.1.",
+  1
+ ],
+ "rhymes-ai/Aria": [
+  "own",
+  "down",
+  "Own LongVideoBench score went from 66.6 to 65.3; a day later a rival's MathVista score went from 63.9 to 58.4.",
+  0
+ ],
+ "sabicap/sabi-noema-1.5": [
+  "own",
+  "down",
+  "BFCL multi-turn went from 63.5 to 55.3, and the base model's from 59.8 to 58.0.",
+  0
+ ],
+ "vikhyatk/moondream1": [
+  "own",
+  "mixed",
+  "TextVQA fell from 39.8 to 35.6; two other scores rose.",
+  0
+ ],
+ "Qwen/Qwen3.5-397B-A17B": [
+  "other",
+  "up",
+  "The maker's older model went from 54.7 to 72.5 on SLAKE and 41.2 to 56.1 on PMC-VQA. An unrelated edit in April undid this for part of a day.",
+  1
+ ],
+ "mistralai/NemoChonk-Nano-95B-A7B-Preview": [
+  "own",
+  "down",
+  "Its Intelligence Index total went from 35.7 to 35.6.",
+  0
+ ],
+ "moonshotai/Kimi-K2.5": [
+  "other",
+  "up",
+  "A rival's VideoMME score went from 82.1 to 86.0.",
+  0
+ ],
+ "stepfun-ai/Step-3.5-Flash": [
+  "other",
+  "up",
+  "A rival's τ²-bench score went from 80.2 to 86.6.",
+  1
+ ],
+ "thinkingmachines/Inkling-2-Small": [
+  "own",
+  "mixed",
+  "On one benchmark every model's score was cut, its own from 65.8 to 38.9, when the measure was switched. Five days later its healthcare score went from 6.4 to 11.2.",
+  1
+ ]
+}

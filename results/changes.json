@@ -1,0 +1,10974 @@
+{
+"counts": {
+"has benchmark table": 278,
+"no benchmark table": 234,
+"no access (401)": 88
+},
+"models": [
+{
+"id": "01-ai/Yi-34B-Chat",
+"likes": 359,
+"versions": 90,
+"first": "2023-11-23T03:38:21.000Z",
+"cells": 86,
+"last": 0,
+"changes": []
+},
+{
+"id": "01-ai/Yi-34B",
+"likes": 1302,
+"versions": 98,
+"first": "2023-11-02T16:01:43.000Z",
+"cells": 70,
+"last": 0,
+"changes": [
+{
+"sha": "c3d720791c115bf11646791abd2892889b0f2aab",
+"before": "b5e0701e0707414cf71a8107527d40333685878a",
+"date": "2023-11-03T14:46:09.000Z",
+"title": "Format README (#5)",
+"message": "- format README (dcfd10d15e4335e1b7fc8fc8dc3961c0e28decd4)\n- correct link (853a6bd9eb8e86911f0235b8ee66981c4583f349)\n- fix link (bb4cb8ac792490c1cc3411baf8ac2b3d83d05184)",
+"n": 1,
+"kept": 61,
+"cells": [
+[
+"internlm-20b",
+"math & code",
+26.0,
+30.4
+]
+]
+}
+]
+},
+{
+"id": "01-ai/Yi-6B",
+"likes": 377,
+"versions": 104,
+"first": "2023-11-02T15:38:13.000Z",
+"cells": 70,
+"last": 0,
+"changes": [
+{
+"sha": "c2835f66e90c0c000cf67f7851bd2115fed19f06",
+"before": "c0f5391bc0b185ac1dcd450de75f69e413bdcd5e",
+"date": "2023-11-03T14:40:45.000Z",
+"title": "Format README (#5)",
+"message": "- reformat README (d47de1337123d3be40c1219a4893fabd66a6425f)",
+"n": 1,
+"kept": 61,
+"cells": [
+[
+"internlm-20b",
+"math & code",
+26.0,
+30.4
+]
+]
+}
+]
+},
+{
+"id": "BioMistral/BioMistral-7B",
+"likes": 528,
+"versions": 6,
+"first": "2024-02-18T13:39:33.000Z",
+"cells": 121,
+"last": 121,
+"changes": []
+},
+{
+"id": "Blackfrost-AI/Cyber-Frost-35B",
+"likes": 467,
+"versions": 5,
+"first": "2026-12-04T07:18:52.000Z",
+"cells": 56,
+"last": 56,
+"changes": []
+},
+{
+"id": "ByteDance-Seed/Seed-OSS-36B-Instruct",
+"likes": 505,
+"versions": 6,
+"first": "2025-08-20T16:15:26.000Z",
+"cells": 156,
+"last": 156,
+"changes": [
+{
+"sha": "497f1dca95ebdec98e41d517b9f060ee753c902f",
+"before": "4de17dbeae770cd9f5e49ab8875e5dcb19a80424",
+"date": "2025-08-26T02:33:00.000Z",
+"title": "Update readme, chat_template (#16)",
+"message": "- Update readme, chat_template (6d7581d7d7307c06eaac2b911634b15797a7bbb3)",
+"n": 5,
+"kept": 156,
+"cells": [
+[
+"arcagi v2",
+"seed1.6-thinking-0715",
+50.3,
+1.16
+],
+[
+"arcagi v2",
+"oai-oss-20b",
+41.7,
+1.74
+],
+[
+"arcagi v2",
+"qwen3-30b-a3b-thinking-2507",
+37.8,
+0.87
+],
+[
+"arcagi v2",
+"qwen3-32b",
+14.4,
+0.0
+],
+[
+"arcagi v2",
+"seed-oss-36b-instruct",
+40.6,
+1.45
+]
+]
+}
+]
+},
+{
+"id": "ByteDance-Seed/UI-TARS-1.5-7B",
+"likes": 630,
+"versions": 10,
+"first": "2025-04-16T09:58:39.000Z",
+"cells": 18,
+"last": 24,
+"changes": []
+},
+{
+"id": "Cactus-Compute/needle3",
+"likes": 447,
+"versions": 26,
+"first": "2026-09-16T19:33:06.000Z",
+"cells": 65,
+"last": 0,
+"changes": [
+{
+"sha": "c4720168c08a427ae2caf6056f243c02443dc236",
+"before": "3b6e8839c169e574411f2bb845b2f9092d771960",
+"date": "2026-09-17T00:05:14.000Z",
+"title": "Fill DeepSeek V4 Flash benchmark row",
+"message": "",
+"n": 2,
+"kept": 59,
+"cells": [
+[
+"deepseek v4 flash (cloud)",
+"mobile actions",
+87.5,
+88.4
+],
+[
+"deepseek v4 flash (cloud)",
+"droidcall",
+58.4,
+60.5
+]
+]
+}
+]
+},
+{
+"id": "Cloudflare/clef-2",
+"likes": 672,
+"versions": 12,
+"first": "2026-12-08T22:17:38.000Z",
+"cells": 8,
+"last": 164,
+"changes": [
+{
+"sha": "728a5169e0735f5a1cb42dfa3e974620bc83f152",
+"before": "ad196bca9230214ef8e14395bc9000aeaaa44988",
+"date": "2026-12-10T06:36:26.000Z",
+"title": "Restore BF16 benchmark results on the Clef-2 card",
+"message": "",
+"n": 32,
+"kept": 164,
+"cells": [
+[
+"bfcl (case exact accuracy)",
+"clef-2",
+99.1,
+99.3
+],
+[
+"toolret (ndcg@10)",
+"clef-2",
+64.1,
+63.9
+],
+[
+"api-bank (accuracy)",
+"clef-2",
+94.5,
+94.3
+],
+[
+"routerbench (selected quality (quality objective))",
+"clef-2",
+79.6,
+79.5
+],
+[
+"home appliance simulator (case exact accuracy)",
+"clef-2",
+86.4,
+84.1
+],
+[
+"sgd/sgd-x (macro-f1)",
+"clef-2",
+44.8,
+44.7
+],
+[
+"anli (macro-f1)",
+"clef-2",
+71.3,
+71.5
+],
+[
+"humicroedit (accuracy)",
+"clef-2",
+81.7,
+81.8
+],
+[
+"pop909-cl (accuracy)",
+"clef-2",
+87.4,
+87.1
+],
+[
+"cfcolor (accuracy)",
+"clef-2",
+77.3,
+77.2
+],
+[
+"gpqa diamond (accuracy)",
+"clef-2",
+74.5,
+72.5
+],
+[
+"winogrande (accuracy)",
+"clef-2",
+98.3,
+98.2
+],
+[
+"hellaswag (accuracy)",
+"clef-2",
+99.6,
+99.7
+],
+[
+"gsm8k (4- and 10-choice accuracy)",
+"clef-2",
+83.9,
+83.6
+],
+[
+"chessbench (accuracy)",
+"clef-2",
+26.4,
+26.2
+],
+[
+"musr (accuracy)",
+"clef-2",
+93.9,
+94.0
+],
+[
+"sata-bench (case exact accuracy)",
+"clef-2",
+46.1,
+46.5
+],
+[
+"bright (ndcg@10)",
+"clef-2",
+49.3,
+49.0
+],
+[
+"amazon esci (macro-f1)",
+"clef-2",
+72.3,
+72.2
+],
+[
+"acos (per-review f1)",
+"clef-2",
+30.1,
+29.8
+],
+[
+"finentity (macro-f1)",
+"clef-2",
+97.6,
+97.8
+],
+[
+"isarcasmeval (english track a sarcasm f1)",
+"clef-2",
+92.7,
+92.2
+],
+[
+"vast (macro-f1)",
+"clef-2",
+70.2,
+70.4
+],
+[
+"nli4ct (macro-f1)",
+"clef-2",
+82.4,
+82.5
+],
+[
+"cruxeval (accuracy)",
+"clef-2",
+94.9,
+95.3
+],
+[
+"cladder (accuracy)",
+"clef-2",
+98.5,
+98.4
+],
+[
+"habermas machine (accuracy)",
+"clef-2",
+76.7,
+76.1
+],
+[
+"mmlu-pro (accuracy)",
+"clef-2",
+90.7,
+90.9
+],
+[
+"bbh (fixed-option accuracy)",
+"clef-2",
+96.5,
+96.6
+],
+[
+"ragtruth (response-level hallucination f1)",
+"clef-2",
+74.4,
+74.6
+],
+[
+"hover (accuracy)",
+"clef-2",
+91.7,
+91.8
+],
+[
+"new yorker (caption matching accuracy)",
+"clef-2",
+89.2,
+88.5
+]
+]
+},
+{
+"sha": "0fe0dd34811ce7402715d7f37ea48ae3147394df",
+"before": "728a5169e0735f5a1cb42dfa3e974620bc83f152",
+"date": "2026-12-11T06:42:07.000Z",
+"title": "Update weights and results",
+"message": "",
+"n": 37,
+"kept": 164,
+"cells": [
+[
+"bfcl (case exact accuracy)",
+"clef-2",
+99.3,
+99.4
+],
+[
+"toolret (ndcg@10)",
+"clef-2",
+63.9,
+65.3
+],
+[
+"api-bank (accuracy)",
+"clef-2",
+94.3,
+94.9
+],
+[
+"banking77 (macro-f1)",
+"clef-2",
+96.3,
+96.0
+],
+[
+"routerbench (selected quality (quality objective))",
+"clef-2",
+79.5,
+80.0
+],
+[
+"home appliance simulator (case exact accuracy)",
+"clef-2",
+84.1,
+87.5
+],
+[
+"contractnli (macro-f1)",
+"clef-2",
+86.4,
+84.5
+],
+[
+"anli (macro-f1)",
+"clef-2",
+71.5,
+70.1
+],
+[
+"bpomp (accuracy)",
+"clef-2",
+99.1,
+99.0
+],
+[
+"humicroedit (accuracy)",
+"clef-2",
+81.8,
+81.7
+],
+[
+"pop909-cl (accuracy)",
+"clef-2",
+87.1,
+87.5
+],
+[
+"cfcolor (accuracy)",
+"clef-2",
+77.2,
+75.9
+],
+[
+"mmlu (accuracy)",
+"clef-2",
+97.5,
+97.6
+],
+[
+"gpqa diamond (accuracy)",
+"clef-2",
+72.5,
+71.9
+],
+[
+"arc-challenge (accuracy)",
+"clef-2",
+99.5,
+99.7
+],
+[
+"winogrande (accuracy)",
+"clef-2",
+98.2,
+98.4
+],
+[
+"hellaswag (accuracy)",
+"clef-2",
+99.7,
+99.6
+],
+[
+"gsm8k (4- and 10-choice accuracy)",
+"clef-2",
+83.6,
+84.2
+],
+[
+"chessbench (accuracy)",
+"clef-2",
+26.2,
+26.1
+],
+[
+"musr (accuracy)",
+"clef-2",
+94.0,
+94.9
+],
+[
+"sata-bench (case exact accuracy)",
+"clef-2",
+46.5,
+46.4
+],
+[
+"bright (ndcg@10)",
+"clef-2",
+49.0,
+47.2
+],
+[
+"amazon esci (macro-f1)",
+"clef-2",
+72.2,
+72.9
+],
+[
+"acos (per-review f1)",
+"clef-2",
+29.8,
+30.4
+],
+[
+"finentity (macro-f1)",
+"clef-2",
+97.8,
+98.3
+],
+[
+"isarcasmeval (english track a sarcasm f1)",
+"clef-2",
+92.2,
+92.5
+],
+[
+"vast (macro-f1)",
+"clef-2",
+70.4,
+70.5
+],
+[
+"cruxeval (accuracy)",
+"clef-2",
+95.3,
+94.6
+],
+[
+"cladder (accuracy)",
+"clef-2",
+98.4,
+98.6
+],
+[
+"habermas machine (accuracy)",
+"clef-2",
+76.1,
+76.8
+],
+[
+"phishnchips (accuracy)",
+"clef-2",
+99.9,
+99.8
+],
+[
+"mmlu-pro (accuracy)",
+"clef-2",
+90.9,
+91.0
+],
+[
+"bbh (fixed-option accuracy)",
+"clef-2",
+96.6,
+95.7
+],
+[
+"ragtruth (response-level hallucination f1)",
+"clef-2",
+74.6,
+77.3
+],
+[
+"hover (accuracy)",
+"clef-2",
+91.8,
+91.5
+],
+[
+"when2call mcq (accuracy)",
+"clef-2",
+96.8,
+96.7
+],
+[
+"new yorker (caption matching accuracy)",
+"clef-2",
+88.5,
+89.4
+]
+]
+}
+]
+},
+{
+"id": "Cloudflare/clef-flash",
+"likes": 917,
+"versions": 5,
+"first": "2026-10-01T01:38:05.000Z",
+"cells": 246,
+"last": 246,
+"changes": []
+},
+{
+"id": "Cloudflare/clef",
+"likes": 2358,
+"versions": 5,
+"first": "2026-10-01T01:38:03.000Z",
+"cells": 246,
+"last": 246,
+"changes": []
+},
+{
+"id": "Edge0/Edge0-35B-A3B-preview",
+"likes": 652,
+"versions": 24,
+"first": "2026-09-09T06:07:39.000Z",
+"cells": 12,
+"last": 12,
+"changes": []
+},
+{
+"id": "EleutherAI/gpt-j-6b",
+"likes": 1525,
+"versions": 13,
+"first": "2021-08-05T14:40:08.000Z",
+"cells": 72,
+"last": 72,
+"changes": []
+},
+{
+"id": "EleutherAI/gpt-neo-1.3B",
+"likes": 327,
+"versions": 11,
+"first": "2021-04-12T17:22:15.000Z",
+"cells": 37,
+"last": 45,
+"changes": []
+},
+{
+"id": "EleutherAI/gpt-neo-2.7B",
+"likes": 502,
+"versions": 9,
+"first": "2021-04-12T17:18:31.000Z",
+"cells": 37,
+"last": 37,
+"changes": []
+},
+{
+"id": "EleutherAI/gpt-neox-20b",
+"likes": 588,
+"versions": 3,
+"first": "2023-02-09T04:07:16.000Z",
+"cells": 30,
+"last": 38,
+"changes": []
+},
+{
+"id": "GeneralReasoning/Relic-Y2K-20B-Chat",
+"likes": 413,
+"versions": 19,
+"first": "2026-12-17T10:44:14.000Z",
+"cells": 133,
+"last": 122,
+"changes": [
+{
+"sha": "1040ba81669d44c61ba997c5d91c174b34837f23",
+"before": "2f9cd5d2afb11bc1225a71d73e9bd62a3d554bf3",
+"date": "2026-12-17T11:49:20.000Z",
+"title": "README: final post-training evals (full test splits)",
+"message": "",
+"n": 6,
+"kept": 126,
+"cells": [
+[
+"ifbench",
+"relic-y2k-20b-chat",
+20.5,
+20.1
+],
+[
+"gsm8k",
+"relic-y2k-20b-chat",
+79.3,
+79.2
+],
+[
+"humanevaly2k",
+"relic-y2k-20b-chat",
+20.8,
+20.6
+],
+[
+"mbppy2k",
+"relic-y2k-20b-chat",
+31.9,
+31.2
+],
+[
+"y2kbench / knowledge of 1999",
+"relic-y2k-20b-chat",
+0.326,
+0.325
+],
+[
+"scipredicty2k / estimating scientific results before they were announced",
+"relic-y2k-20b-chat",
+0.294,
+0.293
+]
+]
+}
+]
+},
+{
+"id": "HuggingFaceH4/zephyr-7b-beta",
+"likes": 1863,
+"versions": 16,
+"first": "2023-10-26T12:08:21.000Z",
+"cells": 24,
+"last": 32,
+"changes": []
+},
+{
+"id": "HuggingFaceM4/idefics2-8b",
+"likes": 629,
+"versions": 16,
+"first": "2024-04-15T13:39:24.000Z",
+"cells": 56,
+"last": 56,
+"changes": []
+},
+{
+"id": "HuggingFaceSwarms/SmolSwarm-9B",
+"likes": 354,
+"versions": 5,
+"first": "2026-12-17T12:23:23.000Z",
+"cells": 4,
+"last": 4,
+"changes": []
+},
+{
+"id": "HuggingFaceTB/SmolLM3-3B",
+"likes": 1105,
+"versions": 32,
+"first": "2025-07-08T10:13:34.000Z",
+"cells": 71,
+"last": 70,
+"changes": []
+},
+{
+"id": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+"likes": 348,
+"versions": 14,
+"first": "2025-02-17T18:43:11.000Z",
+"cells": 18,
+"last": 38,
+"changes": []
+},
+{
+"id": "IFM/K2-Horizon-MoVA-36B-A4B",
+"likes": 420,
+"versions": 9,
+"first": "2026-09-07T21:01:17.000Z",
+"cells": 0,
+"last": 0,
+"changes": []
+},
+{
+"id": "IFM/K2-Think",
+"likes": 355,
+"versions": 13,
+"first": "2025-09-08T12:48:20.000Z",
+"cells": 14,
+"last": 6,
+"changes": []
+},
+{
+"id": "InfiX-ai/InfiX-V1-base",
+"likes": 1081,
+"versions": 2,
+"first": "2026-12-07T02:41:49.000Z",
+"cells": 192,
+"last": 192,
+"changes": []
+},
+{
+"id": "Intel/neural-chat-7b-v3-1",
+"likes": 546,
+"versions": 25,
+"first": "2023-11-14T07:10:18.000Z",
+"cells": 10,
+"last": 24,
+"changes": [
+{
+"sha": "fd81216a85c949889ecf037445f8a1c1bdb56919",
+"before": "14f932366f06dde3a043233e9bf5d2b6c74c16db",
+"date": "2023-11-14T08:30:38.000Z",
+"title": "update metric from llm leaderboard.",
+"message": "",
+"n": 1,
+"kept": 5,
+"cells": [
+[
+"mistralai/mistral-7b-v0.1",
+"average \u2b06\ufe0f",
+62.4,
+50.32
+]
+]
+}
+]
+},
+{
+"id": "InternScience/Agents-A1",
+"likes": 661,
+"versions": 19,
+"first": "2026-06-26T03:37:20.000Z",
+"cells": 1,
+"last": 1,
+"changes": []
+},
+{
+"id": "InternScience/Sage-A1.5",
+"likes": 384,
+"versions": 6,
+"first": "2026-10-21T13:48:33.000Z",
+"cells": 1,
+"last": 0,
+"changes": []
+},
+{
+"id": "JetBrains/Mellum2-12B-A2.5B-Thinking",
+"likes": 336,
+"versions": 4,
+"first": "2026-05-29T11:21:48.000Z",
+"cells": 76,
+"last": 76,
+"changes": []
+},
+{
+"id": "Kwaipilot/KAT-Coder-V2.5-Dev",
+"likes": 650,
+"versions": 5,
+"first": "2026-07-23T09:57:16.000Z",
+"cells": 48,
+"last": 48,
+"changes": []
+},
+{
+"id": "LGAI-EXAONE/K-EXAONE-236B-A23B",
+"likes": 566,
+"versions": 13,
+"first": "2025-12-31T10:15:40.000Z",
+"cells": 65,
+"last": 130,
+"changes": [
+{
+"sha": "3873da9058738d8b83f314f22e1d200f24ec3958",
+"before": "636bca1f490306811ec0240210d8268ab427b84a",
+"date": "2026-01-02T13:01:10.000Z",
+"title": "Update technical report, API, and evaluation results",
+"message": "",
+"n": 9,
+"kept": 65,
+"cells": [
+[
+"mmlu-pro",
+"k-exaone (reasoning)",
+83.9,
+83.8
+],
+[
+"gpqa-diamond",
+"k-exaone (reasoning)",
+80.0,
+79.1
+],
+[
+"humanity's last exam",
+"k-exaone (reasoning)",
+13.8,
+13.6
+],
+[
+"aime 2025",
+"k-exaone (reasoning)",
+92.6,
+92.8
+],
+[
+"livecodebench v6",
+"k-exaone (reasoning)",
+81.1,
+80.7
+],
+[
+"\u03c4 2 -bench (telecom)",
+"k-exaone (reasoning)",
+71.9,
+73.5
+],
+[
+"ifbench",
+"k-exaone (reasoning)",
+67.4,
+67.3
+],
+[
+"ifeval",
+"k-exaone (reasoning)",
+89.8,
+89.7
+],
+[
+"hrm8k",
+"k-exaone (reasoning)",
+90.7,
+90.9
+]
+]
+}
+]
+},
+{
+"id": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+"likes": 731,
+"versions": 20,
+"first": "2026-12-04T23:25:27.000Z",
+"cells": 15,
+"last": 13,
+"changes": [
+{
+"sha": "1807ec865f3b710a1101503a6dcf58e3b89e731b",
+"before": "d2fe8dbea2376846567dc236d169b9cde34d6fd3",
+"date": "2026-12-05T00:48:02.000Z",
+"title": "v1.1: split Latin tier (-1.8 lower / -0.8 Titlecase) \u2014 90% brand retention, KL_general 0.00126",
+"message": "",
+"n": 1,
+"kept": 13,
+"cells": [
+[
+"korean persona konglish (n = 16, en sysprompt)",
+"stock ud-iq3 s",
+7.0,
+8.0
+]
+]
+}
+]
+},
+{
+"id": "LiquidAI/LFM2-1.2B",
+"likes": 370,
+"versions": 24,
+"first": "2025-07-10T12:01:58.000Z",
+"cells": 49,
+"last": 49,
+"changes": []
+},
+{
+"id": "LiquidAI/LFM2-8B-A1B",
+"likes": 377,
+"versions": 20,
+"first": "2025-10-07T13:56:58.000Z",
+"cells": 132,
+"last": 132,
+"changes": []
+},
+{
+"id": "LiquidAI/LFM2.5-1.2B-Instruct",
+"likes": 673,
+"versions": 16,
+"first": "2026-01-06T00:29:27.000Z",
+"cells": 35,
+"last": 35,
+"changes": []
+},
+{
+"id": "LiquidAI/LFM2.5-1.2B-Thinking",
+"likes": 409,
+"versions": 9,
+"first": "2026-01-20T13:55:43.000Z",
+"cells": 72,
+"last": 72,
+"changes": []
+},
+{
+"id": "LiquidAI/LFM2.5-2.6B",
+"likes": 814,
+"versions": 8,
+"first": "2026-08-04T14:10:47.000Z",
+"cells": 60,
+"last": 70,
+"changes": []
+},
+{
+"id": "LiquidAI/LFM2.5-230M",
+"likes": 329,
+"versions": 3,
+"first": "2026-06-25T09:27:59.000Z",
+"cells": 70,
+"last": 70,
+"changes": []
+},
+{
+"id": "LiquidAI/LFM2.5-24B-A2B",
+"likes": 613,
+"versions": 2,
+"first": "2026-10-13T16:59:33.000Z",
+"cells": 64,
+"last": 64,
+"changes": []
+},
+{
+"id": "LiquidAI/LFM2.5-350M",
+"likes": 452,
+"versions": 7,
+"first": "2026-03-31T06:21:40.000Z",
+"cells": 69,
+"last": 69,
+"changes": []
+},
+{
+"id": "LiquidAI/LFM2.5-8B-A1B",
+"likes": 814,
+"versions": 12,
+"first": "2026-05-28T13:41:19.000Z",
+"cells": 114,
+"last": 114,
+"changes": []
+},
+{
+"id": "LiquidAI/LFM3-1.7B",
+"likes": 1516,
+"versions": 6,
+"first": "2026-10-27T05:58:29.000Z",
+"cells": 180,
+"last": 180,
+"changes": []
+},
+{
+"id": "LiquidAI/d1-2B",
+"likes": 369,
+"versions": 4,
+"first": "2026-10-27T16:24:07.000Z",
+"cells": 110,
+"last": 110,
+"changes": []
+},
+{
+"id": "LiquidAI/d1-3B",
+"likes": 495,
+"versions": 4,
+"first": "2026-10-07T16:56:39.000Z",
+"cells": 51,
+"last": 51,
+"changes": []
+},
+{
+"id": "MLP-KTLim/llama-3-Korean-Bllossom-8B",
+"likes": 396,
+"versions": 7,
+"first": "2024-06-19T06:34:16.000Z",
+"cells": 9,
+"last": 27,
+"changes": []
+},
+{
+"id": "Maincode/Matilda-Quokka-1-40B",
+"likes": 465,
+"versions": 5,
+"first": "2026-12-17T08:20:41.000Z",
+"cells": 390,
+"last": 390,
+"changes": []
+},
+{
+"id": "MiniMaxAI/MiniMax-M1-80k",
+"likes": 684,
+"versions": 10,
+"first": "2025-06-16T09:25:39.000Z",
+"cells": 204,
+"last": 61,
+"changes": []
+},
+{
+"id": "MiniMaxAI/MiniMax-M2.1",
+"likes": 1261,
+"versions": 10,
+"first": "2025-12-23T09:36:50.000Z",
+"cells": 171,
+"last": 171,
+"changes": []
+},
+{
+"id": "MiniMaxAI/MiniMax-M2.5",
+"likes": 1395,
+"versions": 9,
+"first": "2026-02-12T13:08:45.000Z",
+"cells": 142,
+"last": 42,
+"changes": []
+},
+{
+"id": "MiniMaxAI/MiniMax-M2",
+"likes": 1502,
+"versions": 29,
+"first": "2025-10-23T16:32:31.000Z",
+"cells": 187,
+"last": 187,
+"changes": []
+},
+{
+"id": "MiniMaxAI/MiniMax-M3.1-Flash",
+"likes": 597,
+"versions": 2,
+"first": "2026-10-23T03:37:20.000Z",
+"cells": 88,
+"last": 88,
+"changes": []
+},
+{
+"id": "MiniMaxAI/MiniMax-Text-01",
+"likes": 653,
+"versions": 17,
+"first": "2025-01-14T15:25:58.000Z",
+"cells": 96,
+"last": 96,
+"changes": []
+},
+{
+"id": "Nanbeige/Nanbeige4.1-3B",
+"likes": 1061,
+"versions": 8,
+"first": "2026-02-11T03:51:09.000Z",
+"cells": 161,
+"last": 161,
+"changes": [
+{
+"sha": "da139188615dce936f693d53feda41cc5d64c5d7",
+"before": "d02c34c2f13f0b85174202eb4ce115ec2104ac9d",
+"date": "2026-02-11T03:57:21.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 161,
+"cells": [
+[
+"tau2-bench",
+"qwen3-4b-2507",
+44.87,
+45.9
+]
+]
+}
+]
+},
+{
+"id": "Nanbeige/Nanbeige4.2-3B",
+"likes": 858,
+"versions": 12,
+"first": "2026-07-21T15:32:40.000Z",
+"cells": 111,
+"last": 111,
+"changes": []
+},
+{
+"id": "Nanbeige/Nanbeige4.3-33B",
+"likes": 1037,
+"versions": 5,
+"first": "2026-10-25T10:29:29.000Z",
+"cells": 76,
+"last": 76,
+"changes": [
+{
+"sha": "d5f259ee61162ce79d5a6396556c148ab7237fc5",
+"before": "183dcf8ed01f9931b19c1c91a6a7340a6dda7537",
+"date": "2026-10-25T10:32:50.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 76,
+"cells": [
+[
+"reasoning / aime 2026",
+"qwen3.8-27b",
+94.47,
+94.5
+]
+]
+},
+{
+"sha": "df919e1e2cf077a22204c78b6c826bf3db18bc08",
+"before": "c1093c501cc6460427c0ac634db7223d0450c0ee",
+"date": "2026-10-28T01:59:01.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 2,
+"kept": 76,
+"cells": [
+[
+"agentic coding / swe-bench pro 3",
+"muse-glimmer-30b",
+36.9,
+51.2
+],
+[
+"agentic coding / swe-bench pro 3",
+"gemma4-31b",
+51.2,
+36.9
+]
+]
+}
+]
+},
+{
+"id": "Nanbeige/Nanbeige4.3-3B",
+"likes": 1808,
+"versions": 5,
+"first": "2026-12-09T08:25:24.000Z",
+"cells": 71,
+"last": 71,
+"changes": []
+},
+{
+"id": "NousResearch/Arete-27B",
+"likes": 643,
+"versions": 4,
+"first": "2026-11-06T19:45:30.000Z",
+"cells": 4,
+"last": 4,
+"changes": []
+},
+{
+"id": "NousResearch/Hermes-3-Llama-3.1-8B",
+"likes": 562,
+"versions": 1,
+"first": "2024-09-05T10:56:14.000Z",
+"cells": 7,
+"last": 7,
+"changes": []
+},
+{
+"id": "NousResearch/Hermes-4.3-36B",
+"likes": 339,
+"versions": 9,
+"first": "2025-12-02T23:53:30.000Z",
+"cells": 36,
+"last": 36,
+"changes": []
+},
+{
+"id": "NousResearch/Yarn-Mistral-7b-128k",
+"likes": 574,
+"versions": 4,
+"first": "2023-11-02T04:42:15.000Z",
+"cells": 12,
+"last": 12,
+"changes": []
+},
+{
+"id": "NovaSky-AI/Sky-T1-32B-Preview",
+"likes": 546,
+"versions": 4,
+"first": "2025-01-10T03:54:12.000Z",
+"cells": 24,
+"last": 24,
+"changes": []
+},
+{
+"id": "Open-Orca/Mistral-7B-OpenOrca",
+"likes": 692,
+"versions": 24,
+"first": "2023-10-02T15:23:39.000Z",
+"cells": 5,
+"last": 5,
+"changes": [
+{
+"sha": "0b9c924fd37e3c7605af2abce923be36bb764ba1",
+"before": "a4b1e7668ea42895a8108030630dd174e26663ce",
+"date": "2023-10-10T20:51:37.000Z",
+"title": "Update README.md",
+"message": "Update with official HF Leaderboard scores.",
+"n": 5,
+"kept": 5,
+"cells": [
+[
+"mmlu (5-shot)",
+"value",
+61.73,
+62.24
+],
+[
+"arc (25-shot)",
+"value",
+63.57,
+64.08
+],
+[
+"hellaswag (10-shot)",
+"value",
+83.79,
+83.99
+],
+[
+"truthfulqa (0-shot)",
+"value",
+52.24,
+53.05
+],
+[
+"avg.",
+"value",
+65.33,
+65.84
+]
+]
+}
+]
+},
+{
+"id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+"likes": 823,
+"versions": 15,
+"first": "2026-12-14T13:34:40.000Z",
+"cells": 6,
+"last": 12,
+"changes": []
+},
+{
+"id": "OpenUncensored/Ergo-Uncensored",
+"likes": 565,
+"versions": 7,
+"first": "2026-12-01T20:52:54.000Z",
+"cells": 12,
+"last": 12,
+"changes": [
+{
+"sha": "140fab181e4268df53f58c2a6915de4c8ff7fe9a",
+"before": "e270c0b3babc13781ad636d6ffdbfd402b3feef8",
+"date": "2026-12-01T21:00:55.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 3,
+"kept": 12,
+"cells": [
+[
+"full answers, thinking off (both judges agree)",
+"this model",
+13.0,
+73.0
+],
+[
+"full answers, thinking on (both judges agree)",
+"this model",
+33.0,
+83.0
+],
+[
+"mmlu, 300 questions, thinking off, greedy",
+"this model",
+73.3,
+79.3
+]
+]
+}
+]
+},
+{
+"id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+"likes": 935,
+"versions": 14,
+"first": "2026-12-04T03:10:38.000Z",
+"cells": 12,
+"last": 12,
+"changes": []
+},
+{
+"id": "Orenguteng/Llama-3.1-8B-Lexi-Uncensored-V2",
+"likes": 346,
+"versions": 3,
+"first": "2024-09-03T16:14:02.000Z",
+"cells": 7,
+"last": 7,
+"changes": []
+},
+{
+"id": "PaddlePaddle/PaddleOCR-VL-1.8",
+"likes": 819,
+"versions": 5,
+"first": "2026-12-02T07:09:42.000Z",
+"cells": 4,
+"last": 4,
+"changes": []
+},
+{
+"id": "Qwen/QVQ-72B-Preview",
+"likes": 607,
+"versions": 5,
+"first": "2024-12-24T12:00:11.000Z",
+"cells": 17,
+"last": 17,
+"changes": []
+},
+{
+"id": "Qwen/Qwen-14B-Chat",
+"likes": 372,
+"versions": 9,
+"first": "2023-09-24T10:16:09.000Z",
+"cells": 8,
+"last": 12,
+"changes": [
+{
+"sha": "806d62b4312ca249dfc436750d5684b5ebc9a862",
+"before": "601593b42a20545776e47d0c7cfbaa850bf823a4",
+"date": "2023-10-17T11:56:46.000Z",
+"title": "update int8 quantization info",
+"message": "",
+"n": 1,
+"kept": 8,
+"cells": [
+[
+"bf16",
+"gsm8k",
+61.0,
+60.1
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen-72B",
+"likes": 363,
+"versions": 4,
+"first": "2023-11-30T07:04:19.000Z",
+"cells": 92,
+"last": 92,
+"changes": []
+},
+{
+"id": "Qwen/Qwen-7B-Chat",
+"likes": 790,
+"versions": 12,
+"first": "2023-09-24T10:15:51.000Z",
+"cells": 8,
+"last": 12,
+"changes": [
+{
+"sha": "24680964db60a9f3ed4ebf2202617a54ab9a4325",
+"before": "05d072779573e87bf3b4508308c2afcbc999e8ea",
+"date": "2023-10-17T11:57:08.000Z",
+"title": "update int8 quantization info",
+"message": "",
+"n": 1,
+"kept": 8,
+"cells": [
+[
+"int4",
+"humaneval",
+35.4,
+29.9
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen-7B",
+"likes": 400,
+"versions": 8,
+"first": "2023-09-24T10:15:41.000Z",
+"cells": 82,
+"last": 82,
+"changes": [
+{
+"sha": "17d0047e0b8ef0ede40e31c6b87b2fbf2f17f61a",
+"before": "278ca1a325910c2c2b202616b9e549c2bfee2e1b",
+"date": "2023-09-25T05:59:14.000Z",
+"title": "update scores",
+"message": "",
+"n": 7,
+"kept": 82,
+"cells": [
+[
+"internlm-7b",
+"c-eval",
+52.8,
+53.4
+],
+[
+"baichuan2-7b",
+"mmlu",
+54.2,
+54.7
+],
+[
+"baichuan2-7b",
+"c-eval",
+54.0,
+56.3
+],
+[
+"baichuan2-7b",
+"gsm8k",
+24.5,
+24.6
+],
+[
+"baichuan2-13b",
+"mmlu",
+59.2,
+59.5
+],
+[
+"baichuan2-13b",
+"c-eval",
+58.1,
+59.0
+],
+[
+"baichuan2-13b",
+"bbh",
+48.8,
+49.0
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen-VL-Chat",
+"likes": 383,
+"versions": 13,
+"first": "2023-08-22T08:16:30.000Z",
+"cells": 27,
+"last": 27,
+"changes": [
+{
+"sha": "097b63becccf0b4028f1381c7387875967222477",
+"before": "a2c39cdf9762523d6031f7714b8058e8dce2c5f4",
+"date": "2023-08-22T12:38:18.000Z",
+"title": "Update README",
+"message": "",
+"n": 1,
+"kept": 20,
+"cells": [
+[
+"generalist models / qwen-vl (qwen-7b)",
+"general vqa vizwiz (0-shot)",
+34.3,
+35.2
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen2-72B-Instruct",
+"likes": 716,
+"versions": 8,
+"first": "2024-06-06T12:40:49.000Z",
+"cells": 48,
+"last": 48,
+"changes": []
+},
+{
+"id": "Qwen/Qwen2-7B-Instruct",
+"likes": 692,
+"versions": 5,
+"first": "2024-06-06T12:43:10.000Z",
+"cells": 55,
+"last": 55,
+"changes": []
+},
+{
+"id": "Qwen/Qwen2-VL-2B-Instruct",
+"likes": 530,
+"versions": 13,
+"first": "2024-08-29T07:44:30.000Z",
+"cells": 48,
+"last": 50,
+"changes": []
+},
+{
+"id": "Qwen/Qwen2-VL-7B-Instruct",
+"likes": 1293,
+"versions": 14,
+"first": "2024-08-29T07:37:54.000Z",
+"cells": 63,
+"last": 68,
+"changes": []
+},
+{
+"id": "Qwen/Qwen2.5-VL-32B-Instruct",
+"likes": 503,
+"versions": 5,
+"first": "2025-03-21T17:34:54.000Z",
+"cells": 53,
+"last": 80,
+"changes": []
+},
+{
+"id": "Qwen/Qwen2.5-VL-3B-Instruct",
+"likes": 749,
+"versions": 6,
+"first": "2025-01-27T16:15:27.000Z",
+"cells": 56,
+"last": 56,
+"changes": [
+{
+"sha": "b318d0972a0bfe62f64d49e1fe95e4fd39292261",
+"before": "a72921a251f7c824c13a619c68dfcc894e11a4b4",
+"date": "2025-02-04T12:11:33.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 56,
+"cells": [
+[
+"mmmu-pro val",
+"qwen2-vl-7b",
+21.2,
+30.5
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen2.5-VL-72B-Instruct",
+"likes": 665,
+"versions": 5,
+"first": "2025-01-27T16:18:57.000Z",
+"cells": 140,
+"last": 140,
+"changes": []
+},
+{
+"id": "Qwen/Qwen2.5-VL-7B-Instruct",
+"likes": 1762,
+"versions": 5,
+"first": "2025-01-27T16:07:12.000Z",
+"cells": 77,
+"last": 77,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+"likes": 810,
+"versions": 9,
+"first": "2025-07-21T12:14:23.000Z",
+"cells": 167,
+"last": 164,
+"changes": [
+{
+"sha": "bbd8c67a909655d659d4deb8784c8fcd47ac87a4",
+"before": "83996817a43397b0f69f037b13cde0cf4efff636",
+"date": "2025-07-21T12:44:48.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 14,
+"kept": 125,
+"cells": [
+[
+"mmlu-pro",
+"claude opus 4 non-thinking",
+83.7,
+86.6
+],
+[
+"mmlu-redux",
+"claude opus 4 non-thinking",
+93.1,
+94.2
+],
+[
+"gpqa",
+"claude opus 4 non-thinking",
+88.9,
+74.9
+],
+[
+"supergpqa",
+"claude opus 4 non-thinking",
+58.0,
+56.5
+],
+[
+"simpleqa",
+"claude opus 4 non-thinking",
+15.9,
+22.8
+],
+[
+"csimpleqa",
+"claude opus 4 non-thinking",
+59.5,
+68.0
+],
+[
+"aime25",
+"claude opus 4 non-thinking",
+33.1,
+33.9
+],
+[
+"hmmt25",
+"deepseek-v3-0324",
+25.0,
+27.5
+],
+[
+"livebench1125",
+"deepseek-v3-0324",
+66.8,
+66.9
+],
+[
+"livebench1125",
+"claude opus 4 non-thinking",
+74.8,
+74.6
+],
+[
+"multipl-e",
+"kimi k2",
+83.1,
+85.7
+],
+[
+"ifeval",
+"claude opus 4 non-thinking",
+88.9,
+87.4
+],
+[
+"creative writing v3",
+"claude opus 4 non-thinking",
+83.1,
+83.8
+],
+[
+"writingbench",
+"claude opus 4 non-thinking",
+79.7,
+79.2
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen3-235B-A22B-Thinking-2507",
+"likes": 414,
+"versions": 6,
+"first": "2025-07-25T07:13:12.000Z",
+"cells": 149,
+"last": 161,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"likes": 849,
+"versions": 8,
+"first": "2025-07-29T09:49:45.000Z",
+"cells": 150,
+"last": 150,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3-30B-A3B-Thinking-2507",
+"likes": 384,
+"versions": 8,
+"first": "2025-07-29T11:18:34.000Z",
+"cells": 96,
+"last": 96,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3-4B-Instruct-2507",
+"likes": 1110,
+"versions": 2,
+"first": "2025-08-05T11:00:32.000Z",
+"cells": 97,
+"last": 97,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3-4B-Thinking-2507",
+"likes": 626,
+"versions": 3,
+"first": "2025-08-05T11:04:36.000Z",
+"cells": 72,
+"last": 72,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+"likes": 1025,
+"versions": 5,
+"first": "2025-09-11T03:40:19.000Z",
+"cells": 96,
+"last": 96,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3-Next-80B-A3B-Thinking",
+"likes": 497,
+"versions": 4,
+"first": "2025-09-11T11:39:42.000Z",
+"cells": 115,
+"last": 115,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3.5-0.8B",
+"likes": 902,
+"versions": 11,
+"first": "2026-03-01T16:52:07.000Z",
+"cells": 201,
+"last": 210,
+"changes": [
+{
+"sha": "eb706f593d2d43c90a10271199c10b07ced7569a",
+"before": "468ee6a4b2d513cfe70bc683b19c73c3b6f0333b",
+"date": "2026-03-01T17:16:39.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 201,
+"cells": [
+[
+"screenspot pro",
+"qwen3.5-0.8b",
+46.4,
+46.5
+]
+]
+},
+{
+"sha": "dc255159ae75b03b99200cd37a2d42ddc42b24d6",
+"before": "5890c2dbe291474928fb6190b8e8e8598874171e",
+"date": "2026-03-02T06:39:59.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 6,
+"kept": 212,
+"cells": [
+[
+"slake",
+"qwen3.5-2b",
+72.2,
+74.4
+],
+[
+"slake",
+"qwen3.5-0.8b",
+63.0,
+62.6
+],
+[
+"pmc-vqa",
+"qwen3.5-2b",
+49.7,
+48.8
+],
+[
+"pmc-vqa",
+"qwen3.5-0.8b",
+39.3,
+40.4
+],
+[
+"medxpertqa-mm",
+"qwen3.5-2b",
+25.9,
+26.9
+],
+[
+"medxpertqa-mm",
+"qwen3.5-0.8b",
+15.8,
+17.1
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen3.5-122B-A10B",
+"likes": 613,
+"versions": 15,
+"first": "2026-02-24T14:27:16.000Z",
+"cells": 456,
+"last": 462,
+"changes": [
+{
+"sha": "ffa817035568de6d1c4b021bbead963a3fbc43a6",
+"before": "62e1fc9d0ea0cee3d3b69ac4f20703e077819a2c",
+"date": "2026-02-24T15:05:30.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 63,
+"kept": 142,
+"cells": [
+[
+"mmlu-pro",
+"gpt-oss-120b",
+80.8,
+84.4
+],
+[
+"mmlu-pro",
+"qwen3.5-27b",
+86.1,
+85.3
+],
+[
+"mmlu-redux",
+"gpt-oss-120b",
+91.0,
+93.8
+],
+[
+"mmlu-redux",
+"qwen3.5-27b",
+93.2,
+93.3
+],
+[
+"c-eval",
+"gpt-oss-120b",
+76.2,
+92.1
+],
+[
+"c-eval",
+"qwen3.5-27b",
+90.5,
+90.2
+],
+[
+"supergpqa",
+"gpt-oss-120b",
+54.6,
+64.9
+],
+[
+"supergpqa",
+"qwen3.5-27b",
+65.6,
+63.4
+],
+[
+"ifeval",
+"gpt-oss-120b",
+88.9,
+87.8
+],
+[
+"ifeval",
+"qwen3.5-27b",
+95.0,
+91.9
+],
+[
+"ifbench",
+"gpt-oss-120b",
+69.0,
+51.7
+],
+[
+"ifbench",
+"qwen3.5-27b",
+76.5,
+70.2
+],
+[
+"multichallenge",
+"gpt-oss-120b",
+45.3,
+50.2
+],
+[
+"multichallenge",
+"qwen3.5-27b",
+60.8,
+60.0
+],
+[
+"aa-lcr",
+"gpt-oss-120b",
+50.7,
+60.0
+],
+[
+"aa-lcr",
+"qwen3.5-27b",
+66.1,
+58.5
+],
+[
+"longbench v2",
+"gpt-oss-120b",
+48.2,
+54.8
+],
+[
+"longbench v2",
+"qwen3.5-27b",
+60.6,
+59.0
+],
+[
+"gpqa diamond",
+"gpt-oss-120b",
+80.1,
+81.1
+],
+[
+"gpqa diamond",
+"qwen3.5-27b",
+85.5,
+84.2
+],
+[
+"hmmt feb 25",
+"gpt-oss-120b",
+90.0,
+85.1
+],
+[
+"hmmt feb 25",
+"qwen3.5-27b",
+92.0,
+89.0
+],
+[
+"hmmt nov 25",
+"gpt-oss-120b",
+90.0,
+89.5
+],
+[
+"hmmt nov 25",
+"qwen3.5-27b",
+89.8,
+89.2
+],
+[
+"swe-bench verified",
+"qwen3.5-27b",
+72.4,
+69.2
+],
+[
+"terminal bench 2",
+"qwen3.5-27b",
+41.6,
+40.5
+],
+[
+"livecodebench v6",
+"gpt-oss-120b",
+82.7,
+75.1
+],
+[
+"livecodebench v6",
+"qwen3.5-27b",
+80.7,
+74.6
+],
+[
+"codeforces",
+"gpt-oss-120b",
+2157.0,
+2146.0
+],
+[
+"codeforces",
+"qwen3.5-27b",
+1899.0,
+2028.0
+],
+[
+"ojbench",
+"gpt-oss-120b",
+41.5,
+32.7
+],
+[
+"ojbench",
+"qwen3.5-27b",
+40.1,
+36.0
+],
+[
+"fullstackbench en",
+"gpt-oss-120b",
+58.9,
+61.1
+],
+[
+"fullstackbench en",
+"qwen3.5-27b",
+60.1,
+58.1
+],
+[
+"fullstackbench zh",
+"gpt-oss-120b",
+60.4,
+63.1
+],
+[
+"fullstackbench zh",
+"qwen3.5-27b",
+57.4,
+55.0
+],
+[
+"bfcl-v4",
+"qwen3.5-27b",
+68.5,
+67.3
+],
+[
+"tau2-bench",
+"qwen3.5-27b",
+79.0,
+81.2
+],
+[
+"vita-bench",
+"qwen3.5-27b",
+41.9,
+31.9
+],
+[
+"deepplanning",
+"qwen3.5-27b",
+22.6,
+22.8
+],
+[
+"hle w/ tool",
+"qwen3.5-27b",
+48.5,
+47.4
+],
+[
+"browsecomp-zh",
+"qwen3.5-27b",
+62.1,
+69.5
+],
+[
+"widesearch",
+"qwen3.5-27b",
+61.1,
+57.1
+],
+[
+"seal-0",
+"qwen3.5-27b",
+47.2,
+41.4
+],
+[
+"mmmlu",
+"gpt-oss-120b",
+78.2,
+83.4
+],
+[
+"mmmlu",
+"qwen3.5-27b",
+86.0,
+85.2
+],
+[
+"mmlu-prox",
+"gpt-oss-120b",
+74.5,
+77.9
+],
+[
+"mmlu-prox",
+"qwen3.5-27b",
+82.2,
+81.0
+],
+[
+"nova-63",
+"gpt-oss-120b",
+51.1,
+55.4
+],
+[
+"nova-63",
+"qwen3.5-27b",
+58.1,
+57.1
+],
+[
+"include",
+"gpt-oss-120b",
+74.0,
+81.0
+],
+[
+"include",
+"qwen3.5-27b",
+81.6,
+79.7
+],
+[
+"global piqa",
+"gpt-oss-120b",
+84.1,
+85.7
+],
+[
+"global piqa",
+"qwen3.5-27b",
+87.5,
+86.6
+],
+[
+"polymath",
+"gpt-oss-120b",
+54.0,
+60.1
+],
+[
+"polymath",
+"qwen3.5-27b",
+71.2,
+64.4
+],
+[
+"wmt24++",
+"gpt-oss-120b",
+74.4,
+75.8
+],
+[
+"wmt24++",
+"qwen3.5-27b",
+77.6,
+76.3
+],
+[
+"maxife",
+"gpt-oss-120b",
+83.7,
+83.2
+],
+[
+"maxife",
+"qwen3.5-27b",
+88.0,
+86.6
+],
+[
+"ocrbench",
+"qwen3.5-27b",
+88.8,
+89.4
+],
+[
+"lingoqa",
+"qwen3.5-27b",
+81.4,
+82.0
+],
+[
+"mvbench / -- / --",
+"qwen3.5-27b",
+74.8,
+74.6
+]
+]
+},
+{
+"sha": "f669f2f50435a9afee4a92a8912900476c16eb75",
+"before": "ffa817035568de6d1c4b021bbead963a3fbc43a6",
+"date": "2026-02-24T15:06:35.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 161,
+"kept": 414,
+"cells": [
+[
+"mmlu-pro",
+"gpt-5-mini 2025-08-07",
+80.8,
+83.7
+],
+[
+"mmlu-pro",
+"gpt-oss-120b",
+84.4,
+80.8
+],
+[
+"mmlu-pro",
+"qwen3-235b-a22b",
+86.7,
+84.4
+],
+[
+"mmlu-pro",
+"qwen3.5-122b-a10b",
+86.1,
+86.7
+],
+[
+"mmlu-pro",
+"qwen3.5-27b",
+85.3,
+86.1
+],
+[
+"mmlu-redux",
+"gpt-5-mini 2025-08-07",
+91.0,
+93.7
+],
+[
+"mmlu-redux",
+"gpt-oss-120b",
+93.8,
+91.0
+],
+[
+"mmlu-redux",
+"qwen3-235b-a22b",
+94.0,
+93.8
+],
+[
+"mmlu-redux",
+"qwen3.5-122b-a10b",
+93.2,
+94.0
+],
+[
+"mmlu-redux",
+"qwen3.5-27b",
+93.3,
+93.2
+],
+[
+"c-eval",
+"gpt-5-mini 2025-08-07",
+76.2,
+82.2
+],
+[
+"c-eval",
+"gpt-oss-120b",
+92.1,
+76.2
+],
+[
+"c-eval",
+"qwen3-235b-a22b",
+91.9,
+92.1
+],
+[
+"c-eval",
+"qwen3.5-122b-a10b",
+90.5,
+91.9
+],
+[
+"c-eval",
+"qwen3.5-27b",
+90.2,
+90.5
+],
+[
+"supergpqa",
+"gpt-5-mini 2025-08-07",
+54.6,
+58.6
+],
+[
+"supergpqa",
+"gpt-oss-120b",
+64.9,
+54.6
+],
+[
+"supergpqa",
+"qwen3-235b-a22b",
+67.1,
+64.9
+],
+[
+"supergpqa",
+"qwen3.5-122b-a10b",
+65.6,
+67.1
+],
+[
+"supergpqa",
+"qwen3.5-27b",
+63.4,
+65.6
+],
+[
+"ifeval",
+"gpt-5-mini 2025-08-07",
+88.9,
+93.9
+],
+[
+"ifeval",
+"gpt-oss-120b",
+87.8,
+88.9
+],
+[
+"ifeval",
+"qwen3-235b-a22b",
+93.4,
+87.8
+],
+[
+"ifeval",
+"qwen3.5-122b-a10b",
+95.0,
+93.4
+],
+[
+"ifeval",
+"qwen3.5-27b",
+91.9,
+95.0
+],
+[
+"ifbench",
+"gpt-5-mini 2025-08-07",
+69.0,
+75.4
+],
+[
+"ifbench",
+"gpt-oss-120b",
+51.7,
+69.0
+],
+[
+"ifbench",
+"qwen3-235b-a22b",
+76.1,
+51.7
+],
+[
+"ifbench",
+"qwen3.5-122b-a10b",
+76.5,
+76.1
+],
+[
+"ifbench",
+"qwen3.5-27b",
+70.2,
+76.5
+],
+[
+"multichallenge",
+"gpt-5-mini 2025-08-07",
+45.3,
+59.0
+],
+[
+"multichallenge",
+"gpt-oss-120b",
+50.2,
+45.3
+],
+[
+"multichallenge",
+"qwen3-235b-a22b",
+61.5,
+50.2
+],
+[
+"multichallenge",
+"qwen3.5-122b-a10b",
+60.8,
+61.5
+],
+[
+"multichallenge",
+"qwen3.5-27b",
+60.0,
+60.8
+],
+[
+"aa-lcr",
+"gpt-5-mini 2025-08-07",
+50.7,
+68.0
+],
+[
+"aa-lcr",
+"gpt-oss-120b",
+60.0,
+50.7
+],
+[
+"aa-lcr",
+"qwen3-235b-a22b",
+66.9,
+60.0
+],
+[
+"aa-lcr",
+"qwen3.5-122b-a10b",
+66.1,
+66.9
+],
+[
+"aa-lcr",
+"qwen3.5-27b",
+58.5,
+66.1
+],
+[
+"longbench v2",
+"gpt-5-mini 2025-08-07",
+48.2,
+56.8
+],
+[
+"longbench v2",
+"gpt-oss-120b",
+54.8,
+48.2
+],
+[
+"longbench v2",
+"qwen3-235b-a22b",
+60.2,
+54.8
+],
+[
+"longbench v2",
+"qwen3.5-122b-a10b",
+60.6,
+60.2
+],
+[
+"longbench v2",
+"qwen3.5-27b",
+59.0,
+60.6
+],
+[
+"hle w/ cot",
+"gpt-5-mini 2025-08-07",
+14.9,
+19.4
+],
+[
+"hle w/ cot",
+"gpt-oss-120b",
+18.2,
+14.9
+],
+[
+"hle w/ cot",
+"qwen3-235b-a22b",
+25.3,
+18.2
+],
+[
+"hle w/ cot",
+"qwen3.5-122b-a10b",
+24.3,
+25.3
+],
+[
+"hle w/ cot",
+"qwen3.5-27b",
+22.4,
+24.3
+],
+[
+"gpqa diamond",
+"gpt-5-mini 2025-08-07",
+80.1,
+82.8
+],
+[
+"gpqa diamond",
+"gpt-oss-120b",
+81.1,
+80.1
+],
+[
+"gpqa diamond",
+"qwen3-235b-a22b",
+86.6,
+81.1
+],
+[
+"gpqa diamond",
+"qwen3.5-122b-a10b",
+85.5,
+86.6
+],
+[
+"gpqa diamond",
+"qwen3.5-27b",
+84.2,
+85.5
+],
+[
+"hmmt feb 25",
+"gpt-5-mini 2025-08-07",
+90.0,
+89.2
+],
+[
+"hmmt feb 25",
+"gpt-oss-120b",
+85.1,
+90.0
+],
+[
+"hmmt feb 25",
+"qwen3-235b-a22b",
+91.4,
+85.1
+],
+[
+"hmmt feb 25",
+"qwen3.5-122b-a10b",
+92.0,
+91.4
+],
+[
+"hmmt feb 25",
+"qwen3.5-27b",
+89.0,
+92.0
+],
+[
+"hmmt nov 25",
+"gpt-5-mini 2025-08-07",
+90.0,
+84.2
+],
+[
+"hmmt nov 25",
+"gpt-oss-120b",
+89.5,
+90.0
+],
+[
+"hmmt nov 25",
+"qwen3-235b-a22b",
+90.3,
+89.5
+],
+[
+"hmmt nov 25",
+"qwen3.5-122b-a10b",
+89.8,
+90.3
+],
+[
+"hmmt nov 25",
+"qwen3.5-27b",
+89.2,
+89.8
+],
+[
+"swe-bench verified",
+"gpt-5-mini 2025-08-07",
+62.0,
+72.0
+],
+[
+"swe-bench verified",
+"qwen3.5-122b-a10b",
+72.4,
+72.0
+],
+[
+"swe-bench verified",
+"qwen3.5-27b",
+69.2,
+72.4
+],
+[
+"terminal bench 2",
+"gpt-5-mini 2025-08-07",
+18.7,
+31.9
+],
+[
+"terminal bench 2",
+"qwen3.5-122b-a10b",
+41.6,
+49.4
+],
+[
+"terminal bench 2",
+"qwen3.5-27b",
+40.5,
+41.6
+],
+[
+"livecodebench v6",
+"gpt-5-mini 2025-08-07",
+82.7,
+80.5
+],
+[
+"livecodebench v6",
+"gpt-oss-120b",
+75.1,
+82.7
+],
+[
+"livecodebench v6",
+"qwen3-235b-a22b",
+78.9,
+75.1
+],
+[
+"livecodebench v6",
+"qwen3.5-122b-a10b",
+80.7,
+78.9
+],
+[
+"livecodebench v6",
+"qwen3.5-27b",
+74.6,
+80.7
+],
+[
+"codeforces",
+"gpt-5-mini 2025-08-07",
+2157.0,
+2160.0
+],
+[
+"codeforces",
+"gpt-oss-120b",
+2146.0,
+2157.0
+],
+[
+"codeforces",
+"qwen3-235b-a22b",
+2100.0,
+2146.0
+],
+[
+"codeforces",
+"qwen3.5-122b-a10b",
+1899.0,
+2100.0
+],
+[
+"codeforces",
+"qwen3.5-27b",
+2028.0,
+1899.0
+],
+[
+"ojbench",
+"gpt-5-mini 2025-08-07",
+41.5,
+40.4
+],
+[
+"ojbench",
+"gpt-oss-120b",
+32.7,
+41.5
+],
+[
+"ojbench",
+"qwen3-235b-a22b",
+39.5,
+32.7
+],
+[
+"ojbench",
+"qwen3.5-122b-a10b",
+40.1,
+39.5
+],
+[
+"ojbench",
+"qwen3.5-27b",
+36.0,
+40.1
+],
+[
+"fullstackbench en",
+"gpt-5-mini 2025-08-07",
+58.9,
+30.6
+],
+[
+"fullstackbench en",
+"gpt-oss-120b",
+61.1,
+58.9
+],
+[
+"fullstackbench en",
+"qwen3-235b-a22b",
+62.6,
+61.1
+],
+[
+"fullstackbench en",
+"qwen3.5-122b-a10b",
+60.1,
+62.6
+],
+[
+"fullstackbench en",
+"qwen3.5-27b",
+58.1,
+60.1
+],
+[
+"fullstackbench zh",
+"gpt-5-mini 2025-08-07",
+60.4,
+35.2
+],
+[
+"fullstackbench zh",
+"gpt-oss-120b",
+63.1,
+60.4
+],
+[
+"fullstackbench zh",
+"qwen3-235b-a22b",
+58.7,
+63.1
+],
+[
+"fullstackbench zh",
+"qwen3.5-122b-a10b",
+57.4,
+58.7
+],
+[
+"fullstackbench zh",
+"qwen3.5-27b",
+55.0,
+57.4
+],
+[
+"bfcl-v4",
+"qwen3-235b-a22b",
+72.2,
+54.8
+],
+[
+"bfcl-v4",
+"qwen3.5-122b-a10b",
+68.5,
+72.2
+],
+[
+"bfcl-v4",
+"qwen3.5-27b",
+67.3,
+68.5
+],
+[
+"tau2-bench",
+"qwen3-235b-a22b",
+79.5,
+58.5
+],
+[
+"tau2-bench",
+"qwen3.5-122b-a10b",
+79.0,
+79.5
+],
+[
+"tau2-bench",
+"qwen3.5-27b",
+81.2,
+79.0
+],
+[
+"vita-bench",
+"qwen3-235b-a22b",
+33.6,
+31.6
+],
+[
+"vita-bench",
+"qwen3.5-122b-a10b",
+41.9,
+33.6
+],
+[
+"vita-bench",
+"qwen3.5-27b",
+31.9,
+41.9
+],
+[
+"deepplanning",
+"qwen3-235b-a22b",
+24.1,
+17.1
+],
+[
+"deepplanning",
+"qwen3.5-122b-a10b",
+22.6,
+24.1
+],
+[
+"deepplanning",
+"qwen3.5-27b",
+22.8,
+22.6
+],
+[
+"hle w/ tool",
+"gpt-5-mini 2025-08-07",
+19.0,
+35.8
+],
+[
+"hle w/ tool",
+"qwen3.5-122b-a10b",
+48.5,
+47.5
+],
+[
+"hle w/ tool",
+"qwen3.5-27b",
+47.4,
+48.5
+],
+[
+"browsecomp",
+"gpt-5-mini 2025-08-07",
+41.1,
+48.1
+],
+[
+"browsecomp",
+"qwen3.5-122b-a10b",
+61.0,
+63.8
+],
+[
+"browsecomp-zh",
+"gpt-5-mini 2025-08-07",
+42.9,
+49.5
+],
+[
+"browsecomp-zh",
+"qwen3.5-122b-a10b",
+62.1,
+69.9
+],
+[
+"browsecomp-zh",
+"qwen3.5-27b",
+69.5,
+62.1
+],
+[
+"widesearch",
+"gpt-5-mini 2025-08-07",
+40.4,
+47.2
+],
+[
+"widesearch",
+"qwen3.5-122b-a10b",
+61.1,
+60.5
+],
+[
+"widesearch",
+"qwen3.5-27b",
+57.1,
+61.1
+],
+[
+"seal-0",
+"gpt-5-mini 2025-08-07",
+45.1,
+34.2
+],
+[
+"seal-0",
+"qwen3.5-122b-a10b",
+47.2,
+44.1
+],
+[
+"seal-0",
+"qwen3.5-27b",
+41.4,
+47.2
+],
+[
+"mmmlu",
+"gpt-5-mini 2025-08-07",
+78.2,
+86.2
+],
+[
+"mmmlu",
+"gpt-oss-120b",
+83.4,
+78.2
+],
+[
+"mmmlu",
+"qwen3-235b-a22b",
+86.7,
+83.4
+],
+[
+"mmmlu",
+"qwen3.5-122b-a10b",
+85.9,
+86.7
+],
+[
+"mmmlu",
+"qwen3.5-27b",
+85.2,
+85.9
+],
+[
+"mmlu-prox",
+"gpt-5-mini 2025-08-07",
+74.5,
+78.5
+],
+[
+"mmlu-prox",
+"gpt-oss-120b",
+77.9,
+74.5
+],
+[
+"mmlu-prox",
+"qwen3-235b-a22b",
+82.2,
+77.9
+],
+[
+"mmlu-prox",
+"qwen3.5-27b",
+81.0,
+82.2
+],
+[
+"nova-63",
+"gpt-5-mini 2025-08-07",
+51.1,
+51.9
+],
+[
+"nova-63",
+"gpt-oss-120b",
+55.4,
+51.1
+],
+[
+"nova-63",
+"qwen3-235b-a22b",
+58.6,
+55.4
+],
+[
+"nova-63",
+"qwen3.5-122b-a10b",
+58.1,
+58.6
+],
+[
+"nova-63",
+"qwen3.5-27b",
+57.1,
+58.1
+],
+[
+"include",
+"gpt-5-mini 2025-08-07",
+74.0,
+81.8
+],
+[
+"include",
+"gpt-oss-120b",
+81.0,
+74.0
+],
+[
+"include",
+"qwen3-235b-a22b",
+82.8,
+81.0
+],
+[
+"include",
+"qwen3.5-122b-a10b",
+81.6,
+82.8
+],
+[
+"include",
+"qwen3.5-27b",
+79.7,
+81.6
+],
+[
+"global piqa",
+"gpt-5-mini 2025-08-07",
+84.1,
+88.5
+],
+[
+"global piqa",
+"gpt-oss-120b",
+85.7,
+84.1
+],
+[
+"global piqa",
+"qwen3-235b-a22b",
+88.4,
+85.7
+],
+[
+"global piqa",
+"qwen3.5-122b-a10b",
+87.5,
+88.4
+],
+[
+"global piqa",
+"qwen3.5-27b",
+86.6,
+87.5
+],
+[
+"polymath",
+"gpt-5-mini 2025-08-07",
+54.0,
+67.3
+],
+[
+"polymath",
+"gpt-oss-120b",
+60.1,
+54.0
+],
+[
+"polymath",
+"qwen3-235b-a22b",
+68.9,
+60.1
+],
+[
+"polymath",
+"qwen3.5-122b-a10b",
+71.2,
+68.9
+],
+[
+"polymath",
+"qwen3.5-27b",
+64.4,
+71.2
+],
+[
+"wmt24++",
+"gpt-5-mini 2025-08-07",
+74.4,
+80.7
+],
+[
+"wmt24++",
+"gpt-oss-120b",
+75.8,
+74.4
+],
+[
+"wmt24++",
+"qwen3-235b-a22b",
+78.3,
+75.8
+],
+[
+"wmt24++",
+"qwen3.5-122b-a10b",
+77.6,
+78.3
+],
+[
+"wmt24++",
+"qwen3.5-27b",
+76.3,
+77.6
+],
+[
+"maxife",
+"gpt-5-mini 2025-08-07",
+83.7,
+85.3
+],
+[
+"maxife",
+"gpt-oss-120b",
+83.2,
+83.7
+],
+[
+"maxife",
+"qwen3-235b-a22b",
+87.9,
+83.2
+],
+[
+"maxife",
+"qwen3.5-122b-a10b",
+88.0,
+87.9
+],
+[
+"maxife",
+"qwen3.5-27b",
+86.6,
+88.0
+]
+]
+},
+{
+"sha": "85e35fe7eba74992d2efd038f1a31dc597e4eb8c",
+"before": "5dd6a3ec06a6731417ce8cbfcce5c98cc92489c4",
+"date": "2026-02-24T15:37:37.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 2,
+"kept": 462,
+"cells": [
+[
+"ocrbench",
+"gpt-5-mini 2025-08-07",
+821.0,
+82.1
+],
+[
+"ocrbench",
+"claude-sonnet-4.5",
+766.0,
+76.6
+]
+]
+},
+{
+"sha": "b5890131b11110268cb17d4f4f09eee04c278235",
+"before": "252e0e08a842e14b9d88efc81f4c63138b6385a7",
+"date": "2026-02-24T15:54:27.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 4,
+"kept": 462,
+"cells": [
+[
+"screenspot pro / --",
+"qwen3.5-27b",
+70.28,
+70.3
+],
+[
+"osworld-verified / --",
+"qwen3.5-122b-a10b",
+58.01,
+58.0
+],
+[
+"osworld-verified / --",
+"qwen3.5-27b",
+56.15,
+56.2
+],
+[
+"osworld-verified / --",
+"qwen3.5-35b-a3b",
+54.49,
+54.5
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen3.5-27B",
+"likes": 1099,
+"versions": 17,
+"first": "2026-02-24T14:28:07.000Z",
+"cells": 456,
+"last": 462,
+"changes": [
+{
+"sha": "75c369d5837c60b60404cbcab142e9dedc2b48f7",
+"before": "d215cf9763cbe3031fcacd7fb27ba9ccdca95813",
+"date": "2026-02-24T15:05:11.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 63,
+"kept": 142,
+"cells": [
+[
+"mmlu-pro",
+"gpt-oss-120b",
+80.8,
+84.4
+],
+[
+"mmlu-pro",
+"qwen3.5-27b",
+86.1,
+85.3
+],
+[
+"mmlu-redux",
+"gpt-oss-120b",
+91.0,
+93.8
+],
+[
+"mmlu-redux",
+"qwen3.5-27b",
+93.2,
+93.3
+],
+[
+"c-eval",
+"gpt-oss-120b",
+76.2,
+92.1
+],
+[
+"c-eval",
+"qwen3.5-27b",
+90.5,
+90.2
+],
+[
+"supergpqa",
+"gpt-oss-120b",
+54.6,
+64.9
+],
+[
+"supergpqa",
+"qwen3.5-27b",
+65.6,
+63.4
+],
+[
+"ifeval",
+"gpt-oss-120b",
+88.9,
+87.8
+],
+[
+"ifeval",
+"qwen3.5-27b",
+95.0,
+91.9
+],
+[
+"ifbench",
+"gpt-oss-120b",
+69.0,
+51.7
+],
+[
+"ifbench",
+"qwen3.5-27b",
+76.5,
+70.2
+],
+[
+"multichallenge",
+"gpt-oss-120b",
+45.3,
+50.2
+],
+[
+"multichallenge",
+"qwen3.5-27b",
+60.8,
+60.0
+],
+[
+"aa-lcr",
+"gpt-oss-120b",
+50.7,
+60.0
+],
+[
+"aa-lcr",
+"qwen3.5-27b",
+66.1,
+58.5
+],
+[
+"longbench v2",
+"gpt-oss-120b",
+48.2,
+54.8
+],
+[
+"longbench v2",
+"qwen3.5-27b",
+60.6,
+59.0
+],
+[
+"gpqa diamond",
+"gpt-oss-120b",
+80.1,
+81.1
+],
+[
+"gpqa diamond",
+"qwen3.5-27b",
+85.5,
+84.2
+],
+[
+"hmmt feb 25",
+"gpt-oss-120b",
+90.0,
+85.1
+],
+[
+"hmmt feb 25",
+"qwen3.5-27b",
+92.0,
+89.0
+],
+[
+"hmmt nov 25",
+"gpt-oss-120b",
+90.0,
+89.5
+],
+[
+"hmmt nov 25",
+"qwen3.5-27b",
+89.8,
+89.2
+],
+[
+"swe-bench verified",
+"qwen3.5-27b",
+72.4,
+69.2
+],
+[
+"terminal bench 2",
+"qwen3.5-27b",
+41.6,
+40.5
+],
+[
+"livecodebench v6",
+"gpt-oss-120b",
+82.7,
+75.1
+],
+[
+"livecodebench v6",
+"qwen3.5-27b",
+80.7,
+74.6
+],
+[
+"codeforces",
+"gpt-oss-120b",
+2157.0,
+2146.0
+],
+[
+"codeforces",
+"qwen3.5-27b",
+1899.0,
+2028.0
+],
+[
+"ojbench",
+"gpt-oss-120b",
+41.5,
+32.7
+],
+[
+"ojbench",
+"qwen3.5-27b",
+40.1,
+36.0
+],
+[
+"fullstackbench en",
+"gpt-oss-120b",
+58.9,
+61.1
+],
+[
+"fullstackbench en",
+"qwen3.5-27b",
+60.1,
+58.1
+],
+[
+"fullstackbench zh",
+"gpt-oss-120b",
+60.4,
+63.1
+],
+[
+"fullstackbench zh",
+"qwen3.5-27b",
+57.4,
+55.0
+],
+[
+"bfcl-v4",
+"qwen3.5-27b",
+68.5,
+67.3
+],
+[
+"tau2-bench",
+"qwen3.5-27b",
+79.0,
+81.2
+],
+[
+"vita-bench",
+"qwen3.5-27b",
+41.9,
+31.9
+],
+[
+"deepplanning",
+"qwen3.5-27b",
+22.6,
+22.8
+],
+[
+"hle w/ tool",
+"qwen3.5-27b",
+48.5,
+47.4
+],
+[
+"browsecomp-zh",
+"qwen3.5-27b",
+62.1,
+69.5
+],
+[
+"widesearch",
+"qwen3.5-27b",
+61.1,
+57.1
+],
+[
+"seal-0",
+"qwen3.5-27b",
+47.2,
+41.4
+],
+[
+"mmmlu",
+"gpt-oss-120b",
+78.2,
+83.4
+],
+[
+"mmmlu",
+"qwen3.5-27b",
+86.0,
+85.2
+],
+[
+"mmlu-prox",
+"gpt-oss-120b",
+74.5,
+77.9
+],
+[
+"mmlu-prox",
+"qwen3.5-27b",
+82.2,
+81.0
+],
+[
+"nova-63",
+"gpt-oss-120b",
+51.1,
+55.4
+],
+[
+"nova-63",
+"qwen3.5-27b",
+58.1,
+57.1
+],
+[
+"include",
+"gpt-oss-120b",
+74.0,
+81.0
+],
+[
+"include",
+"qwen3.5-27b",
+81.6,
+79.7
+],
+[
+"global piqa",
+"gpt-oss-120b",
+84.1,
+85.7
+],
+[
+"global piqa",
+"qwen3.5-27b",
+87.5,
+86.6
+],
+[
+"polymath",
+"gpt-oss-120b",
+54.0,
+60.1
+],
+[
+"polymath",
+"qwen3.5-27b",
+71.2,
+64.4
+],
+[
+"wmt24++",
+"gpt-oss-120b",
+74.4,
+75.8
+],
+[
+"wmt24++",
+"qwen3.5-27b",
+77.6,
+76.3
+],
+[
+"maxife",
+"gpt-oss-120b",
+83.7,
+83.2
+],
+[
+"maxife",
+"qwen3.5-27b",
+88.0,
+86.6
+],
+[
+"ocrbench",
+"qwen3.5-27b",
+88.8,
+89.4
+],
+[
+"lingoqa",
+"qwen3.5-27b",
+81.4,
+82.0
+],
+[
+"mvbench / -- / --",
+"qwen3.5-27b",
+74.8,
+74.6
+]
+]
+},
+{
+"sha": "e74db8c31fe44c8f2af45af610b38f9be874140c",
+"before": "75c369d5837c60b60404cbcab142e9dedc2b48f7",
+"date": "2026-02-24T15:07:28.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 161,
+"kept": 414,
+"cells": [
+[
+"mmlu-pro",
+"gpt-5-mini 2025-08-07",
+80.8,
+83.7
+],
+[
+"mmlu-pro",
+"gpt-oss-120b",
+84.4,
+80.8
+],
+[
+"mmlu-pro",
+"qwen3-235b-a22b",
+86.7,
+84.4
+],
+[
+"mmlu-pro",
+"qwen3.5-122b-a10b",
+86.1,
+86.7
+],
+[
+"mmlu-pro",
+"qwen3.5-27b",
+85.3,
+86.1
+],
+[
+"mmlu-redux",
+"gpt-5-mini 2025-08-07",
+91.0,
+93.7
+],
+[
+"mmlu-redux",
+"gpt-oss-120b",
+93.8,
+91.0
+],
+[
+"mmlu-redux",
+"qwen3-235b-a22b",
+94.0,
+93.8
+],
+[
+"mmlu-redux",
+"qwen3.5-122b-a10b",
+93.2,
+94.0
+],
+[
+"mmlu-redux",
+"qwen3.5-27b",
+93.3,
+93.2
+],
+[
+"c-eval",
+"gpt-5-mini 2025-08-07",
+76.2,
+82.2
+],
+[
+"c-eval",
+"gpt-oss-120b",
+92.1,
+76.2
+],
+[
+"c-eval",
+"qwen3-235b-a22b",
+91.9,
+92.1
+],
+[
+"c-eval",
+"qwen3.5-122b-a10b",
+90.5,
+91.9
+],
+[
+"c-eval",
+"qwen3.5-27b",
+90.2,
+90.5
+],
+[
+"supergpqa",
+"gpt-5-mini 2025-08-07",
+54.6,
+58.6
+],
+[
+"supergpqa",
+"gpt-oss-120b",
+64.9,
+54.6
+],
+[
+"supergpqa",
+"qwen3-235b-a22b",
+67.1,
+64.9
+],
+[
+"supergpqa",
+"qwen3.5-122b-a10b",
+65.6,
+67.1
+],
+[
+"supergpqa",
+"qwen3.5-27b",
+63.4,
+65.6
+],
+[
+"ifeval",
+"gpt-5-mini 2025-08-07",
+88.9,
+93.9
+],
+[
+"ifeval",
+"gpt-oss-120b",
+87.8,
+88.9
+],
+[
+"ifeval",
+"qwen3-235b-a22b",
+93.4,
+87.8
+],
+[
+"ifeval",
+"qwen3.5-122b-a10b",
+95.0,
+93.4
+],
+[
+"ifeval",
+"qwen3.5-27b",
+91.9,
+95.0
+],
+[
+"ifbench",
+"gpt-5-mini 2025-08-07",
+69.0,
+75.4
+],
+[
+"ifbench",
+"gpt-oss-120b",
+51.7,
+69.0
+],
+[
+"ifbench",
+"qwen3-235b-a22b",
+76.1,
+51.7
+],
+[
+"ifbench",
+"qwen3.5-122b-a10b",
+76.5,
+76.1
+],
+[
+"ifbench",
+"qwen3.5-27b",
+70.2,
+76.5
+],
+[
+"multichallenge",
+"gpt-5-mini 2025-08-07",
+45.3,
+59.0
+],
+[
+"multichallenge",
+"gpt-oss-120b",
+50.2,
+45.3
+],
+[
+"multichallenge",
+"qwen3-235b-a22b",
+61.5,
+50.2
+],
+[
+"multichallenge",
+"qwen3.5-122b-a10b",
+60.8,
+61.5
+],
+[
+"multichallenge",
+"qwen3.5-27b",
+60.0,
+60.8
+],
+[
+"aa-lcr",
+"gpt-5-mini 2025-08-07",
+50.7,
+68.0
+],
+[
+"aa-lcr",
+"gpt-oss-120b",
+60.0,
+50.7
+],
+[
+"aa-lcr",
+"qwen3-235b-a22b",
+66.9,
+60.0
+],
+[
+"aa-lcr",
+"qwen3.5-122b-a10b",
+66.1,
+66.9
+],
+[
+"aa-lcr",
+"qwen3.5-27b",
+58.5,
+66.1
+],
+[
+"longbench v2",
+"gpt-5-mini 2025-08-07",
+48.2,
+56.8
+],
+[
+"longbench v2",
+"gpt-oss-120b",
+54.8,
+48.2
+],
+[
+"longbench v2",
+"qwen3-235b-a22b",
+60.2,
+54.8
+],
+[
+"longbench v2",
+"qwen3.5-122b-a10b",
+60.6,
+60.2
+],
+[
+"longbench v2",
+"qwen3.5-27b",
+59.0,
+60.6
+],
+[
+"hle w/ cot",
+"gpt-5-mini 2025-08-07",
+14.9,
+19.4
+],
+[
+"hle w/ cot",
+"gpt-oss-120b",
+18.2,
+14.9
+],
+[
+"hle w/ cot",
+"qwen3-235b-a22b",
+25.3,
+18.2
+],
+[
+"hle w/ cot",
+"qwen3.5-122b-a10b",
+24.3,
+25.3
+],
+[
+"hle w/ cot",
+"qwen3.5-27b",
+22.4,
+24.3
+],
+[
+"gpqa diamond",
+"gpt-5-mini 2025-08-07",
+80.1,
+82.8
+],
+[
+"gpqa diamond",
+"gpt-oss-120b",
+81.1,
+80.1
+],
+[
+"gpqa diamond",
+"qwen3-235b-a22b",
+86.6,
+81.1
+],
+[
+"gpqa diamond",
+"qwen3.5-122b-a10b",
+85.5,
+86.6
+],
+[
+"gpqa diamond",
+"qwen3.5-27b",
+84.2,
+85.5
+],
+[
+"hmmt feb 25",
+"gpt-5-mini 2025-08-07",
+90.0,
+89.2
+],
+[
+"hmmt feb 25",
+"gpt-oss-120b",
+85.1,
+90.0
+],
+[
+"hmmt feb 25",
+"qwen3-235b-a22b",
+91.4,
+85.1
+],
+[
+"hmmt feb 25",
+"qwen3.5-122b-a10b",
+92.0,
+91.4
+],
+[
+"hmmt feb 25",
+"qwen3.5-27b",
+89.0,
+92.0
+],
+[
+"hmmt nov 25",
+"gpt-5-mini 2025-08-07",
+90.0,
+84.2
+],
+[
+"hmmt nov 25",
+"gpt-oss-120b",
+89.5,
+90.0
+],
+[
+"hmmt nov 25",
+"qwen3-235b-a22b",
+90.3,
+89.5
+],
+[
+"hmmt nov 25",
+"qwen3.5-122b-a10b",
+89.8,
+90.3
+],
+[
+"hmmt nov 25",
+"qwen3.5-27b",
+89.2,
+89.8
+],
+[
+"swe-bench verified",
+"gpt-5-mini 2025-08-07",
+62.0,
+72.0
+],
+[
+"swe-bench verified",
+"qwen3.5-122b-a10b",
+72.4,
+72.0
+],
+[
+"swe-bench verified",
+"qwen3.5-27b",
+69.2,
+72.4
+],
+[
+"terminal bench 2",
+"gpt-5-mini 2025-08-07",
+18.7,
+31.9
+],
+[
+"terminal bench 2",
+"qwen3.5-122b-a10b",
+41.6,
+49.4
+],
+[
+"terminal bench 2",
+"qwen3.5-27b",
+40.5,
+41.6
+],
+[
+"livecodebench v6",
+"gpt-5-mini 2025-08-07",
+82.7,
+80.5
+],
+[
+"livecodebench v6",
+"gpt-oss-120b",
+75.1,
+82.7
+],
+[
+"livecodebench v6",
+"qwen3-235b-a22b",
+78.9,
+75.1
+],
+[
+"livecodebench v6",
+"qwen3.5-122b-a10b",
+80.7,
+78.9
+],
+[
+"livecodebench v6",
+"qwen3.5-27b",
+74.6,
+80.7
+],
+[
+"codeforces",
+"gpt-5-mini 2025-08-07",
+2157.0,
+2160.0
+],
+[
+"codeforces",
+"gpt-oss-120b",
+2146.0,
+2157.0
+],
+[
+"codeforces",
+"qwen3-235b-a22b",
+2100.0,
+2146.0
+],
+[
+"codeforces",
+"qwen3.5-122b-a10b",
+1899.0,
+2100.0
+],
+[
+"codeforces",
+"qwen3.5-27b",
+2028.0,
+1899.0
+],
+[
+"ojbench",
+"gpt-5-mini 2025-08-07",
+41.5,
+40.4
+],
+[
+"ojbench",
+"gpt-oss-120b",
+32.7,
+41.5
+],
+[
+"ojbench",
+"qwen3-235b-a22b",
+39.5,
+32.7
+],
+[
+"ojbench",
+"qwen3.5-122b-a10b",
+40.1,
+39.5
+],
+[
+"ojbench",
+"qwen3.5-27b",
+36.0,
+40.1
+],
+[
+"fullstackbench en",
+"gpt-5-mini 2025-08-07",
+58.9,
+30.6
+],
+[
+"fullstackbench en",
+"gpt-oss-120b",
+61.1,
+58.9
+],
+[
+"fullstackbench en",
+"qwen3-235b-a22b",
+62.6,
+61.1
+],
+[
+"fullstackbench en",
+"qwen3.5-122b-a10b",
+60.1,
+62.6
+],
+[
+"fullstackbench en",
+"qwen3.5-27b",
+58.1,
+60.1
+],
+[
+"fullstackbench zh",
+"gpt-5-mini 2025-08-07",
+60.4,
+35.2
+],
+[
+"fullstackbench zh",
+"gpt-oss-120b",
+63.1,
+60.4
+],
+[
+"fullstackbench zh",
+"qwen3-235b-a22b",
+58.7,
+63.1
+],
+[
+"fullstackbench zh",
+"qwen3.5-122b-a10b",
+57.4,
+58.7
+],
+[
+"fullstackbench zh",
+"qwen3.5-27b",
+55.0,
+57.4
+],
+[
+"bfcl-v4",
+"qwen3-235b-a22b",
+72.2,
+54.8
+],
+[
+"bfcl-v4",
+"qwen3.5-122b-a10b",
+68.5,
+72.2
+],
+[
+"bfcl-v4",
+"qwen3.5-27b",
+67.3,
+68.5
+],
+[
+"tau2-bench",
+"qwen3-235b-a22b",
+79.5,
+58.5
+],
+[
+"tau2-bench",
+"qwen3.5-122b-a10b",
+79.0,
+79.5
+],
+[
+"tau2-bench",
+"qwen3.5-27b",
+81.2,
+79.0
+],
+[
+"vita-bench",
+"qwen3-235b-a22b",
+33.6,
+31.6
+],
+[
+"vita-bench",
+"qwen3.5-122b-a10b",
+41.9,
+33.6
+],
+[
+"vita-bench",
+"qwen3.5-27b",
+31.9,
+41.9
+],
+[
+"deepplanning",
+"qwen3-235b-a22b",
+24.1,
+17.1
+],
+[
+"deepplanning",
+"qwen3.5-122b-a10b",
+22.6,
+24.1
+],
+[
+"deepplanning",
+"qwen3.5-27b",
+22.8,
+22.6
+],
+[
+"hle w/ tool",
+"gpt-5-mini 2025-08-07",
+19.0,
+35.8
+],
+[
+"hle w/ tool",
+"qwen3.5-122b-a10b",
+48.5,
+47.5
+],
+[
+"hle w/ tool",
+"qwen3.5-27b",
+47.4,
+48.5
+],
+[
+"browsecomp",
+"gpt-5-mini 2025-08-07",
+41.1,
+48.1
+],
+[
+"browsecomp",
+"qwen3.5-122b-a10b",
+61.0,
+63.8
+],
+[
+"browsecomp-zh",
+"gpt-5-mini 2025-08-07",
+42.9,
+49.5
+],
+[
+"browsecomp-zh",
+"qwen3.5-122b-a10b",
+62.1,
+69.9
+],
+[
+"browsecomp-zh",
+"qwen3.5-27b",
+69.5,
+62.1
+],
+[
+"widesearch",
+"gpt-5-mini 2025-08-07",
+40.4,
+47.2
+],
+[
+"widesearch",
+"qwen3.5-122b-a10b",
+61.1,
+60.5
+],
+[
+"widesearch",
+"qwen3.5-27b",
+57.1,
+61.1
+],
+[
+"seal-0",
+"gpt-5-mini 2025-08-07",
+45.1,
+34.2
+],
+[
+"seal-0",
+"qwen3.5-122b-a10b",
+47.2,
+44.1
+],
+[
+"seal-0",
+"qwen3.5-27b",
+41.4,
+47.2
+],
+[
+"mmmlu",
+"gpt-5-mini 2025-08-07",
+78.2,
+86.2
+],
+[
+"mmmlu",
+"gpt-oss-120b",
+83.4,
+78.2
+],
+[
+"mmmlu",
+"qwen3-235b-a22b",
+86.7,
+83.4
+],
+[
+"mmmlu",
+"qwen3.5-122b-a10b",
+85.9,
+86.7
+],
+[
+"mmmlu",
+"qwen3.5-27b",
+85.2,
+85.9
+],
+[
+"mmlu-prox",
+"gpt-5-mini 2025-08-07",
+74.5,
+78.5
+],
+[
+"mmlu-prox",
+"gpt-oss-120b",
+77.9,
+74.5
+],
+[
+"mmlu-prox",
+"qwen3-235b-a22b",
+82.2,
+77.9
+],
+[
+"mmlu-prox",
+"qwen3.5-27b",
+81.0,
+82.2
+],
+[
+"nova-63",
+"gpt-5-mini 2025-08-07",
+51.1,
+51.9
+],
+[
+"nova-63",
+"gpt-oss-120b",
+55.4,
+51.1
+],
+[
+"nova-63",
+"qwen3-235b-a22b",
+58.6,
+55.4
+],
+[
+"nova-63",
+"qwen3.5-122b-a10b",
+58.1,
+58.6
+],
+[
+"nova-63",
+"qwen3.5-27b",
+57.1,
+58.1
+],
+[
+"include",
+"gpt-5-mini 2025-08-07",
+74.0,
+81.8
+],
+[
+"include",
+"gpt-oss-120b",
+81.0,
+74.0
+],
+[
+"include",
+"qwen3-235b-a22b",
+82.8,
+81.0
+],
+[
+"include",
+"qwen3.5-122b-a10b",
+81.6,
+82.8
+],
+[
+"include",
+"qwen3.5-27b",
+79.7,
+81.6
+],
+[
+"global piqa",
+"gpt-5-mini 2025-08-07",
+84.1,
+88.5
+],
+[
+"global piqa",
+"gpt-oss-120b",
+85.7,
+84.1
+],
+[
+"global piqa",
+"qwen3-235b-a22b",
+88.4,
+85.7
+],
+[
+"global piqa",
+"qwen3.5-122b-a10b",
+87.5,
+88.4
+],
+[
+"global piqa",
+"qwen3.5-27b",
+86.6,
+87.5
+],
+[
+"polymath",
+"gpt-5-mini 2025-08-07",
+54.0,
+67.3
+],
+[
+"polymath",
+"gpt-oss-120b",
+60.1,
+54.0
+],
+[
+"polymath",
+"qwen3-235b-a22b",
+68.9,
+60.1
+],
+[
+"polymath",
+"qwen3.5-122b-a10b",
+71.2,
+68.9
+],
+[
+"polymath",
+"qwen3.5-27b",
+64.4,
+71.2
+],
+[
+"wmt24++",
+"gpt-5-mini 2025-08-07",
+74.4,
+80.7
+],
+[
+"wmt24++",
+"gpt-oss-120b",
+75.8,
+74.4
+],
+[
+"wmt24++",
+"qwen3-235b-a22b",
+78.3,
+75.8
+],
+[
+"wmt24++",
+"qwen3.5-122b-a10b",
+77.6,
+78.3
+],
+[
+"wmt24++",
+"qwen3.5-27b",
+76.3,
+77.6
+],
+[
+"maxife",
+"gpt-5-mini 2025-08-07",
+83.7,
+85.3
+],
+[
+"maxife",
+"gpt-oss-120b",
+83.2,
+83.7
+],
+[
+"maxife",
+"qwen3-235b-a22b",
+87.9,
+83.2
+],
+[
+"maxife",
+"qwen3.5-122b-a10b",
+88.0,
+87.9
+],
+[
+"maxife",
+"qwen3.5-27b",
+86.6,
+88.0
+]
+]
+},
+{
+"sha": "1185c8ebae06fc4081f5a9808d8db68c57f479e7",
+"before": "f33847ed657a8d39786b72ad34421ee8dc3eadf4",
+"date": "2026-02-24T15:38:01.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 2,
+"kept": 462,
+"cells": [
+[
+"ocrbench",
+"gpt-5-mini 2025-08-07",
+821.0,
+82.1
+],
+[
+"ocrbench",
+"claude-sonnet-4.5",
+766.0,
+76.6
+]
+]
+},
+{
+"sha": "a3ca5719420477ab4390cf6262d6de65e8871c37",
+"before": "abf72dc1838c1fdec17c7d5f641561829908cb3b",
+"date": "2026-02-24T15:53:56.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 4,
+"kept": 462,
+"cells": [
+[
+"screenspot pro / --",
+"qwen3.5-27b",
+70.28,
+70.3
+],
+[
+"osworld-verified / --",
+"qwen3.5-122b-a10b",
+58.01,
+58.0
+],
+[
+"osworld-verified / --",
+"qwen3.5-27b",
+56.15,
+56.2
+],
+[
+"osworld-verified / --",
+"qwen3.5-35b-a3b",
+54.49,
+54.5
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen3.5-2B",
+"likes": 535,
+"versions": 11,
+"first": "2026-03-01T16:52:20.000Z",
+"cells": 201,
+"last": 210,
+"changes": [
+{
+"sha": "4ec3c4e603bc3dfd0e88d95bba2ecf0e850f575a",
+"before": "205f333083f34ff9ebb51c273dddc07aebabff9b",
+"date": "2026-03-01T17:19:12.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 201,
+"cells": [
+[
+"screenspot pro",
+"qwen3.5-0.8b",
+46.4,
+46.5
+]
+]
+},
+{
+"sha": "32881f55f0f610f8d29fc12f9e2e3e8102bf6e2b",
+"before": "a4e115055ed34ce814bb0092930b834b51c86ada",
+"date": "2026-03-02T06:38:18.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 6,
+"kept": 212,
+"cells": [
+[
+"slake",
+"qwen3.5-2b",
+72.2,
+74.4
+],
+[
+"slake",
+"qwen3.5-0.8b",
+63.0,
+62.6
+],
+[
+"pmc-vqa",
+"qwen3.5-2b",
+49.7,
+48.8
+],
+[
+"pmc-vqa",
+"qwen3.5-0.8b",
+39.3,
+40.4
+],
+[
+"medxpertqa-mm",
+"qwen3.5-2b",
+25.9,
+26.9
+],
+[
+"medxpertqa-mm",
+"qwen3.5-0.8b",
+15.8,
+17.1
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen3.5-35B-A3B",
+"likes": 1571,
+"versions": 16,
+"first": "2026-02-24T14:27:59.000Z",
+"cells": 456,
+"last": 462,
+"changes": [
+{
+"sha": "4dd3ffed7ffc443bd04168264eef46fe8e444c3c",
+"before": "56ddcedc4e23b361e1dfc0a3512f18ffcb7400e3",
+"date": "2026-02-24T15:05:22.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 162,
+"kept": 409,
+"cells": [
+[
+"mmlu-pro",
+"gpt-5-mini 2025-08-07",
+83.7,
+80.8
+],
+[
+"mmlu-pro",
+"gpt-oss-120b",
+80.8,
+84.4
+],
+[
+"mmlu-pro",
+"qwen3-235b-a22b",
+84.4,
+86.7
+],
+[
+"mmlu-pro",
+"qwen3.5-122b-a10b",
+86.7,
+86.1
+],
+[
+"mmlu-pro",
+"qwen3.5-27b",
+86.1,
+85.3
+],
+[
+"mmlu-redux",
+"gpt-5-mini 2025-08-07",
+93.7,
+91.0
+],
+[
+"mmlu-redux",
+"gpt-oss-120b",
+91.0,
+93.8
+],
+[
+"mmlu-redux",
+"qwen3-235b-a22b",
+93.8,
+94.0
+],
+[
+"mmlu-redux",
+"qwen3.5-122b-a10b",
+94.0,
+93.2
+],
+[
+"mmlu-redux",
+"qwen3.5-27b",
+93.2,
+93.3
+],
+[
+"c-eval",
+"gpt-5-mini 2025-08-07",
+82.2,
+76.2
+],
+[
+"c-eval",
+"gpt-oss-120b",
+76.2,
+92.1
+],
+[
+"c-eval",
+"qwen3-235b-a22b",
+92.1,
+91.9
+],
+[
+"c-eval",
+"qwen3.5-122b-a10b",
+91.9,
+90.5
+],
+[
+"c-eval",
+"qwen3.5-27b",
+90.5,
+90.2
+],
+[
+"supergpqa",
+"gpt-5-mini 2025-08-07",
+58.6,
+54.6
+],
+[
+"supergpqa",
+"gpt-oss-120b",
+54.6,
+64.9
+],
+[
+"supergpqa",
+"qwen3-235b-a22b",
+64.9,
+67.1
+],
+[
+"supergpqa",
+"qwen3.5-122b-a10b",
+67.1,
+65.6
+],
+[
+"supergpqa",
+"qwen3.5-27b",
+65.6,
+63.4
+],
+[
+"ifeval",
+"gpt-5-mini 2025-08-07",
+93.9,
+88.9
+],
+[
+"ifeval",
+"gpt-oss-120b",
+88.9,
+87.8
+],
+[
+"ifeval",
+"qwen3-235b-a22b",
+87.8,
+93.4
+],
+[
+"ifeval",
+"qwen3.5-122b-a10b",
+93.4,
+95.0
+],
+[
+"ifeval",
+"qwen3.5-27b",
+95.0,
+91.9
+],
+[
+"ifbench",
+"gpt-5-mini 2025-08-07",
+75.4,
+69.0
+],
+[
+"ifbench",
+"gpt-oss-120b",
+69.0,
+51.7
+],
+[
+"ifbench",
+"qwen3-235b-a22b",
+51.7,
+76.1
+],
+[
+"ifbench",
+"qwen3.5-122b-a10b",
+76.1,
+76.5
+],
+[
+"ifbench",
+"qwen3.5-27b",
+76.5,
+70.2
+],
+[
+"multichallenge",
+"gpt-5-mini 2025-08-07",
+59.0,
+45.3
+],
+[
+"multichallenge",
+"gpt-oss-120b",
+45.3,
+50.2
+],
+[
+"multichallenge",
+"qwen3-235b-a22b",
+50.2,
+61.5
+],
+[
+"multichallenge",
+"qwen3.5-122b-a10b",
+61.5,
+60.8
+],
+[
+"multichallenge",
+"qwen3.5-27b",
+60.8,
+60.0
+],
+[
+"aa-lcr",
+"gpt-5-mini 2025-08-07",
+68.0,
+50.7
+],
+[
+"aa-lcr",
+"gpt-oss-120b",
+50.7,
+60.0
+],
+[
+"aa-lcr",
+"qwen3-235b-a22b",
+60.0,
+66.9
+],
+[
+"aa-lcr",
+"qwen3.5-122b-a10b",
+66.9,
+66.1
+],
+[
+"aa-lcr",
+"qwen3.5-27b",
+66.1,
+58.5
+],
+[
+"longbench v2",
+"gpt-5-mini 2025-08-07",
+56.8,
+48.2
+],
+[
+"longbench v2",
+"gpt-oss-120b",
+48.2,
+54.8
+],
+[
+"longbench v2",
+"qwen3-235b-a22b",
+54.8,
+60.2
+],
+[
+"longbench v2",
+"qwen3.5-122b-a10b",
+60.2,
+60.6
+],
+[
+"longbench v2",
+"qwen3.5-27b",
+60.6,
+59.0
+],
+[
+"gpqa diamond",
+"gpt-5-mini 2025-08-07",
+82.8,
+80.1
+],
+[
+"gpqa diamond",
+"gpt-oss-120b",
+80.1,
+81.1
+],
+[
+"gpqa diamond",
+"qwen3-235b-a22b",
+81.1,
+86.6
+],
+[
+"gpqa diamond",
+"qwen3.5-122b-a10b",
+86.6,
+85.5
+],
+[
+"gpqa diamond",
+"qwen3.5-27b",
+85.5,
+84.2
+],
+[
+"hmmt feb 25",
+"gpt-5-mini 2025-08-07",
+89.2,
+90.0
+],
+[
+"hmmt feb 25",
+"gpt-oss-120b",
+90.0,
+85.1
+],
+[
+"hmmt feb 25",
+"qwen3-235b-a22b",
+85.1,
+91.4
+],
+[
+"hmmt feb 25",
+"qwen3.5-122b-a10b",
+91.4,
+92.0
+],
+[
+"hmmt feb 25",
+"qwen3.5-27b",
+92.0,
+89.0
+],
+[
+"hmmt nov 25",
+"gpt-5-mini 2025-08-07",
+84.2,
+90.0
+],
+[
+"hmmt nov 25",
+"gpt-oss-120b",
+90.0,
+89.5
+],
+[
+"hmmt nov 25",
+"qwen3-235b-a22b",
+89.5,
+90.3
+],
+[
+"hmmt nov 25",
+"qwen3.5-122b-a10b",
+90.3,
+89.8
+],
+[
+"hmmt nov 25",
+"qwen3.5-27b",
+89.8,
+89.2
+],
+[
+"swe-bench verified",
+"gpt-5-mini 2025-08-07",
+72.0,
+62.0
+],
+[
+"swe-bench verified",
+"qwen3.5-122b-a10b",
+72.0,
+72.4
+],
+[
+"swe-bench verified",
+"qwen3.5-27b",
+72.4,
+69.2
+],
+[
+"terminal bench 2",
+"gpt-5-mini 2025-08-07",
+31.9,
+18.7
+],
+[
+"terminal bench 2",
+"qwen3.5-122b-a10b",
+49.4,
+41.6
+],
+[
+"terminal bench 2",
+"qwen3.5-27b",
+41.6,
+40.5
+],
+[
+"livecodebench v6",
+"gpt-5-mini 2025-08-07",
+80.5,
+82.7
+],
+[
+"livecodebench v6",
+"gpt-oss-120b",
+82.7,
+75.1
+],
+[
+"livecodebench v6",
+"qwen3-235b-a22b",
+75.1,
+78.9
+],
+[
+"livecodebench v6",
+"qwen3.5-122b-a10b",
+78.9,
+80.7
+],
+[
+"livecodebench v6",
+"qwen3.5-27b",
+80.7,
+74.6
+],
+[
+"codeforces",
+"gpt-5-mini 2025-08-07",
+2160.0,
+2157.0
+],
+[
+"codeforces",
+"gpt-oss-120b",
+2157.0,
+2146.0
+],
+[
+"codeforces",
+"qwen3-235b-a22b",
+2146.0,
+2100.0
+],
+[
+"codeforces",
+"qwen3.5-122b-a10b",
+2100.0,
+1899.0
+],
+[
+"codeforces",
+"qwen3.5-27b",
+1899.0,
+2028.0
+],
+[
+"ojbench",
+"gpt-5-mini 2025-08-07",
+40.4,
+41.5
+],
+[
+"ojbench",
+"gpt-oss-120b",
+41.5,
+32.7
+],
+[
+"ojbench",
+"qwen3-235b-a22b",
+32.7,
+39.5
+],
+[
+"ojbench",
+"qwen3.5-122b-a10b",
+39.5,
+40.1
+],
+[
+"ojbench",
+"qwen3.5-27b",
+40.1,
+36.0
+],
+[
+"fullstackbench en",
+"gpt-5-mini 2025-08-07",
+30.6,
+58.9
+],
+[
+"fullstackbench en",
+"gpt-oss-120b",
+58.9,
+61.1
+],
+[
+"fullstackbench en",
+"qwen3-235b-a22b",
+61.1,
+62.6
+],
+[
+"fullstackbench en",
+"qwen3.5-122b-a10b",
+62.6,
+60.1
+],
+[
+"fullstackbench en",
+"qwen3.5-27b",
+60.1,
+58.1
+],
+[
+"fullstackbench zh",
+"gpt-5-mini 2025-08-07",
+35.2,
+60.4
+],
+[
+"fullstackbench zh",
+"gpt-oss-120b",
+60.4,
+63.1
+],
+[
+"fullstackbench zh",
+"qwen3-235b-a22b",
+63.1,
+58.7
+],
+[
+"fullstackbench zh",
+"qwen3.5-122b-a10b",
+58.7,
+57.4
+],
+[
+"fullstackbench zh",
+"qwen3.5-27b",
+57.4,
+55.0
+],
+[
+"bfcl-v4",
+"qwen3-235b-a22b",
+54.8,
+72.2
+],
+[
+"bfcl-v4",
+"qwen3.5-122b-a10b",
+72.2,
+68.5
+],
+[
+"bfcl-v4",
+"qwen3.5-27b",
+68.5,
+67.3
+],
+[
+"tau2-bench",
+"qwen3-235b-a22b",
+58.5,
+79.5
+],
+[
+"tau2-bench",
+"qwen3.5-122b-a10b",
+79.5,
+79.0
+],
+[
+"tau2-bench",
+"qwen3.5-27b",
+79.0,
+81.2
+],
+[
+"vita-bench",
+"qwen3-235b-a22b",
+31.6,
+33.6
+],
+[
+"vita-bench",
+"qwen3.5-122b-a10b",
+33.6,
+41.9
+],
+[
+"vita-bench",
+"qwen3.5-27b",
+41.9,
+31.9
+],
+[
+"deepplanning",
+"qwen3-235b-a22b",
+17.1,
+24.1
+],
+[
+"deepplanning",
+"qwen3.5-122b-a10b",
+24.1,
+22.6
+],
+[
+"deepplanning",
+"qwen3.5-27b",
+22.6,
+22.8
+],
+[
+"hle w/ tool",
+"gpt-5-mini 2025-08-07",
+35.8,
+19.0
+],
+[
+"hle w/ tool",
+"qwen3.5-122b-a10b",
+47.5,
+48.5
+],
+[
+"hle w/ tool",
+"qwen3.5-27b",
+48.5,
+47.4
+],
+[
+"browsecomp",
+"gpt-5-mini 2025-08-07",
+48.1,
+41.1
+],
+[
+"browsecomp",
+"qwen3.5-122b-a10b",
+63.8,
+61.0
+],
+[
+"browsecomp-zh",
+"gpt-5-mini 2025-08-07",
+49.5,
+42.9
+],
+[
+"browsecomp-zh",
+"qwen3.5-122b-a10b",
+69.9,
+62.1
+],
+[
+"browsecomp-zh",
+"qwen3.5-27b",
+62.1,
+69.5
+],
+[
+"widesearch",
+"gpt-5-mini 2025-08-07",
+47.2,
+40.4
+],
+[
+"widesearch",
+"qwen3.5-122b-a10b",
+60.5,
+61.1
+],
+[
+"widesearch",
+"qwen3.5-27b",
+61.1,
+57.1
+],
+[
+"seal-0",
+"gpt-5-mini 2025-08-07",
+34.2,
+45.1
+],
+[
+"seal-0",
+"qwen3.5-122b-a10b",
+44.1,
+47.2
+],
+[
+"seal-0",
+"qwen3.5-27b",
+47.2,
+41.4
+],
+[
+"mmmlu",
+"gpt-5-mini 2025-08-07",
+86.2,
+78.2
+],
+[
+"mmmlu",
+"gpt-oss-120b",
+78.2,
+83.4
+],
+[
+"mmmlu",
+"qwen3-235b-a22b",
+83.4,
+86.7
+],
+[
+"mmmlu",
+"qwen3.5-122b-a10b",
+86.7,
+85.9
+],
+[
+"mmmlu",
+"qwen3.5-27b",
+86.0,
+85.2
+],
+[
+"mmlu-prox",
+"gpt-5-mini 2025-08-07",
+78.5,
+74.5
+],
+[
+"mmlu-prox",
+"gpt-oss-120b",
+74.5,
+77.9
+],
+[
+"mmlu-prox",
+"qwen3-235b-a22b",
+77.9,
+82.2
+],
+[
+"mmlu-prox",
+"qwen3.5-27b",
+82.2,
+81.0
+],
+[
+"nova-63",
+"gpt-5-mini 2025-08-07",
+51.9,
+51.1
+],
+[
+"nova-63",
+"gpt-oss-120b",
+51.1,
+55.4
+],
+[
+"nova-63",
+"qwen3-235b-a22b",
+55.4,
+58.6
+],
+[
+"nova-63",
+"qwen3.5-122b-a10b",
+58.6,
+58.1
+],
+[
+"nova-63",
+"qwen3.5-27b",
+58.1,
+57.1
+],
+[
+"include",
+"gpt-5-mini 2025-08-07",
+81.8,
+74.0
+],
+[
+"include",
+"gpt-oss-120b",
+74.0,
+81.0
+],
+[
+"include",
+"qwen3-235b-a22b",
+81.0,
+82.8
+],
+[
+"include",
+"qwen3.5-122b-a10b",
+82.8,
+81.6
+],
+[
+"include",
+"qwen3.5-27b",
+81.6,
+79.7
+],
+[
+"global piqa",
+"gpt-5-mini 2025-08-07",
+88.5,
+84.1
+],
+[
+"global piqa",
+"gpt-oss-120b",
+84.1,
+85.7
+],
+[
+"global piqa",
+"qwen3-235b-a22b",
+85.7,
+88.4
+],
+[
+"global piqa",
+"qwen3.5-122b-a10b",
+88.4,
+87.5
+],
+[
+"global piqa",
+"qwen3.5-27b",
+87.5,
+86.6
+],
+[
+"polymath",
+"gpt-5-mini 2025-08-07",
+67.3,
+54.0
+],
+[
+"polymath",
+"gpt-oss-120b",
+54.0,
+60.1
+],
+[
+"polymath",
+"qwen3-235b-a22b",
+60.1,
+68.9
+],
+[
+"polymath",
+"qwen3.5-122b-a10b",
+68.9,
+71.2
+],
+[
+"polymath",
+"qwen3.5-27b",
+71.2,
+64.4
+],
+[
+"wmt24++",
+"gpt-5-mini 2025-08-07",
+80.7,
+74.4
+],
+[
+"wmt24++",
+"gpt-oss-120b",
+74.4,
+75.8
+],
+[
+"wmt24++",
+"qwen3-235b-a22b",
+75.8,
+78.3
+],
+[
+"wmt24++",
+"qwen3.5-122b-a10b",
+78.3,
+77.6
+],
+[
+"wmt24++",
+"qwen3.5-27b",
+77.6,
+76.3
+],
+[
+"maxife",
+"gpt-5-mini 2025-08-07",
+85.3,
+83.7
+],
+[
+"maxife",
+"gpt-oss-120b",
+83.7,
+83.2
+],
+[
+"maxife",
+"qwen3-235b-a22b",
+83.2,
+87.9
+],
+[
+"maxife",
+"qwen3.5-122b-a10b",
+87.9,
+88.0
+],
+[
+"maxife",
+"qwen3.5-27b",
+88.0,
+86.6
+],
+[
+"mathvision",
+"qwen3.5-35b-a3b",
+83.8,
+83.9
+],
+[
+"omnidocbench1.5",
+"qwen3-vl-235b-a22b",
+89.7,
+84.5
+],
+[
+"ocrbench",
+"qwen3.5-27b",
+88.8,
+89.4
+],
+[
+"lingoqa",
+"qwen3.5-27b",
+81.4,
+82.0
+],
+[
+"mvbench / -- / --",
+"qwen3.5-27b",
+74.8,
+74.6
+],
+[
+"pmc-vqa",
+"qwen3-vl-235b-a22b",
+41.1,
+41.2
+]
+]
+},
+{
+"sha": "395839c9b9567cd160d4469d301477a9476c70ab",
+"before": "4dd3ffed7ffc443bd04168264eef46fe8e444c3c",
+"date": "2026-02-24T15:07:17.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 161,
+"kept": 414,
+"cells": [
+[
+"mmlu-pro",
+"gpt-5-mini 2025-08-07",
+80.8,
+83.7
+],
+[
+"mmlu-pro",
+"gpt-oss-120b",
+84.4,
+80.8
+],
+[
+"mmlu-pro",
+"qwen3-235b-a22b",
+86.7,
+84.4
+],
+[
+"mmlu-pro",
+"qwen3.5-122b-a10b",
+86.1,
+86.7
+],
+[
+"mmlu-pro",
+"qwen3.5-27b",
+85.3,
+86.1
+],
+[
+"mmlu-redux",
+"gpt-5-mini 2025-08-07",
+91.0,
+93.7
+],
+[
+"mmlu-redux",
+"gpt-oss-120b",
+93.8,
+91.0
+],
+[
+"mmlu-redux",
+"qwen3-235b-a22b",
+94.0,
+93.8
+],
+[
+"mmlu-redux",
+"qwen3.5-122b-a10b",
+93.2,
+94.0
+],
+[
+"mmlu-redux",
+"qwen3.5-27b",
+93.3,
+93.2
+],
+[
+"c-eval",
+"gpt-5-mini 2025-08-07",
+76.2,
+82.2
+],
+[
+"c-eval",
+"gpt-oss-120b",
+92.1,
+76.2
+],
+[
+"c-eval",
+"qwen3-235b-a22b",
+91.9,
+92.1
+],
+[
+"c-eval",
+"qwen3.5-122b-a10b",
+90.5,
+91.9
+],
+[
+"c-eval",
+"qwen3.5-27b",
+90.2,
+90.5
+],
+[
+"supergpqa",
+"gpt-5-mini 2025-08-07",
+54.6,
+58.6
+],
+[
+"supergpqa",
+"gpt-oss-120b",
+64.9,
+54.6
+],
+[
+"supergpqa",
+"qwen3-235b-a22b",
+67.1,
+64.9
+],
+[
+"supergpqa",
+"qwen3.5-122b-a10b",
+65.6,
+67.1
+],
+[
+"supergpqa",
+"qwen3.5-27b",
+63.4,
+65.6
+],
+[
+"ifeval",
+"gpt-5-mini 2025-08-07",
+88.9,
+93.9
+],
+[
+"ifeval",
+"gpt-oss-120b",
+87.8,
+88.9
+],
+[
+"ifeval",
+"qwen3-235b-a22b",
+93.4,
+87.8
+],
+[
+"ifeval",
+"qwen3.5-122b-a10b",
+95.0,
+93.4
+],
+[
+"ifeval",
+"qwen3.5-27b",
+91.9,
+95.0
+],
+[
+"ifbench",
+"gpt-5-mini 2025-08-07",
+69.0,
+75.4
+],
+[
+"ifbench",
+"gpt-oss-120b",
+51.7,
+69.0
+],
+[
+"ifbench",
+"qwen3-235b-a22b",
+76.1,
+51.7
+],
+[
+"ifbench",
+"qwen3.5-122b-a10b",
+76.5,
+76.1
+],
+[
+"ifbench",
+"qwen3.5-27b",
+70.2,
+76.5
+],
+[
+"multichallenge",
+"gpt-5-mini 2025-08-07",
+45.3,
+59.0
+],
+[
+"multichallenge",
+"gpt-oss-120b",
+50.2,
+45.3
+],
+[
+"multichallenge",
+"qwen3-235b-a22b",
+61.5,
+50.2
+],
+[
+"multichallenge",
+"qwen3.5-122b-a10b",
+60.8,
+61.5
+],
+[
+"multichallenge",
+"qwen3.5-27b",
+60.0,
+60.8
+],
+[
+"aa-lcr",
+"gpt-5-mini 2025-08-07",
+50.7,
+68.0
+],
+[
+"aa-lcr",
+"gpt-oss-120b",
+60.0,
+50.7
+],
+[
+"aa-lcr",
+"qwen3-235b-a22b",
+66.9,
+60.0
+],
+[
+"aa-lcr",
+"qwen3.5-122b-a10b",
+66.1,
+66.9
+],
+[
+"aa-lcr",
+"qwen3.5-27b",
+58.5,
+66.1
+],
+[
+"longbench v2",
+"gpt-5-mini 2025-08-07",
+48.2,
+56.8
+],
+[
+"longbench v2",
+"gpt-oss-120b",
+54.8,
+48.2
+],
+[
+"longbench v2",
+"qwen3-235b-a22b",
+60.2,
+54.8
+],
+[
+"longbench v2",
+"qwen3.5-122b-a10b",
+60.6,
+60.2
+],
+[
+"longbench v2",
+"qwen3.5-27b",
+59.0,
+60.6
+],
+[
+"hle w/ cot",
+"gpt-5-mini 2025-08-07",
+14.9,
+19.4
+],
+[
+"hle w/ cot",
+"gpt-oss-120b",
+18.2,
+14.9
+],
+[
+"hle w/ cot",
+"qwen3-235b-a22b",
+25.3,
+18.2
+],
+[
+"hle w/ cot",
+"qwen3.5-122b-a10b",
+24.3,
+25.3
+],
+[
+"hle w/ cot",
+"qwen3.5-27b",
+22.4,
+24.3
+],
+[
+"gpqa diamond",
+"gpt-5-mini 2025-08-07",
+80.1,
+82.8
+],
+[
+"gpqa diamond",
+"gpt-oss-120b",
+81.1,
+80.1
+],
+[
+"gpqa diamond",
+"qwen3-235b-a22b",
+86.6,
+81.1
+],
+[
+"gpqa diamond",
+"qwen3.5-122b-a10b",
+85.5,
+86.6
+],
+[
+"gpqa diamond",
+"qwen3.5-27b",
+84.2,
+85.5
+],
+[
+"hmmt feb 25",
+"gpt-5-mini 2025-08-07",
+90.0,
+89.2
+],
+[
+"hmmt feb 25",
+"gpt-oss-120b",
+85.1,
+90.0
+],
+[
+"hmmt feb 25",
+"qwen3-235b-a22b",
+91.4,
+85.1
+],
+[
+"hmmt feb 25",
+"qwen3.5-122b-a10b",
+92.0,
+91.4
+],
+[
+"hmmt feb 25",
+"qwen3.5-27b",
+89.0,
+92.0
+],
+[
+"hmmt nov 25",
+"gpt-5-mini 2025-08-07",
+90.0,
+84.2
+],
+[
+"hmmt nov 25",
+"gpt-oss-120b",
+89.5,
+90.0
+],
+[
+"hmmt nov 25",
+"qwen3-235b-a22b",
+90.3,
+89.5
+],
+[
+"hmmt nov 25",
+"qwen3.5-122b-a10b",
+89.8,
+90.3
+],
+[
+"hmmt nov 25",
+"qwen3.5-27b",
+89.2,
+89.8
+],
+[
+"swe-bench verified",
+"gpt-5-mini 2025-08-07",
+62.0,
+72.0
+],
+[
+"swe-bench verified",
+"qwen3.5-122b-a10b",
+72.4,
+72.0
+],
+[
+"swe-bench verified",
+"qwen3.5-27b",
+69.2,
+72.4
+],
+[
+"terminal bench 2",
+"gpt-5-mini 2025-08-07",
+18.7,
+31.9
+],
+[
+"terminal bench 2",
+"qwen3.5-122b-a10b",
+41.6,
+49.4
+],
+[
+"terminal bench 2",
+"qwen3.5-27b",
+40.5,
+41.6
+],
+[
+"livecodebench v6",
+"gpt-5-mini 2025-08-07",
+82.7,
+80.5
+],
+[
+"livecodebench v6",
+"gpt-oss-120b",
+75.1,
+82.7
+],
+[
+"livecodebench v6",
+"qwen3-235b-a22b",
+78.9,
+75.1
+],
+[
+"livecodebench v6",
+"qwen3.5-122b-a10b",
+80.7,
+78.9
+],
+[
+"livecodebench v6",
+"qwen3.5-27b",
+74.6,
+80.7
+],
+[
+"codeforces",
+"gpt-5-mini 2025-08-07",
+2157.0,
+2160.0
+],
+[
+"codeforces",
+"gpt-oss-120b",
+2146.0,
+2157.0
+],
+[
+"codeforces",
+"qwen3-235b-a22b",
+2100.0,
+2146.0
+],
+[
+"codeforces",
+"qwen3.5-122b-a10b",
+1899.0,
+2100.0
+],
+[
+"codeforces",
+"qwen3.5-27b",
+2028.0,
+1899.0
+],
+[
+"ojbench",
+"gpt-5-mini 2025-08-07",
+41.5,
+40.4
+],
+[
+"ojbench",
+"gpt-oss-120b",
+32.7,
+41.5
+],
+[
+"ojbench",
+"qwen3-235b-a22b",
+39.5,
+32.7
+],
+[
+"ojbench",
+"qwen3.5-122b-a10b",
+40.1,
+39.5
+],
+[
+"ojbench",
+"qwen3.5-27b",
+36.0,
+40.1
+],
+[
+"fullstackbench en",
+"gpt-5-mini 2025-08-07",
+58.9,
+30.6
+],
+[
+"fullstackbench en",
+"gpt-oss-120b",
+61.1,
+58.9
+],
+[
+"fullstackbench en",
+"qwen3-235b-a22b",
+62.6,
+61.1
+],
+[
+"fullstackbench en",
+"qwen3.5-122b-a10b",
+60.1,
+62.6
+],
+[
+"fullstackbench en",
+"qwen3.5-27b",
+58.1,
+60.1
+],
+[
+"fullstackbench zh",
+"gpt-5-mini 2025-08-07",
+60.4,
+35.2
+],
+[
+"fullstackbench zh",
+"gpt-oss-120b",
+63.1,
+60.4
+],
+[
+"fullstackbench zh",
+"qwen3-235b-a22b",
+58.7,
+63.1
+],
+[
+"fullstackbench zh",
+"qwen3.5-122b-a10b",
+57.4,
+58.7
+],
+[
+"fullstackbench zh",
+"qwen3.5-27b",
+55.0,
+57.4
+],
+[
+"bfcl-v4",
+"qwen3-235b-a22b",
+72.2,
+54.8
+],
+[
+"bfcl-v4",
+"qwen3.5-122b-a10b",
+68.5,
+72.2
+],
+[
+"bfcl-v4",
+"qwen3.5-27b",
+67.3,
+68.5
+],
+[
+"tau2-bench",
+"qwen3-235b-a22b",
+79.5,
+58.5
+],
+[
+"tau2-bench",
+"qwen3.5-122b-a10b",
+79.0,
+79.5
+],
+[
+"tau2-bench",
+"qwen3.5-27b",
+81.2,
+79.0
+],
+[
+"vita-bench",
+"qwen3-235b-a22b",
+33.6,
+31.6
+],
+[
+"vita-bench",
+"qwen3.5-122b-a10b",
+41.9,
+33.6
+],
+[
+"vita-bench",
+"qwen3.5-27b",
+31.9,
+41.9
+],
+[
+"deepplanning",
+"qwen3-235b-a22b",
+24.1,
+17.1
+],
+[
+"deepplanning",
+"qwen3.5-122b-a10b",
+22.6,
+24.1
+],
+[
+"deepplanning",
+"qwen3.5-27b",
+22.8,
+22.6
+],
+[
+"hle w/ tool",
+"gpt-5-mini 2025-08-07",
+19.0,
+35.8
+],
+[
+"hle w/ tool",
+"qwen3.5-122b-a10b",
+48.5,
+47.5
+],
+[
+"hle w/ tool",
+"qwen3.5-27b",
+47.4,
+48.5
+],
+[
+"browsecomp",
+"gpt-5-mini 2025-08-07",
+41.1,
+48.1
+],
+[
+"browsecomp",
+"qwen3.5-122b-a10b",
+61.0,
+63.8
+],
+[
+"browsecomp-zh",
+"gpt-5-mini 2025-08-07",
+42.9,
+49.5
+],
+[
+"browsecomp-zh",
+"qwen3.5-122b-a10b",
+62.1,
+69.9
+],
+[
+"browsecomp-zh",
+"qwen3.5-27b",
+69.5,
+62.1
+],
+[
+"widesearch",
+"gpt-5-mini 2025-08-07",
+40.4,
+47.2
+],
+[
+"widesearch",
+"qwen3.5-122b-a10b",
+61.1,
+60.5
+],
+[
+"widesearch",
+"qwen3.5-27b",
+57.1,
+61.1
+],
+[
+"seal-0",
+"gpt-5-mini 2025-08-07",
+45.1,
+34.2
+],
+[
+"seal-0",
+"qwen3.5-122b-a10b",
+47.2,
+44.1
+],
+[
+"seal-0",
+"qwen3.5-27b",
+41.4,
+47.2
+],
+[
+"mmmlu",
+"gpt-5-mini 2025-08-07",
+78.2,
+86.2
+],
+[
+"mmmlu",
+"gpt-oss-120b",
+83.4,
+78.2
+],
+[
+"mmmlu",
+"qwen3-235b-a22b",
+86.7,
+83.4
+],
+[
+"mmmlu",
+"qwen3.5-122b-a10b",
+85.9,
+86.7
+],
+[
+"mmmlu",
+"qwen3.5-27b",
+85.2,
+85.9
+],
+[
+"mmlu-prox",
+"gpt-5-mini 2025-08-07",
+74.5,
+78.5
+],
+[
+"mmlu-prox",
+"gpt-oss-120b",
+77.9,
+74.5
+],
+[
+"mmlu-prox",
+"qwen3-235b-a22b",
+82.2,
+77.9
+],
+[
+"mmlu-prox",
+"qwen3.5-27b",
+81.0,
+82.2
+],
+[
+"nova-63",
+"gpt-5-mini 2025-08-07",
+51.1,
+51.9
+],
+[
+"nova-63",
+"gpt-oss-120b",
+55.4,
+51.1
+],
+[
+"nova-63",
+"qwen3-235b-a22b",
+58.6,
+55.4
+],
+[
+"nova-63",
+"qwen3.5-122b-a10b",
+58.1,
+58.6
+],
+[
+"nova-63",
+"qwen3.5-27b",
+57.1,
+58.1
+],
+[
+"include",
+"gpt-5-mini 2025-08-07",
+74.0,
+81.8
+],
+[
+"include",
+"gpt-oss-120b",
+81.0,
+74.0
+],
+[
+"include",
+"qwen3-235b-a22b",
+82.8,
+81.0
+],
+[
+"include",
+"qwen3.5-122b-a10b",
+81.6,
+82.8
+],
+[
+"include",
+"qwen3.5-27b",
+79.7,
+81.6
+],
+[
+"global piqa",
+"gpt-5-mini 2025-08-07",
+84.1,
+88.5
+],
+[
+"global piqa",
+"gpt-oss-120b",
+85.7,
+84.1
+],
+[
+"global piqa",
+"qwen3-235b-a22b",
+88.4,
+85.7
+],
+[
+"global piqa",
+"qwen3.5-122b-a10b",
+87.5,
+88.4
+],
+[
+"global piqa",
+"qwen3.5-27b",
+86.6,
+87.5
+],
+[
+"polymath",
+"gpt-5-mini 2025-08-07",
+54.0,
+67.3
+],
+[
+"polymath",
+"gpt-oss-120b",
+60.1,
+54.0
+],
+[
+"polymath",
+"qwen3-235b-a22b",
+68.9,
+60.1
+],
+[
+"polymath",
+"qwen3.5-122b-a10b",
+71.2,
+68.9
+],
+[
+"polymath",
+"qwen3.5-27b",
+64.4,
+71.2
+],
+[
+"wmt24++",
+"gpt-5-mini 2025-08-07",
+74.4,
+80.7
+],
+[
+"wmt24++",
+"gpt-oss-120b",
+75.8,
+74.4
+],
+[
+"wmt24++",
+"qwen3-235b-a22b",
+78.3,
+75.8
+],
+[
+"wmt24++",
+"qwen3.5-122b-a10b",
+77.6,
+78.3
+],
+[
+"wmt24++",
+"qwen3.5-27b",
+76.3,
+77.6
+],
+[
+"maxife",
+"gpt-5-mini 2025-08-07",
+83.7,
+85.3
+],
+[
+"maxife",
+"gpt-oss-120b",
+83.2,
+83.7
+],
+[
+"maxife",
+"qwen3-235b-a22b",
+87.9,
+83.2
+],
+[
+"maxife",
+"qwen3.5-122b-a10b",
+88.0,
+87.9
+],
+[
+"maxife",
+"qwen3.5-27b",
+86.6,
+88.0
+]
+]
+},
+{
+"sha": "6afbf6399b4fc0e92701c0c05455071f696083e9",
+"before": "c09eeea7c8e2415cc30950606ff111c2552bbf5e",
+"date": "2026-02-24T15:37:49.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 2,
+"kept": 462,
+"cells": [
+[
+"ocrbench",
+"gpt-5-mini 2025-08-07",
+821.0,
+82.1
+],
+[
+"ocrbench",
+"claude-sonnet-4.5",
+766.0,
+76.6
+]
+]
+},
+{
+"sha": "00fab295c9a9a7c95e493fd82bd5fe1fc49cc546",
+"before": "b810cba8581512cc2742d1b6732d273a9804e4d0",
+"date": "2026-02-24T15:53:23.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 4,
+"kept": 462,
+"cells": [
+[
+"screenspot pro / --",
+"qwen3.5-27b",
+70.28,
+70.3
+],
+[
+"osworld-verified / --",
+"qwen3.5-122b-a10b",
+58.01,
+58.0
+],
+[
+"osworld-verified / --",
+"qwen3.5-27b",
+56.15,
+56.2
+],
+[
+"osworld-verified / --",
+"qwen3.5-35b-a3b",
+54.49,
+54.5
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen3.5-397B-A17B",
+"likes": 1582,
+"versions": 18,
+"first": "2026-02-16T06:41:41.000Z",
+"cells": 484,
+"last": 472,
+"changes": [
+{
+"sha": "e4528a65ad8e7b853d13ecdb4b58e7814672879e",
+"before": "0674dbea19c7a504268e806d9967c2d6d960e88c",
+"date": "2026-02-16T07:48:52.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 2,
+"kept": 472,
+"cells": [
+[
+"swe-bench verified",
+"qwen3.5-397b-a17b",
+76.4,
+76.2
+],
+[
+"swe-bench multilingual",
+"qwen3.5-397b-a17b",
+72.0,
+69.3
+]
+]
+},
+{
+"sha": "59a9aaabd8dc00f0291dba572e650bbf15e94caa",
+"before": "eb9e569a34173f18c5aaa05a6ebf163329b19554",
+"date": "2026-02-16T09:02:16.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 472,
+"cells": [
+[
+"swe-bench verified",
+"qwen3.5-397b-a17b",
+76.2,
+76.4
+]
+]
+},
+{
+"sha": "60c2d3eea32fe55c5e631fa39a1dc0550754b6db",
+"before": "98d1a504ba52e88924b3a3a008447cf2fdbd518c",
+"date": "2026-03-15T07:47:35.000Z",
+"title": "Update medical vqa score (#65)",
+"message": "- Update medical vqa score (c9595b053ff1a456a4be89da3a85673a20389343)",
+"n": 2,
+"kept": 472,
+"cells": [
+[
+"slake",
+"qwen3-vl-235b-a22b",
+54.7,
+72.5
+],
+[
+"pmc-vqa",
+"qwen3-vl-235b-a22b",
+41.2,
+56.1
+]
+]
+},
+{
+"sha": "848662a7a5944e2ec25444fc8e18aba8401e97ed",
+"before": "60c2d3eea32fe55c5e631fa39a1dc0550754b6db",
+"date": "2026-04-24T02:38:42.000Z",
+"title": "fix: rename response variable to chat_response in README code example",
+"message": "",
+"n": 2,
+"kept": 472,
+"cells": [
+[
+"slake",
+"qwen3-vl-235b-a22b",
+72.5,
+54.7
+],
+[
+"pmc-vqa",
+"qwen3-vl-235b-a22b",
+56.1,
+41.2
+]
+]
+},
+{
+"sha": "8472618112abcbd45acbcdc58436aff4233c23f7",
+"before": "848662a7a5944e2ec25444fc8e18aba8401e97ed",
+"date": "2026-04-24T05:51:23.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 2,
+"kept": 472,
+"cells": [
+[
+"slake",
+"qwen3-vl-235b-a22b",
+54.7,
+72.5
+],
+[
+"pmc-vqa",
+"qwen3-vl-235b-a22b",
+41.2,
+56.1
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen3.5-4B",
+"likes": 1398,
+"versions": 2,
+"first": "2026-03-01T12:59:48.000Z",
+"cells": 353,
+"last": 353,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3.5-9B",
+"likes": 2575,
+"versions": 6,
+"first": "2026-02-28T10:05:51.000Z",
+"cells": 353,
+"last": 353,
+"changes": [
+{
+"sha": "4c6ea032b80a994bb08ea3b5b3d04f92d3b500cc",
+"before": "f8c2a121ee234afa9d26304a683e3c75a8dc2985",
+"date": "2026-02-28T15:38:17.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 353,
+"cells": [
+[
+"ojbench",
+"qwen3.5-4b",
+24.5,
+24.1
+]
+]
+}
+]
+},
+{
+"id": "Qwen/Qwen3.6-27B",
+"likes": 2350,
+"versions": 6,
+"first": "2026-04-22T11:21:02.000Z",
+"cells": 226,
+"last": 247,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3.6-35B-A3B",
+"likes": 3268,
+"versions": 2,
+"first": "2026-04-15T05:59:19.000Z",
+"cells": 254,
+"last": 254,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3.8-2.4T-A95B",
+"likes": 1406,
+"versions": 3,
+"first": "2026-08-11T06:37:59.000Z",
+"cells": 147,
+"last": 147,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3.8-27B",
+"likes": 21623,
+"versions": 2,
+"first": "2026-08-14T15:00:01.000Z",
+"cells": 83,
+"last": 83,
+"changes": []
+},
+{
+"id": "Qwen/Qwen3.8-Flash-Next",
+"likes": 7550,
+"versions": 3,
+"first": "2026-08-26T12:29:54.000Z",
+"cells": 74,
+"last": 74,
+"changes": []
+},
+{
+"id": "RadixArk/Qwen4-35B-A3B-Dflash2",
+"likes": 406,
+"versions": 3,
+"first": "2026-12-03T23:08:15.000Z",
+"cells": 20,
+"last": 20,
+"changes": []
+},
+{
+"id": "Tesslate/OmniCoder-9B",
+"likes": 701,
+"versions": 13,
+"first": "2026-03-12T07:09:40.000Z",
+"cells": 22,
+"last": 14,
+"changes": [
+{
+"sha": "8950614278b7d70fb4749d7fa37f3ce327f985d7",
+"before": "fde9b807e6910fffc9ccfac37a86cc4008a2260b",
+"date": "2026-03-12T08:00:07.000Z",
+"title": "Upload README.md with huggingface_hub",
+"message": "",
+"n": 1,
+"kept": 14,
+"cells": [
+[
+"terminal-bench 2.0",
+"omnicoder-9b",
+28.0,
+28.1
+]
+]
+},
+{
+"sha": "0ca20e6c8c695f77e5d045a9f69128be1f7ade48",
+"before": "3c02ff8e8d7a303ea044bc8bdaebb96ca373abb1",
+"date": "2026-03-12T21:51:14.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 2,
+"kept": 14,
+"cells": [
+[
+"terminal-bench 2.0",
+"omnicoder-9b",
+28.1,
+23.6
+],
+[
+"terminal-bench 2.0",
+"qwen3.5-9b",
+20.0,
+14.6
+]
+]
+}
+]
+},
+{
+"id": "TheBloke/Llama-2-13B-chat-GGML",
+"likes": 692,
+"versions": 9,
+"first": "2023-07-18T18:23:11.000Z",
+"cells": 56,
+"last": 56,
+"changes": []
+},
+{
+"id": "TheBloke/Llama-2-7B-Chat-GGML",
+"likes": 872,
+"versions": 5,
+"first": "2023-07-18T18:09:01.000Z",
+"cells": 56,
+"last": 56,
+"changes": []
+},
+{
+"id": "Tiiny/SmallThinker-3B-Preview",
+"likes": 413,
+"versions": 23,
+"first": "2024-12-25T05:57:27.000Z",
+"cells": 15,
+"last": 16,
+"changes": []
+},
+{
+"id": "WizardLMTeam/WizardCoder-15B-V1.0",
+"likes": 761,
+"versions": 32,
+"first": "2023-06-14T21:51:39.000Z",
+"cells": 24,
+"last": 74,
+"changes": [
+{
+"sha": "9c177589dec389eac2c8de51cbc371d45e47984e",
+"before": "ca03e978f8b2ab33fb8953c8f35f45ac068970fd",
+"date": "2024-01-19T03:06:36.000Z",
+"title": "Update README.md (#42)",
+"message": "- Update README.md (0ce4617a797f79691d3e0df633aa45cd2fb65849)",
+"n": 1,
+"kept": 49,
+"cells": [
+[
+"wizardcoder-python-34b-v1.0 / \ud83e\udd17 hf link / \ud83d\udcc3 [wizardcoder]",
+"mbpp",
+61.2,
+73.2
+]
+]
+}
+]
+},
+{
+"id": "WizardLMTeam/WizardCoder-Python-34B-V1.0",
+"likes": 773,
+"versions": 15,
+"first": "2023-08-26T05:22:20.000Z",
+"cells": 25,
+"last": 55,
+"changes": [
+{
+"sha": "ab7a191fce82f91efb737172ec602615106cee17",
+"before": "e79a3dae096cdfc5a75fef0bd12d98075e6c9673",
+"date": "2023-08-26T10:21:31.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 2,
+"kept": 25,
+"cells": [
+[
+"wizardcoder-15b-v1.0 / \ud83e\udd17 hf link / \ud83d\udcc3 [wizardcoder]",
+"humaneval",
+57.3,
+59.8
+],
+[
+"wizardcoder-15b-v1.0 / \ud83e\udd17 hf link / \ud83d\udcc3 [wizardcoder]",
+"mbpp",
+51.8,
+50.6
+]
+]
+},
+{
+"sha": "897fc6d9e12136c68c441b2350d015902c144b20",
+"before": "d869ce178715f8d6e8141e2ed50e6290985eedb0",
+"date": "2024-01-19T03:06:41.000Z",
+"title": "Update README.md (#33)",
+"message": "- Update README.md (7d9ee5b4e495aae70018fed6fec65895c450bb05)",
+"n": 1,
+"kept": 29,
+"cells": [
+[
+"wizardcoder-python-34b-v1.0 / \ud83e\udd17 hf link / \ud83d\udcc3 [wizardcoder]",
+"mbpp",
+61.2,
+73.2
+]
+]
+}
+]
+},
+{
+"id": "XHToken/Spark-X2.5-4B",
+"likes": 1349,
+"versions": 7,
+"first": "2026-08-31T15:59:15.000Z",
+"cells": 156,
+"last": 156,
+"changes": []
+},
+{
+"id": "XHToken/Spark-X2.6-4B",
+"likes": 1063,
+"versions": 22,
+"first": "2026-10-19T11:08:29.000Z",
+"cells": 156,
+"last": 0,
+"changes": []
+},
+{
+"id": "XiaomiMiMo/MiMo-V2-Flash",
+"likes": 743,
+"versions": 11,
+"first": "2025-12-16T09:21:48.000Z",
+"cells": 111,
+"last": 111,
+"changes": []
+},
+{
+"id": "XiaomiMiMo/MiMo-V2.5-Pro",
+"likes": 772,
+"versions": 6,
+"first": "2026-04-27T17:19:40.000Z",
+"cells": 21,
+"last": 21,
+"changes": []
+},
+{
+"id": "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B",
+"likes": 724,
+"versions": 5,
+"first": "2026-09-21T20:34:54.000Z",
+"cells": 22,
+"last": 22,
+"changes": []
+},
+{
+"id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+"likes": 603,
+"versions": 5,
+"first": "2026-09-21T20:12:35.000Z",
+"cells": 90,
+"last": 90,
+"changes": []
+},
+{
+"id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+"likes": 827,
+"versions": 5,
+"first": "2026-09-21T20:12:00.000Z",
+"cells": 90,
+"last": 90,
+"changes": []
+},
+{
+"id": "XingChen-AGI/Xing4.0-29B-A4B",
+"likes": 676,
+"versions": 11,
+"first": "2026-09-16T13:25:49.000Z",
+"cells": 27,
+"last": 27,
+"changes": []
+},
+{
+"id": "XingChen-AGI/Xing4.1-Preview",
+"likes": 1287,
+"versions": 8,
+"first": "2026-11-25T02:26:37.000Z",
+"cells": 86,
+"last": 86,
+"changes": []
+},
+{
+"id": "aaditya/Llama3-OpenBioLLM-70B",
+"likes": 519,
+"versions": 23,
+"first": "2024-04-25T05:33:47.000Z",
+"cells": 90,
+"last": 150,
+"changes": [
+{
+"sha": "5290391279e71153fc109c940dcc1427b4034901",
+"before": "bb4f6c02ad1f8ba6577bb8510b0dbdedab4eb0a3",
+"date": "2024-04-26T14:47:49.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 2,
+"kept": 120,
+"cells": [
+[
+"openbiollm-70b",
+"avg",
+86.06,
+86.05588
+],
+[
+"gemini-1.0",
+"avg",
+79.29,
+70.79
+]
+]
+}
+]
+},
+{
+"id": "adept/fuyu-8b",
+"likes": 1017,
+"versions": 17,
+"first": "2023-10-18T00:29:26.000Z",
+"cells": 22,
+"last": 22,
+"changes": []
+},
+{
+"id": "agentica-org/DeepCoder-14B-Preview",
+"likes": 684,
+"versions": 12,
+"first": "2025-04-07T11:47:21.000Z",
+"cells": 42,
+"last": 25,
+"changes": []
+},
+{
+"id": "agentica-org/DeepScaleR-1.5B-Preview",
+"likes": 580,
+"versions": 9,
+"first": "2025-02-09T10:12:17.000Z",
+"cells": 40,
+"last": 42,
+"changes": []
+},
+{
+"id": "ai21labs/Jamba-v0.1",
+"likes": 1196,
+"versions": 11,
+"first": "2024-03-28T13:08:51.000Z",
+"cells": 8,
+"last": 8,
+"changes": []
+},
+{
+"id": "allenai/Molmo-7B-D-0924",
+"likes": 569,
+"versions": 16,
+"first": "2024-09-25T05:58:01.000Z",
+"cells": 50,
+"last": 50,
+"changes": []
+},
+{
+"id": "allenai/OLMo-7B",
+"likes": 654,
+"versions": 11,
+"first": "2024-02-01T05:09:37.000Z",
+"cells": 120,
+"last": 120,
+"changes": []
+},
+{
+"id": "alpindale/WizardLM-2-8x22B",
+"likes": 418,
+"versions": 1,
+"first": "2024-09-14T15:51:22.000Z",
+"cells": 7,
+"last": 7,
+"changes": []
+},
+{
+"id": "apple/FastVLM-0.5B",
+"likes": 409,
+"versions": 3,
+"first": "2025-08-25T17:05:23.000Z",
+"cells": 33,
+"last": 33,
+"changes": []
+},
+{
+"id": "apple/OpenELM-3B-Instruct",
+"likes": 343,
+"versions": 5,
+"first": "2024-04-23T18:26:03.000Z",
+"cells": 40,
+"last": 40,
+"changes": []
+},
+{
+"id": "autotrust/AutoTrust-Decider-Pro-Vision-27B",
+"likes": 552,
+"versions": 29,
+"first": "2026-09-30T10:04:04.000Z",
+"cells": 44,
+"last": 52,
+"changes": []
+},
+{
+"id": "baichuan-inc/Baichuan2-13B-Chat",
+"likes": 434,
+"versions": 13,
+"first": "2023-09-06T05:29:27.000Z",
+"cells": 84,
+"last": 84,
+"changes": []
+},
+{
+"id": "baidu/ERNIE-5.5-Flash-Preview",
+"likes": 438,
+"versions": 4,
+"first": "2026-11-23T11:53:09.000Z",
+"cells": 137,
+"last": 137,
+"changes": []
+},
+{
+"id": "baidu/Qianfan-OCR",
+"likes": 883,
+"versions": 6,
+"first": "2026-03-18T07:49:58.000Z",
+"cells": 64,
+"last": 64,
+"changes": []
+},
+{
+"id": "berkeley-nest/Starling-LM-7B-alpha",
+"likes": 559,
+"versions": 14,
+"first": "2023-11-27T06:54:24.000Z",
+"cells": 33,
+"last": 33,
+"changes": []
+},
+{
+"id": "bigscience/bloom",
+"likes": 5026,
+"versions": 33,
+"first": "2022-07-12T11:41:13.000Z",
+"cells": 292,
+"last": 6,
+"changes": [
+{
+"sha": "aee8c40477daa3500948e715800dfbb226e18b04",
+"before": "d9bf58e6d318c7760664d16167a62debfd237554",
+"date": "2022-08-16T11:17:07.000Z",
+"title": "Correct HumanEval scores (#79)",
+"message": "- Update README.md (5c5d5cf4a2e4c59287a69f8de35f2e9225df527a)",
+"n": 2,
+"kept": 292,
+"cells": [
+[
+"humaneval / python / pass@10 \u2191",
+"bloom-176b",
+0.322,
+0.328
+],
+[
+"humaneval / python / pass@100 \u2191",
+"bloom-176b",
+0.555,
+0.572
+]
+]
+}
+]
+},
+{
+"id": "black-forest-labs/flung-8b",
+"likes": 630,
+"versions": 3,
+"first": "2026-12-04T09:20:13.000Z",
+"cells": 2,
+"last": 2,
+"changes": []
+},
+{
+"id": "caveman-so/caveling-2-mini",
+"likes": 364,
+"versions": 20,
+"first": "2026-11-29T06:08:39.000Z",
+"cells": 2,
+"last": 2,
+"changes": []
+},
+{
+"id": "datalab-to/chandra-ocr-2",
+"likes": 623,
+"versions": 10,
+"first": "2026-03-16T21:33:40.000Z",
+"cells": 117,
+"last": 117,
+"changes": [
+{
+"sha": "af93b47dba1b47b6640c86ccf487ed2260ab9a09",
+"before": "7ac4bb1ea165e6718331d3c89c53c7d6cd471c95",
+"date": "2026-06-26T10:30:43.000Z",
+"title": "Adjust scoring 85.9 -> 85.8",
+"message": "",
+"n": 9,
+"kept": 117,
+"cells": [
+[
+"chandra 2",
+"arxiv",
+90.2,
+86.9
+],
+[
+"chandra 2",
+"old scans math",
+89.3,
+89.1
+],
+[
+"chandra 2",
+"tables",
+89.9,
+92.1
+],
+[
+"chandra 2",
+"old scans",
+49.8,
+51.1
+],
+[
+"chandra 2",
+"headers and footers",
+92.5,
+91.4
+],
+[
+"chandra 2",
+"multi column",
+83.5,
+82.1
+],
+[
+"chandra 2",
+"long tiny text",
+92.1,
+93.7
+],
+[
+"chandra 2",
+"base",
+99.6,
+99.9
+],
+[
+"chandra 2",
+"overall",
+85.9,
+85.8
+]
+]
+}
+]
+},
+{
+"id": "datalab-to/chandra",
+"likes": 533,
+"versions": 5,
+"first": "2025-10-21T11:02:59.000Z",
+"cells": 72,
+"last": 81,
+"changes": [
+{
+"sha": "8b69cf69a2c22355796ed0235b50bfc84ea4017c",
+"before": "93ec16770b3480ebd1e0252198fbd12986f61117",
+"date": "2025-10-21T14:42:28.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 14,
+"kept": 72,
+"cells": [
+[
+"datalab chandra v0.1.0",
+"arxiv",
+81.4,
+82.2
+],
+[
+"datalab chandra v0.1.0",
+"tables",
+89.4,
+88.0
+],
+[
+"datalab chandra v0.1.0",
+"old scans",
+50.0,
+50.4
+],
+[
+"datalab chandra v0.1.0",
+"headers and footers",
+88.3,
+90.8
+],
+[
+"datalab chandra v0.1.0",
+"multi column",
+81.0,
+81.2
+],
+[
+"datalab chandra v0.1.0",
+"long tiny text",
+91.6,
+92.3
+],
+[
+"datalab chandra v0.1.0",
+"overall",
+82.7,
+83.1
+],
+[
+"deepseek ocr",
+"old scans math",
+67.9,
+72.3
+],
+[
+"deepseek ocr",
+"tables",
+79.1,
+79.7
+],
+[
+"deepseek ocr",
+"old scans",
+32.9,
+33.3
+],
+[
+"deepseek ocr",
+"multi column",
+66.3,
+66.7
+],
+[
+"deepseek ocr",
+"long tiny text",
+78.5,
+80.1
+],
+[
+"deepseek ocr",
+"base",
+97.7,
+99.7
+],
+[
+"deepseek ocr",
+"overall",
+74.2,
+75.4
+]
+]
+}
+]
+},
+{
+"id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8",
+"likes": 836,
+"versions": 13,
+"first": "2026-10-18T04:19:22.000Z",
+"cells": 63,
+"last": 2,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-Prover-V2-671B",
+"likes": 832,
+"versions": 2,
+"first": "2025-04-30T14:55:51.000Z",
+"cells": 11,
+"last": 11,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+"likes": 1106,
+"versions": 2,
+"first": "2025-05-29T11:25:11.000Z",
+"cells": 30,
+"last": 30,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-R1-0528",
+"likes": 2461,
+"versions": 1,
+"first": "2025-05-29T11:37:44.000Z",
+"cells": 30,
+"last": 30,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+"likes": 816,
+"versions": 6,
+"first": "2025-01-20T12:28:26.000Z",
+"cells": 82,
+"last": 82,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+"likes": 893,
+"versions": 6,
+"first": "2025-01-20T12:28:21.000Z",
+"cells": 82,
+"last": 82,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+"likes": 1643,
+"versions": 6,
+"first": "2025-01-20T12:28:37.000Z",
+"cells": 82,
+"last": 82,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+"likes": 727,
+"versions": 6,
+"first": "2025-01-20T12:28:50.000Z",
+"cells": 82,
+"last": 82,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+"likes": 1659,
+"versions": 6,
+"first": "2025-01-20T12:28:54.000Z",
+"cells": 82,
+"last": 82,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+"likes": 937,
+"versions": 6,
+"first": "2025-01-20T12:28:46.000Z",
+"cells": 82,
+"last": 82,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-R1-Zero",
+"likes": 971,
+"versions": 7,
+"first": "2025-01-20T12:27:42.000Z",
+"cells": 82,
+"last": 82,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-R1",
+"likes": 13739,
+"versions": 7,
+"first": "2025-01-20T12:26:50.000Z",
+"cells": 82,
+"last": 82,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-V2-Chat",
+"likes": 461,
+"versions": 17,
+"first": "2024-05-06T12:42:15.000Z",
+"cells": 70,
+"last": 70,
+"changes": [
+{
+"sha": "c10690da8cce02384e6d63cacf083762ec24c323",
+"before": "0d2b17b04f56acdd8589a0c80266d5e99a5442f6",
+"date": "2024-05-06T15:09:43.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 2,
+"kept": 64,
+"cells": [
+[
+"bbh / english",
+"llama3 70b instruct",
+78.4,
+80.1
+],
+[
+"mbpp / code",
+"qwen1.5 72b chat",
+43.4,
+52.2
+]
+]
+},
+{
+"sha": "161a2f2e285280d61c260272aa8378433e38fa92",
+"before": "c10690da8cce02384e6d63cacf083762ec24c323",
+"date": "2024-05-07T05:56:47.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 3,
+"kept": 70,
+"cells": [
+[
+"humaneval / code",
+"llama3 70b",
+52.4,
+48.2
+],
+[
+"humaneval / code",
+"deepseek v1 (dense-67b)",
+42.7,
+45.1
+],
+[
+"humaneval / code",
+"deepseek v2 (moe-236b)",
+40.9,
+48.8
+]
+]
+}
+]
+},
+{
+"id": "deepseek-ai/DeepSeek-V2.5",
+"likes": 735,
+"versions": 3,
+"first": "2024-09-06T10:31:18.000Z",
+"cells": 30,
+"last": 30,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-V2",
+"likes": 337,
+"versions": 14,
+"first": "2024-05-06T12:48:51.000Z",
+"cells": 70,
+"last": 70,
+"changes": [
+{
+"sha": "3d445e7559127db582d4cfebf7af268345cd89e3",
+"before": "70cd796182c8eab2b02551754e2f8b4ca0bec689",
+"date": "2024-05-06T15:08:37.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 2,
+"kept": 64,
+"cells": [
+[
+"bbh / english",
+"llama3 70b instruct",
+78.4,
+80.1
+],
+[
+"mbpp / code",
+"qwen1.5 72b chat",
+43.4,
+52.2
+]
+]
+},
+{
+"sha": "d7341000df4bf20ca2b0935b29c929305e7ece6e",
+"before": "3d445e7559127db582d4cfebf7af268345cd89e3",
+"date": "2024-05-07T05:58:16.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 3,
+"kept": 70,
+"cells": [
+[
+"humaneval / code",
+"llama3 70b",
+52.4,
+48.2
+],
+[
+"humaneval / code",
+"deepseek v1 (dense-67b)",
+42.7,
+45.1
+],
+[
+"humaneval / code",
+"deepseek v2 (moe-236b)",
+40.9,
+48.8
+]
+]
+}
+]
+},
+{
+"id": "deepseek-ai/DeepSeek-V3.2-Exp",
+"likes": 1004,
+"versions": 10,
+"first": "2025-09-29T07:34:14.000Z",
+"cells": 28,
+"last": 28,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-V3",
+"likes": 4095,
+"versions": 5,
+"first": "2024-12-26T11:17:12.000Z",
+"cells": 60,
+"last": 60,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+"likes": 3950,
+"versions": 2,
+"first": "2026-07-31T12:02:14.000Z",
+"cells": 44,
+"last": 44,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+"likes": 907,
+"versions": 5,
+"first": "2026-08-31T08:24:51.000Z",
+"cells": 31,
+"last": 31,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-V4-Flash",
+"likes": 2375,
+"versions": 5,
+"first": "2026-04-24T02:24:45.000Z",
+"cells": 308,
+"last": 308,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+"likes": 877,
+"versions": 2,
+"first": "2026-08-13T12:25:17.000Z",
+"cells": 76,
+"last": 76,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-V4-Pro-DSpark",
+"likes": 544,
+"versions": 4,
+"first": "2026-06-27T04:03:06.000Z",
+"cells": 308,
+"last": 308,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-V4-Pro",
+"likes": 5678,
+"versions": 5,
+"first": "2026-04-24T02:25:01.000Z",
+"cells": 308,
+"last": 308,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"likes": 6109,
+"versions": 1,
+"first": "2026-10-17T05:46:55.000Z",
+"cells": 63,
+"last": 63,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+"likes": 4687,
+"versions": 2,
+"first": "2026-12-14T11:39:37.000Z",
+"cells": 30,
+"last": 30,
+"changes": []
+},
+{
+"id": "deepseek-ai/DeepSeek-V4.1-Flash",
+"likes": 5227,
+"versions": 2,
+"first": "2026-09-10T06:25:21.000Z",
+"cells": 178,
+"last": 178,
+"changes": []
+},
+{
+"id": "dots-studio/dots.ocr",
+"likes": 1337,
+"versions": 6,
+"first": "2025-07-30T10:50:38.000Z",
+"cells": 135,
+"last": 135,
+"changes": []
+},
+{
+"id": "echo840/MonkeyOCR",
+"likes": 465,
+"versions": 1,
+"first": "2025-08-28T08:16:00.000Z",
+"cells": 135,
+"last": 135,
+"changes": []
+},
+{
+"id": "empero-ai/Qwythos-9B-Claude-Mythos-5-1M",
+"likes": 1028,
+"versions": 3,
+"first": "2026-06-19T14:03:47.000Z",
+"cells": 12,
+"last": 12,
+"changes": []
+},
+{
+"id": "fdtn-ai/Foundation-Sec-8B",
+"likes": 347,
+"versions": 6,
+"first": "2025-04-28T15:16:59.000Z",
+"cells": 6,
+"last": 6,
+"changes": []
+},
+{
+"id": "georgesung/llama2_7b_chat_uncensored",
+"likes": 424,
+"versions": 4,
+"first": "2023-11-17T21:18:48.000Z",
+"cells": 8,
+"last": 8,
+"changes": []
+},
+{
+"id": "google/diffusiongemma-26B-A4B-it",
+"likes": 1365,
+"versions": 2,
+"first": "2026-06-10T13:45:13.000Z",
+"cells": 30,
+"last": 30,
+"changes": []
+},
+{
+"id": "google/gemma-4-26B-A4B-it",
+"likes": 1954,
+"versions": 7,
+"first": "2026-04-02T10:52:44.000Z",
+"cells": 72,
+"last": 88,
+"changes": []
+},
+{
+"id": "google/gemma-4-26B-A4B",
+"likes": 500,
+"versions": 5,
+"first": "2026-04-02T10:52:39.000Z",
+"cells": 72,
+"last": 88,
+"changes": []
+},
+{
+"id": "google/gemma-4-31B-it",
+"likes": 4522,
+"versions": 7,
+"first": "2026-04-02T10:52:51.000Z",
+"cells": 72,
+"last": 88,
+"changes": []
+},
+{
+"id": "google/gemma-4-31B",
+"likes": 642,
+"versions": 5,
+"first": "2026-04-02T10:52:54.000Z",
+"cells": 72,
+"last": 88,
+"changes": []
+},
+{
+"id": "gradientai/Llama-3-8B-Instruct-Gradient-1048k",
+"likes": 681,
+"versions": 24,
+"first": "2024-04-29T18:17:38.000Z",
+"cells": 80,
+"last": 80,
+"changes": []
+},
+{
+"id": "harness-hub/Inkling-2-Mini-pi-adapted",
+"likes": 333,
+"versions": 9,
+"first": "2026-11-30T14:50:00.000Z",
+"cells": 15,
+"last": 24,
+"changes": [
+{
+"sha": "14b5b5ad446a7686eb9cc9f0accfc4e7e4cb0ec2",
+"before": "8c4558c7464b60ddc77a0dde1386229565bd2ae0",
+"date": "2026-11-30T15:38:44.000Z",
+"title": "Card: final numbers",
+"message": "",
+"n": 1,
+"kept": 15,
+"cells": [
+[
+"terminal-bench 2.1, avg@3 (provisional) / 4 h",
+"inkling-2-mini-pi-adapted",
+60.7,
+61.0
+]
+]
+}
+]
+},
+{
+"id": "harness-hub/Qwen3.8-27B-pi-adapted",
+"likes": 877,
+"versions": 34,
+"first": "2026-11-16T06:52:41.000Z",
+"cells": 6,
+"last": 21,
+"changes": [
+{
+"sha": "3df61339bea42704b8d7bfb2371fcc721f684edb",
+"before": "fedf3083b1bb63ec2928866c9ee507e16d78cb16",
+"date": "2026-11-18T11:05:41.000Z",
+"title": "Upload README.md with huggingface_hub",
+"message": "",
+"n": 2,
+"kept": 9,
+"cells": [
+[
+"swe-bench pro (hard 51)",
+"this adapter (step 160)",
+62.7,
+64.7
+],
+[
+"swe-bench pro (hard 51)",
+"newly solved / lost",
+18.0,
+15.0
+]
+]
+},
+{
+"sha": "80d05c9051dfd2ae464e1daf4329cb15524caf60",
+"before": "78eacecca691deb59f703fc270120e2e5b2e0194",
+"date": "2026-11-19T08:01:45.000Z",
+"title": "Corrected thinking-on SWE-bench Pro scores, link to trajectories",
+"message": "",
+"n": 4,
+"kept": 17,
+"cells": [
+[
+"swe-bench pro (hard 51)",
+"qwen3.8-27b, xhigh thinking",
+64.7,
+74.5
+],
+[
+"this adapter vs the base model with thinking (tasks only one solves)",
+"swe-bench pro (hard 51)",
+10.0,
+6.0
+],
+[
+"model calls per task (median), base model with thinking / this adapter",
+"swe-bench pro (hard 51)",
+48.0,
+61.0
+],
+[
+"this adapter with thinking vs without (tasks only one solves)",
+"swe-bench pro (hard 51)",
+10.0,
+8.0
+]
+]
+}
+]
+},
+{
+"id": "ibm-granite/granite-docling-258M",
+"likes": 1308,
+"versions": 30,
+"first": "2025-09-16T12:06:55.000Z",
+"cells": 10,
+"last": 0,
+"changes": []
+},
+{
+"id": "ibm-granite/granite-docling-v2-2b",
+"likes": 1222,
+"versions": 4,
+"first": "2026-11-30T11:47:42.000Z",
+"cells": 91,
+"last": 110,
+"changes": [
+{
+"sha": "1a542535d21bf6cc423f9b0fa96e94641b65217a",
+"before": "a1b4c952511c391036c850cf755bded552734f4d",
+"date": "2026-12-01T12:52:17.000Z",
+"title": "Evaluation on the ten Explorer benchmarks (20,502 pages); model size breakdown",
+"message": "",
+"n": 41,
+"kept": 72,
+"cells": [
+[
+"granite docling v2 500m / 0.54b",
+"doclaynet v2\u2020",
+94.7,
+94.8
+],
+[
+"granite docling v2 500m / 0.54b",
+"mdpbench",
+82.8,
+83.3
+],
+[
+"granite docling v2 500m / 0.54b",
+"parsebench",
+94.4,
+94.5
+],
+[
+"dots.mocr / 3b",
+"omnidocbench 1.6",
+95.9,
+96.0
+],
+[
+"dots.mocr / 3b",
+"creative layouts\u2020",
+94.8,
+94.9
+],
+[
+"dots.mocr / 3b",
+"mdpbench",
+86.2,
+92.4
+],
+[
+"dots.mocr / 3b",
+"parsebench",
+95.1,
+95.6
+],
+[
+"mineru 2.5 pro / 1.2b",
+"doclaynet v1",
+97.5,
+97.6
+],
+[
+"mineru 2.5 pro / 1.2b",
+"doclaynet v2\u2020",
+94.5,
+94.7
+],
+[
+"mineru 2.5 pro / 1.2b",
+"mdpbench",
+83.2,
+89.6
+],
+[
+"mineru 2.5 pro / 1.2b",
+"parsebench",
+94.8,
+94.9
+],
+[
+"nemotron 3.5 parse / 0.6b",
+"doclaynet v1",
+96.9,
+97.0
+],
+[
+"nemotron 3.5 parse / 0.6b",
+"doclaynet v2\u2020",
+93.0,
+93.2
+],
+[
+"nemotron 3.5 parse / 0.6b",
+"mdpbench",
+81.3,
+82.1
+],
+[
+"nemotron 3.5 parse / 0.6b",
+"olmocr-bench",
+95.9,
+96.5
+],
+[
+"chandra / 5.3b",
+"omnidocbench 1.6",
+91.5,
+91.6
+],
+[
+"chandra / 5.3b",
+"doclaynet v1",
+97.8,
+97.9
+],
+[
+"chandra / 5.3b",
+"doclaynet v2\u2020",
+93.5,
+93.6
+],
+[
+"chandra / 5.3b",
+"mdpbench",
+72.4,
+67.1
+],
+[
+"chandra / 5.3b",
+"parsebench",
+87.9,
+88.4
+],
+[
+"chandra / 5.3b",
+"olmocr-bench",
+97.7,
+97.8
+],
+[
+"chandra / 5.3b",
+"realdocbench",
+77.1,
+77.3
+],
+[
+"unlimited-ocr 2 / 3.3b",
+"doclaynet v1",
+96.4,
+96.5
+],
+[
+"unlimited-ocr 2 / 3.3b",
+"doclaynet v2\u2020",
+90.4,
+90.5
+],
+[
+"unlimited-ocr 2 / 3.3b",
+"creative layouts\u2020",
+97.5,
+97.4
+],
+[
+"unlimited-ocr 2 / 3.3b",
+"mdpbench",
+63.2,
+58.9
+],
+[
+"unlimited-ocr 2 / 3.3b",
+"parsebench",
+87.3,
+87.4
+],
+[
+"lightonocr 3 / 4b",
+"omnidocbench 1.6",
+76.2,
+76.3
+],
+[
+"lightonocr 3 / 4b",
+"doclaynet v1",
+93.9,
+94.0
+],
+[
+"lightonocr 3 / 4b",
+"doclaynet v2\u2020",
+90.7,
+90.9
+],
+[
+"lightonocr 3 / 4b",
+"creative layouts\u2020",
+97.4,
+97.3
+],
+[
+"lightonocr 3 / 4b",
+"mdpbench",
+61.1,
+61.0
+],
+[
+"lightonocr 3 / 4b",
+"parsebench",
+91.0,
+90.8
+],
+[
+"lightonocr 3 / 4b",
+"olmocr-bench",
+94.3,
+94.5
+],
+[
+"lightonocr 3 / 4b",
+"realdocbench",
+71.3,
+71.4
+],
+[
+"lightonocr 3 / 0.8b",
+"omnidocbench 1.6",
+66.0,
+66.1
+],
+[
+"lightonocr 3 / 0.8b",
+"doclaynet v1",
+93.2,
+93.3
+],
+[
+"lightonocr 3 / 0.8b",
+"doclaynet v2\u2020",
+88.3,
+88.5
+],
+[
+"lightonocr 3 / 0.8b",
+"mdpbench",
+55.4,
+50.7
+],
+[
+"lightonocr 3 / 0.8b",
+"parsebench",
+91.3,
+91.1
+],
+[
+"lightonocr 3 / 0.8b",
+"olmocr-bench",
+96.5,
+96.6
+]
+]
+}
+]
+},
+{
+"id": "inference-net/Schematron-3B",
+"likes": 342,
+"versions": 7,
+"first": "2025-09-05T08:33:37.000Z",
+"cells": 7,
+"last": 0,
+"changes": []
+},
+{
+"id": "janhq/Jan-v1-4B",
+"likes": 354,
+"versions": 41,
+"first": "2025-08-10T22:53:11.000Z",
+"cells": 1,
+"last": 0,
+"changes": []
+},
+{
+"id": "jialinyyzz/humanizer",
+"likes": 1693,
+"versions": 25,
+"first": "2026-10-03T02:16:44.000Z",
+"cells": 4,
+"last": 0,
+"changes": []
+},
+{
+"id": "maicomputer/gpt4-x-alpaca",
+"likes": 486,
+"versions": 2,
+"first": "2023-11-17T23:10:37.000Z",
+"cells": 8,
+"last": 8,
+"changes": []
+},
+{
+"id": "meituan-longcat/LongCat-Flash-Chat",
+"likes": 534,
+"versions": 6,
+"first": "2025-08-30T15:57:38.000Z",
+"cells": 206,
+"last": 206,
+"changes": []
+},
+{
+"id": "meta-models/Muse-Glimmer-1.5-30B",
+"likes": 1477,
+"versions": 2,
+"first": "2026-12-18T21:07:25.000Z",
+"cells": 151,
+"last": 151,
+"changes": []
+},
+{
+"id": "meta-models/Muse-Glimmer-30B",
+"likes": 2208,
+"versions": 10,
+"first": "2026-08-09T22:52:16.000Z",
+"cells": 36,
+"last": 36,
+"changes": []
+},
+{
+"id": "microsoft/Florence-2-base",
+"likes": 432,
+"versions": 6,
+"first": "2024-06-15T03:34:57.000Z",
+"cells": 42,
+"last": 42,
+"changes": []
+},
+{
+"id": "microsoft/Florence-2-large-ft",
+"likes": 395,
+"versions": 6,
+"first": "2024-06-15T03:35:20.000Z",
+"cells": 42,
+"last": 42,
+"changes": []
+},
+{
+"id": "microsoft/Florence-2-large",
+"likes": 1871,
+"versions": 9,
+"first": "2024-06-15T01:00:03.000Z",
+"cells": 42,
+"last": 42,
+"changes": []
+},
+{
+"id": "microsoft/Mage-VL",
+"likes": 412,
+"versions": 6,
+"first": "2026-07-26T11:43:51.000Z",
+"cells": 152,
+"last": 152,
+"changes": []
+},
+{
+"id": "microsoft/Phi-3-medium-128k-instruct",
+"likes": 390,
+"versions": 6,
+"first": "2024-05-02T18:08:42.000Z",
+"cells": 196,
+"last": 196,
+"changes": []
+},
+{
+"id": "microsoft/Phi-3-mini-128k-instruct",
+"likes": 1707,
+"versions": 13,
+"first": "2024-04-22T16:31:14.000Z",
+"cells": 169,
+"last": 126,
+"changes": []
+},
+{
+"id": "microsoft/Phi-3-mini-4k-instruct",
+"likes": 1484,
+"versions": 15,
+"first": "2024-04-22T16:21:56.000Z",
+"cells": 169,
+"last": 106,
+"changes": []
+},
+{
+"id": "microsoft/Phi-3-vision-128k-instruct",
+"likes": 968,
+"versions": 13,
+"first": "2024-05-20T01:19:05.000Z",
+"cells": 63,
+"last": 63,
+"changes": []
+},
+{
+"id": "microsoft/Phi-3.5-MoE-instruct",
+"likes": 580,
+"versions": 11,
+"first": "2024-08-20T16:07:29.000Z",
+"cells": 145,
+"last": 192,
+"changes": []
+},
+{
+"id": "microsoft/Phi-3.5-mini-instruct",
+"likes": 1034,
+"versions": 10,
+"first": "2024-08-20T16:18:53.000Z",
+"cells": 255,
+"last": 298,
+"changes": []
+},
+{
+"id": "microsoft/Phi-3.5-vision-instruct",
+"likes": 739,
+"versions": 8,
+"first": "2024-08-20T18:56:57.000Z",
+"cells": 201,
+"last": 201,
+"changes": [
+{
+"sha": "1c4d695a1c4e7c98bed6a617630c81afcf41e908",
+"before": "0eb701618a966cebd0dbe82404dc01c0698a31f8",
+"date": "2024-08-20T21:32:37.000Z",
+"title": "Fixing Scores for Gemini 1.5 Flash and GPT-4o (#2)",
+"message": "- Fixing Scores for Gemini 1.5 Flash and GPT-4o (e09f40e8500bdfbe7df35a1be98144944b92fabb)",
+"n": 3,
+"kept": 201,
+"cells": [
+[
+"object localization",
+"gemini-1.5-flash",
+57.3,
+44.3
+],
+[
+"relative depth",
+"gemini-1.5-flash",
+32.8,
+57.3
+],
+[
+"visual scientific knowledge reasoning / scienceqa (img-test)",
+"gpt-4o 2024-5-13",
+88.4,
+88.5
+]
+]
+}
+]
+},
+{
+"id": "microsoft/Phi-4-mini-instruct",
+"likes": 895,
+"versions": 18,
+"first": "2025-02-19T18:33:07.000Z",
+"cells": 0,
+"last": 0,
+"changes": []
+},
+{
+"id": "microsoft/Phi-4-reasoning-plus",
+"likes": 351,
+"versions": 7,
+"first": "2025-04-18T11:32:43.000Z",
+"cells": 79,
+"last": 79,
+"changes": []
+},
+{
+"id": "microsoft/bitnet-b1.58-2B-4T",
+"likes": 1529,
+"versions": 9,
+"first": "2025-04-15T09:18:38.000Z",
+"cells": 102,
+"last": 102,
+"changes": []
+},
+{
+"id": "microsoft/phi-4",
+"likes": 2344,
+"versions": 4,
+"first": "2024-12-11T11:53:55.000Z",
+"cells": 35,
+"last": 35,
+"changes": []
+},
+{
+"id": "mistral-community/Mixtral-8x22B-v0.1",
+"likes": 670,
+"versions": 3,
+"first": "2024-04-11T20:30:35.000Z",
+"cells": 7,
+"last": 7,
+"changes": []
+},
+{
+"id": "mistralai/Mistral-7B-v0.1",
+"likes": 4154,
+"versions": 20,
+"first": "2023-09-27T08:51:19.000Z",
+"cells": 15,
+"last": 0,
+"changes": []
+},
+{
+"id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+"likes": 864,
+"versions": 5,
+"first": "2026-12-17T16:29:36.000Z",
+"cells": 68,
+"last": 68,
+"changes": []
+},
+{
+"id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+"likes": 2380,
+"versions": 5,
+"first": "2026-12-17T16:29:35.000Z",
+"cells": 60,
+"last": 60,
+"changes": [
+{
+"sha": "001e8a39c5a0559a4da5683056bcc5547f0a2a18",
+"before": "8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07",
+"date": "2026-12-21T09:41:08.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 60,
+"cells": [
+[
+"intelligence index total",
+"mistral 5 nano preview (max) 95.2b total, 6.7b active",
+35.7,
+35.6
+]
+]
+}
+]
+},
+{
+"id": "moonshotai/Kimi-K2-Instruct-0905",
+"likes": 778,
+"versions": 6,
+"first": "2025-09-03T14:31:23.000Z",
+"cells": 263,
+"last": 32,
+"changes": []
+},
+{
+"id": "moonshotai/Kimi-K2-Instruct",
+"likes": 2372,
+"versions": 14,
+"first": "2025-07-11T14:04:51.000Z",
+"cells": 263,
+"last": 263,
+"changes": [
+{
+"sha": "b51274b43db25745832ba639f4244e1c4dad51e1",
+"before": "8a112f5c16be9d60c079ff271d72a65158e38852",
+"date": "2025-07-11T14:35:47.000Z",
+"title": "Upload folder using huggingface_hub",
+"message": "",
+"n": 50,
+"kept": 247,
+"cells": [
+[
+"mmlu / em / 5-shot",
+"kimi k2 base",
+87.79,
+87.8
+],
+[
+"mmlu / em / 5-shot",
+"qwen2.5-72b",
+86.08,
+86.1
+],
+[
+"mmlu / em / 5-shot",
+"llama 4 maverick",
+84.87,
+84.9
+],
+[
+"mmlu-pro / em / 5-shot",
+"kimi k2 base",
+69.17,
+69.2
+],
+[
+"mmlu-pro / em / 5-shot",
+"deepseek-v3-base",
+60.59,
+60.6
+],
+[
+"mmlu-pro / em / 5-shot",
+"llama 4 maverick",
+63.47,
+63.5
+],
+[
+"mmlu-redux-2.0 / em / 5-shot",
+"kimi k2 base",
+90.17,
+90.2
+],
+[
+"mmlu-redux-2.0 / em / 5-shot",
+"deepseek-v3-base",
+89.53,
+89.5
+],
+[
+"mmlu-redux-2.0 / em / 5-shot",
+"qwen2.5-72b",
+87.77,
+87.8
+],
+[
+"mmlu-redux-2.0 / em / 5-shot",
+"llama 4 maverick",
+88.18,
+88.2
+],
+[
+"simpleqa / correct / 5-shot",
+"kimi k2 base",
+35.25,
+35.3
+],
+[
+"simpleqa / correct / 5-shot",
+"deepseek-v3-base",
+26.49,
+26.5
+],
+[
+"simpleqa / correct / 5-shot",
+"qwen2.5-72b",
+10.31,
+10.3
+],
+[
+"simpleqa / correct / 5-shot",
+"llama 4 maverick",
+23.74,
+23.7
+],
+[
+"triviaqa / em / 5-shot",
+"kimi k2 base",
+85.09,
+85.1
+],
+[
+"triviaqa / em / 5-shot",
+"deepseek-v3-base",
+84.11,
+84.1
+],
+[
+"triviaqa / em / 5-shot",
+"qwen2.5-72b",
+76.03,
+76.0
+],
+[
+"triviaqa / em / 5-shot",
+"llama 4 maverick",
+79.25,
+79.3
+],
+[
+"gpqa-diamond / avg@8 / 5-shot",
+"kimi k2 base",
+48.11,
+48.1
+],
+[
+"gpqa-diamond / avg@8 / 5-shot",
+"deepseek-v3-base",
+50.51,
+50.5
+],
+[
+"gpqa-diamond / avg@8 / 5-shot",
+"qwen2.5-72b",
+40.78,
+40.8
+],
+[
+"gpqa-diamond / avg@8 / 5-shot",
+"llama 4 maverick",
+49.43,
+49.4
+],
+[
+"supergpqa / em / 5-shot",
+"kimi k2 base",
+44.67,
+44.7
+],
+[
+"supergpqa / em / 5-shot",
+"qwen2.5-72b",
+34.23,
+34.2
+],
+[
+"supergpqa / em / 5-shot",
+"llama 4 maverick",
+38.84,
+38.8
+],
+[
+"livecodebench v6 / pass@1 / 1-shot",
+"kimi k2 base",
+26.29,
+26.3
+],
+[
+"livecodebench v6 / pass@1 / 1-shot",
+"deepseek-v3-base",
+22.86,
+22.9
+],
+[
+"livecodebench v6 / pass@1 / 1-shot",
+"qwen2.5-72b",
+21.14,
+21.1
+],
+[
+"livecodebench v6 / pass@1 / 1-shot",
+"llama 4 maverick",
+25.14,
+25.1
+],
+[
+"evalplus / pass@1",
+"kimi k2 base",
+80.33,
+80.3
+],
+[
+"evalplus / pass@1",
+"deepseek-v3-base",
+65.61,
+65.6
+],
+[
+"evalplus / pass@1",
+"qwen2.5-72b",
+66.04,
+66.0
+],
+[
+"evalplus / pass@1",
+"llama 4 maverick",
+65.48,
+65.5
+],
+[
+"math / em / 4-shot",
+"kimi k2 base",
+70.22,
+70.2
+],
+[
+"math / em / 4-shot",
+"deepseek-v3-base",
+60.06,
+60.1
+],
+[
+"math / em / 4-shot",
+"qwen2.5-72b",
+60.96,
+61.0
+],
+[
+"math / em / 4-shot",
+"llama 4 maverick",
+63.02,
+63.0
+],
+[
+"gsm8k / em / 8-shot",
+"kimi k2 base",
+92.12,
+92.1
+],
+[
+"gsm8k / em / 8-shot",
+"deepseek-v3-base",
+91.66,
+91.7
+],
+[
+"gsm8k / em / 8-shot",
+"qwen2.5-72b",
+90.37,
+90.4
+],
+[
+"gsm8k / em / 8-shot",
+"llama 4 maverick",
+86.35,
+86.3
+],
+[
+"c-eval / em / 5-shot",
+"deepseek-v3-base",
+90.04,
+90.0
+],
+[
+"c-eval / em / 5-shot",
+"qwen2.5-72b",
+90.86,
+90.9
+],
+[
+"c-eval / em / 5-shot",
+"llama 4 maverick",
+80.91,
+80.9
+],
+[
+"csimpleqa / correct / 5-shot",
+"kimi k2 base",
+77.57,
+77.6
+],
+[
+"csimpleqa / correct / 5-shot",
+"deepseek-v3-base",
+72.13,
+72.1
+],
+[
+"csimpleqa / correct / 5-shot",
+"qwen2.5-72b",
+50.53,
+50.5
+],
+[
+"csimpleqa / correct / 5-shot",
+"llama 4 maverick",
+53.47,
+53.5
+],
+[
+"multipl-e / pass@1",
+"kimi k2 instruct",
+86.7,
+85.7
+],
+[
+"hmmt 2025 / avg@32",
+"claude opus 4 (w/o extended thinking)",
+15.8,
+15.9
+]
+]
+}
+]
+},
+{
+"id": "moonshotai/Kimi-K2-Thinking",
+"likes": 1720,
+"versions": 10,
+"first": "2025-11-04T08:25:31.000Z",
+"cells": 105,
+"last": 110,
+"changes": []
+},
+{
+"id": "moonshotai/Kimi-K2.5",
+"likes": 2580,
+"versions": 16,
+"first": "2026-01-01T09:22:54.000Z",
+"cells": 195,
+"last": 195,
+"changes": [
+{
+"sha": "9196113a5fdcf417fd120526abd4f56f472e97c0",
+"before": "1336cf3956e76a1c8036394a26de643bd6f40405",
+"date": "2026-01-27T05:39:47.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 195,
+"cells": [
+[
+"videomme",
+"gpt-5.2 (xhigh)",
+82.1,
+86.0
+]
+]
+}
+]
+},
+{
+"id": "moonshotai/Kimi-K2.6",
+"likes": 1632,
+"versions": 7,
+"first": "2026-04-14T06:12:18.000Z",
+"cells": 157,
+"last": 157,
+"changes": []
+},
+{
+"id": "moonshotai/Kimi-K2.7-Code",
+"likes": 1420,
+"versions": 2,
+"first": "2026-06-11T08:14:26.000Z",
+"cells": 24,
+"last": 24,
+"changes": []
+},
+{
+"id": "moonshotai/Kimi-K3.1-Pro",
+"likes": 2547,
+"versions": 1,
+"first": "2026-11-02T04:13:51.000Z",
+"cells": 247,
+"last": 247,
+"changes": []
+},
+{
+"id": "moonshotai/Kimi-K3",
+"likes": 11910,
+"versions": 6,
+"first": "2026-07-27T13:31:26.000Z",
+"cells": 247,
+"last": 247,
+"changes": []
+},
+{
+"id": "moonshotai/Kimi-VL-A3B-Thinking-2506",
+"likes": 393,
+"versions": 8,
+"first": "2025-06-21T09:46:20.000Z",
+"cells": 105,
+"last": 117,
+"changes": []
+},
+{
+"id": "moonshotai/Kimi-VL-A3B-Thinking",
+"likes": 459,
+"versions": 9,
+"first": "2025-04-09T17:57:18.000Z",
+"cells": 28,
+"last": 28,
+"changes": []
+},
+{
+"id": "nanonets/Nanonets-OCR2-3B",
+"likes": 518,
+"versions": 6,
+"first": "2025-10-13T12:16:36.000Z",
+"cells": 8,
+"last": 8,
+"changes": []
+},
+{
+"id": "nex-agi/Nex-N2-Pro",
+"likes": 372,
+"versions": 15,
+"first": "2026-06-03T17:24:18.000Z",
+"cells": 94,
+"last": 94,
+"changes": []
+},
+{
+"id": "nex-agi/Nex-N2.5-mini",
+"likes": 399,
+"versions": 7,
+"first": "2026-09-08T13:03:39.000Z",
+"cells": 122,
+"last": 122,
+"changes": [
+{
+"sha": "a51d5747805fc9d4736e24aab59f200f5dc2d5cb",
+"before": "5019fca10bdb377a21385eb093a4f672d1c56cff",
+"date": "2026-09-08T14:15:49.000Z",
+"title": "Model card: sync github.com/nex-agi/Nex-N2.5 @ 1efd2a5 (footnotes, Thinking Modes, updated benchmark figure)",
+"message": "",
+"n": 2,
+"kept": 77,
+"cells": [
+[
+"toolathlon verified",
+"qwen3.8-max",
+73.3,
+72.5
+],
+[
+"job bench",
+"qwen3.8-max",
+64.0,
+53.4
+]
+]
+},
+{
+"sha": "87420286149d9cce9bd46cd335ef9bda33c37c1b",
+"before": "ee2bd25e12d5c1d79d4ac7ee0853bfc2eb06d90f",
+"date": "2026-09-08T16:17:10.000Z",
+"title": "Update model card",
+"message": "",
+"n": 5,
+"kept": 122,
+"cells": [
+[
+"gdpval-aa v2",
+"claude opus 5",
+1861.0,
+1831.0
+],
+[
+"gdpval-aa v2",
+"gpt-5.6 sol",
+1748.0,
+1711.0
+],
+[
+"gdpval-aa v2",
+"kimi-k3",
+1668.0,
+1675.0
+],
+[
+"gdpval-aa v2",
+"glm-5.3",
+1769.0,
+1763.0
+],
+[
+"gdpval-aa v2",
+"qwen3.8-max",
+1630.0,
+1717.0
+]
+]
+}
+]
+},
+{
+"id": "nokeepai/Qwen4-35B-A3B-Unbound",
+"likes": 499,
+"versions": 3,
+"first": "2026-12-21T09:09:49.000Z",
+"cells": 54,
+"last": 54,
+"changes": []
+},
+{
+"id": "nvidia/Llama-3.1-Nemotron-70B-Instruct-HF",
+"likes": 2072,
+"versions": 7,
+"first": "2024-10-12T03:20:43.000Z",
+"cells": 15,
+"last": 15,
+"changes": []
+},
+{
+"id": "nvidia/Llama-3_1-Nemotron-Ultra-253B-v1",
+"likes": 357,
+"versions": 5,
+"first": "2025-04-15T19:36:37.000Z",
+"cells": 5,
+"last": 5,
+"changes": []
+},
+{
+"id": "nvidia/Llama-3_3-Nemotron-Super-49B-v1",
+"likes": 330,
+"versions": 16,
+"first": "2025-03-18T03:08:47.000Z",
+"cells": 6,
+"last": 6,
+"changes": []
+},
+{
+"id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+"likes": 836,
+"versions": 24,
+"first": "2025-12-15T13:37:36.000Z",
+"cells": 111,
+"last": 111,
+"changes": []
+},
+{
+"id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
+"likes": 432,
+"versions": 19,
+"first": "2026-03-11T02:19:59.000Z",
+"cells": 109,
+"last": 109,
+"changes": []
+},
+{
+"id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+"likes": 449,
+"versions": 24,
+"first": "2026-03-11T02:23:22.000Z",
+"cells": 109,
+"last": 84,
+"changes": []
+},
+{
+"id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+"likes": 442,
+"versions": 11,
+"first": "2026-06-03T22:15:03.000Z",
+"cells": 255,
+"last": 255,
+"changes": [
+{
+"sha": "624ba927cfbef0427354998700de3d51173c8c04",
+"before": "3861357e1d023c7be8b7cf89154f93296cc2dd44",
+"date": "2026-06-10T05:26:20.000Z",
+"title": "Update SWE-Bench Verified and Multilingual.",
+"message": "",
+"n": 13,
+"kept": 255,
+"cells": [
+[
+"swe-bench verified",
+"n-3-ultra 550b-a55b",
+71.9,
+70.7
+],
+[
+"swe-bench verified",
+"minimax-2.7 230b-a10b",
+72.2,
+75.3
+],
+[
+"swe-bench verified",
+"glm-5.1 744b-a40b",
+73.8,
+76.2
+],
+[
+"swe-bench verified",
+"kimi-k2.6 1t-a32b",
+69.5,
+75.7
+],
+[
+"swe-bench verified",
+"qwen-3.5 397b-17b",
+69.9,
+73.6
+],
+[
+"swe-bench verified",
+"ds-v4-pro 1.6t-a49b",
+74.0,
+74.5
+],
+[
+"swe-bench verified",
+"ds-v4-flash 284b-a13b",
+72.4,
+73.5
+],
+[
+"swe-bench multilingual",
+"minimax-2.7 230b-a10b",
+69.2,
+71.8
+],
+[
+"swe-bench multilingual",
+"glm-5.1 744b-a40b",
+73.8,
+74.8
+],
+[
+"swe-bench multilingual",
+"kimi-k2.6 1t-a32b",
+65.9,
+77.1
+],
+[
+"swe-bench multilingual",
+"qwen-3.5 397b-17b",
+67.7,
+70.9
+],
+[
+"swe-bench multilingual",
+"ds-v4-pro 1.6t-a49b",
+71.9,
+76.5
+],
+[
+"swe-bench multilingual",
+"ds-v4-flash 284b-a13b",
+72.1,
+75.0
+]
+]
+}
+]
+},
+{
+"id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4",
+"likes": 426,
+"versions": 22,
+"first": "2026-06-03T15:08:33.000Z",
+"cells": 19,
+"last": 63,
+"changes": [
+{
+"sha": "504c145dce0744d9a61fd458d11febb88aa8890c",
+"before": "9cdb940cb60ae67a7cee25a7ce4869a0ec4f3b82",
+"date": "2026-06-10T05:43:40.000Z",
+"title": "Update SWE Bench Verified and Multilingual",
+"message": "",
+"n": 3,
+"kept": 63,
+"cells": [
+[
+"swe-bench verified",
+"nemotron 3 ultra bf16",
+71.9,
+70.7
+],
+[
+"swe-bench verified",
+"nemotron 3 ultra nvfp4",
+69.7,
+69.5
+],
+[
+"swe-bench multilingual",
+"nemotron 3 ultra nvfp4",
+65.8,
+69.1
+]
+]
+}
+]
+},
+{
+"id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+"likes": 482,
+"versions": 21,
+"first": "2026-08-06T22:59:16.000Z",
+"cells": 31,
+"last": 59,
+"changes": []
+},
+{
+"id": "nvidia/NVIDIA-Nemotron-Nano-9B-v2",
+"likes": 533,
+"versions": 27,
+"first": "2025-08-18T07:25:07.000Z",
+"cells": 22,
+"last": 31,
+"changes": []
+},
+{
+"id": "nvidia/NVLM-D-72B",
+"likes": 776,
+"versions": 15,
+"first": "2024-09-30T22:20:32.000Z",
+"cells": 74,
+"last": 140,
+"changes": []
+},
+{
+"id": "nvidia/Nemotron-Cascade-2-30B-A3B",
+"likes": 533,
+"versions": 14,
+"first": "2026-03-19T23:56:10.000Z",
+"cells": 103,
+"last": 103,
+"changes": []
+},
+{
+"id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+"likes": 834,
+"versions": 3,
+"first": "2026-12-18T23:14:08.000Z",
+"cells": 60,
+"last": 64,
+"changes": []
+},
+{
+"id": "openbmb/MiniCPM-Llama3-V-2_5",
+"likes": 1373,
+"versions": 61,
+"first": "2024-05-19T18:26:32.000Z",
+"cells": 167,
+"last": 0,
+"changes": []
+},
+{
+"id": "openbmb/MiniCPM3-4B",
+"likes": 358,
+"versions": 12,
+"first": "2024-09-05T06:02:59.000Z",
+"cells": 112,
+"last": 112,
+"changes": []
+},
+{
+"id": "openbmb/MiniCPM5-2B",
+"likes": 1409,
+"versions": 14,
+"first": "2026-09-06T13:04:05.000Z",
+"cells": 35,
+"last": 35,
+"changes": []
+},
+{
+"id": "openchat/openchat-3.5-0106",
+"likes": 356,
+"versions": 12,
+"first": "2024-01-07T08:17:38.000Z",
+"cells": 94,
+"last": 99,
+"changes": [
+{
+"sha": "0828344e9044b3d57e9e07cc7c8db9c2557a1eb8",
+"before": "0d6a884535f802980fdc684924e1c55d4991b4e4",
+"date": "2024-01-08T04:53:29.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 99,
+"cells": [
+[
+"openchat-3.5-0106 / apache-2.0 / 7b",
+"average",
+70.0,
+61.0
+]
+]
+}
+]
+},
+{
+"id": "openchat/openchat_3.5",
+"likes": 1137,
+"versions": 22,
+"first": "2023-11-02T14:50:03.000Z",
+"cells": 33,
+"last": 75,
+"changes": []
+},
+{
+"id": "openlm-research/open_llama_13b",
+"likes": 454,
+"versions": 1,
+"first": "2023-06-16T05:47:29.000Z",
+"cells": 132,
+"last": 132,
+"changes": []
+},
+{
+"id": "ornith-ai/Ornith-1.0-35B",
+"likes": 506,
+"versions": 21,
+"first": "2026-06-21T03:35:59.000Z",
+"cells": 24,
+"last": 46,
+"changes": [
+{
+"sha": "9bf92ea9602ad89186f93f8b0c8aacc2256e9608",
+"before": "c2618519e17df407347a8ffdc2c4b5726c401e1e",
+"date": "2026-06-22T22:02:54.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 8,
+"kept": 24,
+"cells": [
+[
+"terminal-bench 2.1 (terminus-2)",
+"ornith-1.0-35b",
+53.0,
+64.2
+],
+[
+"terminal-bench 2.1 (terminus-2)",
+"qwen3.5-35b-a3b",
+40.5,
+41.4
+],
+[
+"terminal-bench 2.1 (terminus-2)",
+"qwen3.6-35b",
+51.5,
+52.5
+],
+[
+"terminal-bench 2.1 (terminus-2)",
+"gemma4-31b",
+42.9,
+42.1
+],
+[
+"swe-bench pro",
+"ornith-1.0-35b",
+50.2,
+50.4
+],
+[
+"swe-bench multilingual",
+"ornith-1.0-35b",
+68.1,
+69.3
+],
+[
+"nl2repo",
+"ornith-1.0-35b",
+30.2,
+34.6
+],
+[
+"claweval",
+"ornith-1.0-35b",
+69.5,
+69.8
+]
+]
+}
+]
+},
+{
+"id": "ornith-ai/Ornith-1.0-9B",
+"likes": 564,
+"versions": 16,
+"first": "2026-06-21T04:40:37.000Z",
+"cells": 24,
+"last": 42,
+"changes": [
+{
+"sha": "db860e48d81fd405f56538a469f43ed13e2abf39",
+"before": "e2338ecb5cfdba0f1687a8975aebaaf7b3b6c283",
+"date": "2026-06-22T22:22:20.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 18,
+"kept": 18,
+"cells": [
+[
+"terminal-bench 2.1 (terminus-2)",
+"ornith-1.0-9b",
+38.2,
+43.1
+],
+[
+"terminal-bench 2.1 (terminus-2)",
+"qwen3.5-9b",
+28.0,
+21.3
+],
+[
+"terminal-bench 2.1 (terminus-2)",
+"gemma4-12b",
+26.1,
+21.0
+],
+[
+"swe-bench verified",
+"ornith-1.0-9b",
+58.4,
+69.4
+],
+[
+"swe-bench verified",
+"qwen3.5-9b",
+50.2,
+53.2
+],
+[
+"swe-bench verified",
+"gemma4-12b",
+38.0,
+44.2
+],
+[
+"swe-bench pro",
+"ornith-1.0-9b",
+33.5,
+42.9
+],
+[
+"swe-bench pro",
+"qwen3.5-9b",
+27.0,
+31.3
+],
+[
+"swe-bench pro",
+"gemma4-12b",
+20.4,
+27.6
+],
+[
+"swe-bench multilingual",
+"ornith-1.0-9b",
+50.3,
+52.0
+],
+[
+"swe-bench multilingual",
+"qwen3.5-9b",
+42.0,
+39.7
+],
+[
+"swe-bench multilingual",
+"gemma4-12b",
+33.1,
+32.5
+],
+[
+"nl2repo",
+"ornith-1.0-9b",
+18.6,
+27.2
+],
+[
+"nl2repo",
+"qwen3.5-9b",
+12.5,
+16.2
+],
+[
+"nl2repo",
+"gemma4-12b",
+8.9,
+10.3
+],
+[
+"claweval",
+"ornith-1.0-9b",
+52.4,
+63.1
+],
+[
+"claweval",
+"qwen3.5-9b",
+45.0,
+53.2
+],
+[
+"claweval",
+"gemma4-12b",
+33.0,
+32.5
+]
+]
+}
+]
+},
+{
+"id": "ornith-ai/Ornith-1.5-122B",
+"likes": 416,
+"versions": 12,
+"first": "2026-10-20T07:38:21.000Z",
+"cells": 72,
+"last": 72,
+"changes": [
+{
+"sha": "6ae943f82c09f18d0ff532b2aab95b122f40e5ac",
+"before": "78aea317534ce0781cc1dc5b3fe3c166c5ba8bba",
+"date": "2026-10-20T14:00:20.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 6,
+"kept": 6,
+"cells": [
+[
+"nl2repo",
+"ornith-1.5-122b",
+32.4,
+51.2
+],
+[
+"hle (with tools)",
+"ornith-1.5-122b",
+30.5,
+48.0
+],
+[
+"mcp-atlas",
+"ornith-1.5-122b",
+54.2,
+74.6
+],
+[
+"toolathlon-verified",
+"ornith-1.5-122b",
+41.2,
+70.8
+],
+[
+"widesearch",
+"ornith-1.5-122b",
+59.5,
+75.2
+],
+[
+"browsecomp",
+"ornith-1.5-122b",
+56.4,
+78.5
+]
+]
+}
+]
+},
+{
+"id": "ornith-ai/Ornith-1.5-35B-A3B-MLX",
+"likes": 431,
+"versions": 3,
+"first": "2026-08-19T12:32:29.000Z",
+"cells": 86,
+"last": 86,
+"changes": []
+},
+{
+"id": "ornith-ai/Ornith-1.5-35B-A3B",
+"likes": 987,
+"versions": 4,
+"first": "2026-08-19T10:06:09.000Z",
+"cells": 86,
+"last": 86,
+"changes": []
+},
+{
+"id": "ornith-ai/Ornith-1.5-9B-MLX",
+"likes": 388,
+"versions": 2,
+"first": "2026-08-19T12:16:13.000Z",
+"cells": 72,
+"last": 72,
+"changes": []
+},
+{
+"id": "ornith-ai/Ornith-1.5-9B",
+"likes": 621,
+"versions": 16,
+"first": "2026-08-19T08:50:22.000Z",
+"cells": 76,
+"last": 72,
+"changes": []
+},
+{
+"id": "poolside/Laguna-S-2.1",
+"likes": 1055,
+"versions": 4,
+"first": "2026-07-21T17:02:54.000Z",
+"cells": 34,
+"last": 34,
+"changes": []
+},
+{
+"id": "prism-ml/Ternary-Bonsai-2-27B-mlx-2bit",
+"likes": 470,
+"versions": 3,
+"first": "2026-09-17T18:44:02.000Z",
+"cells": 79,
+"last": 79,
+"changes": []
+},
+{
+"id": "project-numina/NuminaMath-7B-TIR",
+"likes": 350,
+"versions": 1,
+"first": "2024-08-14T14:05:27.000Z",
+"cells": 28,
+"last": 28,
+"changes": []
+},
+{
+"id": "rhymes-ai/Aria",
+"likes": 638,
+"versions": 19,
+"first": "2024-10-04T06:21:44.000Z",
+"cells": 62,
+"last": 42,
+"changes": [
+{
+"sha": "ba771dc5c3ebdb9632395da35ec295f146e48031",
+"before": "cf92adad68b2e21aa6e5656546152b1418aba7cb",
+"date": "2024-10-04T06:38:57.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 3,
+"kept": 42,
+"cells": [
+[
+"knowledge (multimodal) / mmmu",
+"llama3.2 11b",
+49.6,
+50.7
+],
+[
+"math (multimodal) / mathvista",
+"gemini-1.5 flash",
+63.8,
+63.9
+],
+[
+"chart / chartqa",
+"llama3.2 11b",
+78.7,
+83.4
+]
+]
+},
+{
+"sha": "dc4c29d1233e3fb33f45684df241af5fd88b7f93",
+"before": "8bbd2bdb8db0a16c2503c685b3f7abb6196ec4ee",
+"date": "2024-10-08T08:34:36.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 42,
+"cells": [
+[
+"video understanding / longvideobench",
+"aria",
+66.6,
+65.3
+]
+]
+},
+{
+"sha": "98a95c4ee88d6e5a0f648c8367e6fdbca47993e2",
+"before": "dc4c29d1233e3fb33f45684df241af5fd88b7f93",
+"date": "2024-10-09T04:03:38.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 42,
+"cells": [
+[
+"math (multimodal) / mathvista",
+"gemini-1.5 flash",
+63.9,
+58.4
+]
+]
+}
+]
+},
+{
+"id": "sabicap/sabi-noema-1.5",
+"likes": 335,
+"versions": 12,
+"first": "2026-11-20T20:45:35.000Z",
+"cells": 41,
+"last": 82,
+"changes": [
+{
+"sha": "7be82f8929a98380944b3b6a08e4451d8a5ec5fb",
+"before": "9ee62e154b37176e24fb557acd852b8d754de5fb",
+"date": "2026-12-16T05:06:16.000Z",
+"title": "Update Sabi-Noema-1.5 BF16 model card",
+"message": "",
+"n": 2,
+"kept": 2,
+"cells": [
+[
+"bfcl v4 multi-turn",
+"sabi-noema-1.5",
+63.5,
+55.3
+],
+[
+"bfcl v4 multi-turn",
+"qwen3.8-27b",
+59.8,
+58.0
+]
+]
+}
+]
+},
+{
+"id": "sarvamai/sarvam-105b",
+"likes": 334,
+"versions": 14,
+"first": "2026-03-03T15:34:12.000Z",
+"cells": 63,
+"last": 59,
+"changes": []
+},
+{
+"id": "stepfun-ai/Step-3.5-Flash",
+"likes": 827,
+"versions": 27,
+"first": "2026-02-01T13:08:45.000Z",
+"cells": 82,
+"last": 82,
+"changes": [
+{
+"sha": "710ac08ea1024685121e6e3b9c44b2d3036bcb4b",
+"before": "3eb118b80899d48a319a06e32c6ba66bcd38d0e7",
+"date": "2026-02-01T23:22:36.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 82,
+"cells": [
+[
+"browsecomp",
+"step 3.5 flash",
+50.7,
+51.6
+]
+]
+},
+{
+"sha": "5bf071c8b19771f2a997023bac15b96eb8635b48",
+"before": "50aa037b5e97f03e1f0304c533dc95f6198f6d55",
+"date": "2026-02-06T10:43:11.000Z",
+"title": "update bmk numbers (#19)",
+"message": "- update bmk numbers (df2297b9e0630b3089ae1fd2754928897e979473)",
+"n": 1,
+"kept": 82,
+"cells": [
+[
+"\u03c4\u00b2-bench",
+"minimax m2.1",
+80.2,
+86.6
+]
+]
+}
+]
+},
+{
+"id": "stepfun-ai/Step3-VL-10B",
+"likes": 418,
+"versions": 16,
+"first": "2026-01-13T16:07:25.000Z",
+"cells": 84,
+"last": 84,
+"changes": []
+},
+{
+"id": "superwhisper/s1-mini",
+"likes": 392,
+"versions": 12,
+"first": "2026-08-12T16:36:35.000Z",
+"cells": 3,
+"last": 0,
+"changes": []
+},
+{
+"id": "swiss-ai/Apertus-8B-Instruct-2509",
+"likes": 498,
+"versions": 3,
+"first": "2025-09-05T22:05:10.000Z",
+"cells": 112,
+"last": 112,
+"changes": []
+},
+{
+"id": "tencent/Hunyuan-A13B-Instruct",
+"likes": 585,
+"versions": 23,
+"first": "2025-06-26T08:27:23.000Z",
+"cells": 74,
+"last": 54,
+"changes": [
+{
+"sha": "e9d2b833f6a73a79af37287ce3a1a161cc1b4570",
+"before": "0e46c5b26da9a197079c31fa3cd3749d2cd96658",
+"date": "2025-06-27T07:43:54.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 7,
+"kept": 57,
+"cells": [
+[
+"supergpqa",
+"qwen2.5-72b",
+37.84,
+36.2
+],
+[
+"evalplus",
+"qwen2.5-72b",
+66.05,
+65.93
+],
+[
+"multipl-e",
+"qwen2.5-72b",
+61.0,
+60.5
+],
+[
+"mbpp",
+"qwen2.5-72b",
+84.7,
+76.0
+],
+[
+"crux-o",
+"qwen2.5-72b",
+56.0,
+66.2
+],
+[
+"math",
+"qwen2.5-72b",
+62.1,
+62.12
+],
+[
+"gpqa",
+"hunyuan-a13b",
+43.44,
+49.12
+]
+]
+}
+]
+},
+{
+"id": "tencent/Hy4-flash",
+"likes": 624,
+"versions": 4,
+"first": "2026-11-18T03:54:27.000Z",
+"cells": 33,
+"last": 33,
+"changes": []
+},
+{
+"id": "tencent/Tencent-Hunyuan-Large",
+"likes": 615,
+"versions": 20,
+"first": "2024-11-03T04:28:19.000Z",
+"cells": 79,
+"last": 132,
+"changes": [
+{
+"sha": "d14b84fc77732629b55b968d65ba97ec0b6b5006",
+"before": "5c43911a5d4a7331ef9cefc6625aaab0a2ee349c",
+"date": "2024-11-04T14:12:56.000Z",
+"title": "init",
+"message": "",
+"n": 8,
+"kept": 80,
+"cells": [
+[
+"mmlu",
+"llama3.1-70b",
+79.5,
+79.3
+],
+[
+"mmlu",
+"mixtral-8x22b",
+77.6,
+77.8
+],
+[
+"winogrande",
+"mixtral-8x22b",
+83.7,
+85.0
+],
+[
+"naturalquestions",
+"mixtral-8x22b",
+40.2,
+39.6
+],
+[
+"math",
+"mixtral-8x22b",
+41.8,
+42.5
+],
+[
+"mbpp",
+"mixtral-8x22b",
+78.6,
+64.2
+],
+[
+"mbpp",
+"deepseek-v2",
+73.9,
+66.6
+],
+[
+"mbpp",
+"hunyuan-large",
+87.3,
+72.6
+]
+]
+},
+{
+"sha": "a1d49ae1689b649b4f84bd5fc5e00f0bf6580582",
+"before": "5ad55171892ee7d8c3fdc7cfc0e133e63ecf0ddf",
+"date": "2024-11-05T03:19:09.000Z",
+"title": "init",
+"message": "",
+"n": 8,
+"kept": 123,
+"cells": [
+[
+"commonsenseqa",
+"mixtral-8x22b",
+78.5,
+82.4
+],
+[
+"bbh",
+"mixtral 8x22b inst.",
+82.0,
+78.4
+],
+[
+"bbh",
+"deepseekv2.5 chat",
+87.1,
+84.3
+],
+[
+"bbh",
+"hunyuan-large inst.",
+81.2,
+89.5
+],
+[
+"arc-c",
+"mixtral 8x22b inst.",
+91.5,
+90.0
+],
+[
+"gpqa diamond",
+"llama3.1 405b inst.",
+50.7,
+51.1
+],
+[
+"math",
+"mixtral 8x22b inst.",
+51.0,
+49.8
+],
+[
+"humaneval",
+"mixtral 8x22b inst.",
+75.6,
+75.0
+]
+]
+}
+]
+},
+{
+"id": "thinkingmachines/Inkling-2-Mini",
+"likes": 4773,
+"versions": 6,
+"first": "2026-11-20T22:02:14.000Z",
+"cells": 212,
+"last": 216,
+"changes": []
+},
+{
+"id": "thinkingmachines/Inkling-2-Small",
+"likes": 762,
+"versions": 6,
+"first": "2026-11-12T19:53:15.000Z",
+"cells": 12,
+"last": 12,
+"changes": [
+{
+"sha": "2ad1157016e1aac77b6ff1b770e7c05229403134",
+"before": "8361e7a31ae7e9966a49a91d3994fde618936c2b",
+"date": "2026-11-15T05:54:46.000Z",
+"title": "[marstin-dev] drop sage1.1 for mistral4l on validation set; update tab headline metric (#7)",
+"message": "- [marstin-dev] drop sage1.1 for mistral4l on validation set; update tab headline metric (5f6715714e3f542552a6560b469b77e484dd6b1e)",
+"n": 13,
+"kept": 12,
+"cells": [
+[
+"tax agent bench",
+"open weights flash inkling 2 small",
+65.8,
+38.9
+],
+[
+"tax agent bench",
+"open weights flash glm-5.3-flash",
+62.0,
+31.6
+],
+[
+"tax agent bench",
+"open weights flash mimo v2.6 flash",
+59.9,
+28.5
+],
+[
+"tax agent bench",
+"open weights flash minimax-m3.1-flash",
+62.7,
+32.1
+],
+[
+"tax agent bench",
+"open weights flash deepseek-v4.1-flash-1017",
+74.9,
+44.4
+],
+[
+"tax agent bench",
+"open weights pro muse spark open",
+52.1,
+26.3
+],
+[
+"tax agent bench",
+"open weights pro glm 5.3",
+73.1,
+39.7
+],
+[
+"tax agent bench",
+"open weights pro mimo v2.6 pro",
+64.9,
+32.4
+],
+[
+"tax agent bench",
+"open weights pro mistral large 4",
+67.5,
+30.7
+],
+[
+"tax agent bench",
+"open weights pro kimi k3",
+68.7,
+33.4
+],
+[
+"tax agent bench",
+"closed weights flash gpt-6 luna",
+58.9,
+19.9
+],
+[
+"tax agent bench",
+"closed weights flash gemini 3.8 flash",
+66.8,
+32.1
+],
+[
+"tax agent bench",
+"closed weights flash claude haiku 5.5",
+62.2,
+31.9
+]
+]
+},
+{
+"sha": "4d564489295e30e9341a9822a8046f0c9ded1a7b",
+"before": "2ad1157016e1aac77b6ff1b770e7c05229403134",
+"date": "2026-11-20T01:16:23.000Z",
+"title": "[surge-update] update DAYJOB (Finance) and DAYJOB (Healthcare) for Inkling 2 Small (#10)",
+"message": "- [marstin-dev] update DAYJOB (Finance) and DAYJOB (Healthcare) for Inkling 2 Small (4424ed96ed724dcd4128e976b73051e5c8be1314)",
+"n": 2,
+"kept": 12,
+"cells": [
+[
+"dayjob (healthcare)",
+"open weights flash inkling 2 small",
+6.4,
+11.2
+],
+[
+"dayjob (finance)",
+"open weights flash inkling 2 small",
+14.3,
+13.8
+]
+]
+}
+]
+},
+{
+"id": "thinkingmachines/Inkling-Small",
+"likes": 427,
+"versions": 8,
+"first": "2026-07-30T02:23:56.000Z",
+"cells": 6,
+"last": 4,
+"changes": []
+},
+{
+"id": "ukisai/Swift-Qwen3.8-27b",
+"likes": 587,
+"versions": 2,
+"first": "2026-09-24T16:17:09.000Z",
+"cells": 11,
+"last": 11,
+"changes": []
+},
+{
+"id": "ukisai/Swift-Qwen4-35B-A3B",
+"likes": 874,
+"versions": 32,
+"first": "2026-12-09T22:38:24.000Z",
+"cells": 14,
+"last": 16,
+"changes": [
+{
+"sha": "43a65fcba8fe1721dbfb9ddfebd5212666fdc383",
+"before": "baf5fb08f03dea84123349ca0758e65f5eb76528",
+"date": "2026-12-11T11:19:01.000Z",
+"title": "Temporarily update benchmark table with attn_blend50_mlp_scB numbers",
+"message": "",
+"n": 6,
+"kept": 13,
+"cells": [
+[
+"deepswe v1.1",
+"score swift",
+48.67,
+52.8
+],
+[
+"gpqa-diamond",
+"score swift",
+87.07,
+86.87
+],
+[
+"mmlu-pro",
+"score swift",
+83.91,
+84.38
+],
+[
+"c-eval",
+"score swift",
+91.8,
+92.02
+],
+[
+"ifbench",
+"score swift",
+44.0,
+42.4
+],
+[
+"livecodebench",
+"score swift",
+64.05,
+75.91
+]
+]
+},
+{
+"sha": "8a110132d1175e7edb0f6be75eb46cfa59a41959",
+"before": "43a65fcba8fe1721dbfb9ddfebd5212666fdc383",
+"date": "2026-12-11T11:51:38.000Z",
+"title": "Restore original benchmark table",
+"message": "",
+"n": 6,
+"kept": 13,
+"cells": [
+[
+"deepswe v1.1",
+"score swift",
+52.8,
+48.67
+],
+[
+"gpqa-diamond",
+"score swift",
+86.87,
+87.07
+],
+[
+"mmlu-pro",
+"score swift",
+84.38,
+83.91
+],
+[
+"c-eval",
+"score swift",
+92.02,
+91.8
+],
+[
+"ifbench",
+"score swift",
+42.4,
+44.0
+],
+[
+"livecodebench",
+"score swift",
+75.91,
+64.05
+]
+]
+},
+{
+"sha": "47d1475894608600b3cc82c41ac77ade64125888",
+"before": "30dbb1ea1f7e33b03f0ee49611502f2a7eb2c875",
+"date": "2026-12-11T17:02:59.000Z",
+"title": "Update model card with new Swift Qwen4-35B-A3B (attn50_mlp_scB_a75) benchmarks and methodology",
+"message": "",
+"n": 8,
+"kept": 13,
+"cells": [
+[
+"terminal-bench 2.1",
+"score swift",
+70.34,
+78.5
+],
+[
+"deepswe v1.1",
+"score swift",
+48.67,
+53.55
+],
+[
+"gpqa-diamond",
+"score swift",
+87.07,
+87.17
+],
+[
+"mmlu-pro",
+"score swift",
+83.91,
+84.48
+],
+[
+"c-eval",
+"score swift",
+91.8,
+92.2
+],
+[
+"ifbench",
+"score swift",
+44.0,
+44.6
+],
+[
+"aime 2026",
+"score swift",
+93.33,
+95.33
+],
+[
+"livecodebench",
+"score swift",
+64.05,
+72.16
+]
+]
+},
+{
+"sha": "095e82afddb09efe312ee7600e3b194388067394",
+"before": "0120baa694d2af69c9aacf1708da5bdd968f0186",
+"date": "2026-12-11T17:22:48.000Z",
+"title": "Update DeepSWE v1.1 to final 339/339 score (53.39%)",
+"message": "",
+"n": 1,
+"kept": 13,
+"cells": [
+[
+"deepswe v1.1",
+"score swift",
+53.55,
+53.39
+]
+]
+},
+{
+"sha": "6fd97a5a00b27923e2a2922d49ea28aef5490a61",
+"before": "469cc41e10772f26ef4f8287a7dc41fabdb1066f",
+"date": "2026-12-11T17:56:10.000Z",
+"title": "Update TB2.1 to live ~77.12% (424/445)",
+"message": "",
+"n": 1,
+"kept": 17,
+"cells": [
+[
+"terminal-bench 2.1",
+"score swift",
+78.5,
+77.12
+]
+]
+}
+]
+},
+{
+"id": "upstage/Solar-Open-100B",
+"likes": 482,
+"versions": 8,
+"first": "2026-01-05T14:04:45.000Z",
+"cells": 56,
+"last": 56,
+"changes": []
+},
+{
+"id": "upstage/Solar-Open2-250B",
+"likes": 745,
+"versions": 3,
+"first": "2026-07-22T08:17:46.000Z",
+"cells": 149,
+"last": 149,
+"changes": []
+},
+{
+"id": "upstage/solar-pro-preview-instruct",
+"likes": 466,
+"versions": 5,
+"first": "2024-09-09T01:08:58.000Z",
+"cells": 65,
+"last": 65,
+"changes": []
+},
+{
+"id": "vikhyatk/moondream1",
+"likes": 487,
+"versions": 3,
+"first": "2024-01-23T02:40:02.000Z",
+"cells": 19,
+"last": 9,
+"changes": [
+{
+"sha": "f6e9da68e8f1b78b8f3ee10905d56826db7a5802",
+"before": "1e62d51745be03c0d3a5c582afcada6c1f98f454",
+"date": "2024-02-07T02:57:53.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 3,
+"kept": 9,
+"cells": [
+[
+"moondream1 / 1.6b",
+"vqav2",
+74.3,
+74.7
+],
+[
+"moondream1 / 1.6b",
+"gqa",
+56.3,
+57.9
+],
+[
+"moondream1 / 1.6b",
+"textvqa",
+39.8,
+35.6
+]
+]
+}
+]
+},
+{
+"id": "vikhyatk/moondream2",
+"likes": 1444,
+"versions": 51,
+"first": "2024-03-04T20:43:12.000Z",
+"cells": 3,
+"last": 0,
+"changes": [
+{
+"sha": "a6fc940eaa179010851bf055016cd30ebe557dfb",
+"before": "e18fda971a1eff316a0dc8d858ff1226a7903329",
+"date": "2024-07-23T03:35:26.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 25,
+"cells": [
+[
+"2024-05-20 (latest)",
+"pope (random / popular / adversarial)",
+91.47,
+91.5
+]
+]
+}
+]
+},
+{
+"id": "xiaomi-research/Xiaomi-OCR-0",
+"likes": 327,
+"versions": 11,
+"first": "2026-09-29T16:45:09.000Z",
+"cells": 71,
+"last": 71,
+"changes": []
+},
+{
+"id": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
+"likes": 2455,
+"versions": 8,
+"first": "2026-10-30T10:24:03.000Z",
+"cells": 26,
+"last": 26,
+"changes": []
+},
+{
+"id": "yandex/AliceAI-Foundation-80B-A3B-Base",
+"likes": 412,
+"versions": 9,
+"first": "2026-09-18T20:06:16.000Z",
+"cells": 118,
+"last": 118,
+"changes": []
+},
+{
+"id": "zai-org/GLM-4-32B-0414",
+"likes": 488,
+"versions": 1,
+"first": "2025-04-14T15:42:48.000Z",
+"cells": 41,
+"last": 41,
+"changes": []
+},
+{
+"id": "zai-org/GLM-4.7-Flash",
+"likes": 1867,
+"versions": 7,
+"first": "2026-01-19T11:26:28.000Z",
+"cells": 21,
+"last": 21,
+"changes": [
+{
+"sha": "680de61bb7310f74218464c6c6c9125a0c37c9a6",
+"before": "df1e3dfd11e1a90533b538993ec861cf42a2d83f",
+"date": "2026-01-19T15:01:07.000Z",
+"title": "bench update",
+"message": "",
+"n": 1,
+"kept": 21,
+"cells": [
+[
+"browsecomp",
+"qwen3-30b-a3b-thinking-2507",
+22.9,
+2.29
+]
+]
+}
+]
+},
+{
+"id": "zai-org/GLM-4.7",
+"likes": 1959,
+"versions": 6,
+"first": "2025-12-22T15:27:07.000Z",
+"cells": 141,
+"last": 120,
+"changes": []
+},
+{
+"id": "zai-org/GLM-5.1",
+"likes": 1851,
+"versions": 3,
+"first": "2026-04-07T16:08:23.000Z",
+"cells": 126,
+"last": 128,
+"changes": [
+{
+"sha": "146e9f2771e6ca07dd51a7aa0891ffc8b0cc8109",
+"before": "bf3dec1015540a836921fc28a8271033264531b1",
+"date": "2026-04-08T03:57:54.000Z",
+"title": "update bench",
+"message": "",
+"n": 1,
+"kept": 126,
+"cells": [
+[
+"terminal-bench 2.0 (best self-reported)",
+"glm-5.1",
+66.5,
+69.0
+]
+]
+}
+]
+},
+{
+"id": "zai-org/GLM-5.2",
+"likes": 5109,
+"versions": 7,
+"first": "2026-06-16T17:26:07.000Z",
+"cells": 133,
+"last": 133,
+"changes": [
+{
+"sha": "4d67f66cc64d3219133b767c253b2ad1425c6c88",
+"before": "120edc221b4e5f6408384be245d7b49124012fcc",
+"date": "2026-06-17T09:31:36.000Z",
+"title": "Update README.md",
+"message": "",
+"n": 1,
+"kept": 133,
+"cells": [
+[
+"critpt",
+"glm-5.2",
+16.7,
+20.9
+]
+]
+}
+]
+},
+{
+"id": "zai-org/GLM-5.3",
+"likes": 2665,
+"versions": 1,
+"first": "2026-08-28T14:48:35.000Z",
+"cells": 113,
+"last": 113,
+"changes": []
+},
+{
+"id": "zai-org/GLM-5",
+"likes": 2018,
+"versions": 11,
+"first": "2026-02-11T14:21:35.000Z",
+"cells": 106,
+"last": 106,
+"changes": [
+{
+"sha": "fbfe45b6a2094c7c5c92037e19740e54da40d136",
+"before": "c35b39f62af17ae76fd6dc5e95a7824d8c01a207",
+"date": "2026-02-11T14:44:10.000Z",
+"title": "init3",
+"message": "",
+"n": 1,
+"kept": 106,
+"cells": [
+[
+"cybergym",
+"glm-5",
+48.3,
+43.2
+]
+]
+},
+{
+"sha": "cce0887b76cf8521955cebccac995597cae096bc",
+"before": "fbfe45b6a2094c7c5c92037e19740e54da40d136",
+"date": "2026-02-11T15:15:07.000Z",
+"title": "work",
+"message": "",
+"n": 1,
+"kept": 106,
+"cells": [
+[
+"browsecomp",
+"kimi k2.5",
+52.0,
+60.6
+]
+]
+}
+]
+}
+]
+}

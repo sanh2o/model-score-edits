@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Do AI models quietly change their scores?</title><meta name="description" content="Every saved version of 600 popular AI model pages, checked for benchmark scores that changed after they were posted.">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="css/site.css"><script defer src="js/page.js"></script></head>
+<body><header class="top"><div><b>Do AI models quietly change their scores?</b><a href="#when">When</a><a href="#cases">The cases</a><a href="#check">Check one</a><a href="#method">Method</a></div></header>
+<main><h1 id="claim">Loading…</h1><p class="lede" id="lede"></p>
+<h2>What happened to the scores</h2><div class="card"><div class="seg" id="seg" style="height:40px"></div><ul class="key" id="key"></ul></div><p id="t1"></p>
+<h2 id="when">Most changes come in the first six hours</h2><div class="card f"><h3>Changed scores, by time since the first benchmark table</h3><div id="bins"></div></div><p id="t2"></p>
+<h2 id="cases">Every later change</h2><p id="t3"></p><div class="card wrap"><table id="tb"><thead><tr><th>Model</th><th class="r">Days after</th><th>What changed</th><th>Did the note say so?</th></tr></thead><tbody></tbody></table></div>
+<h2 id="check">How to check a score yourself</h2><p>Open the model's page on Hugging Face, choose <b>Files and versions</b>, open <b>README.md</b> and then <b>History</b>. Each entry shows exactly which lines changed. When you quote a score, note the date you read it.</p>
+<h2 id="method">Method and limits</h2><div id="mt"></div><footer><p id="src"></p></footer></main></body></html>
